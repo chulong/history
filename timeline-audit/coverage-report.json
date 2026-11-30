@@ -1,0 +1,2687 @@
+{
+ "generatedAt": "2026-11-30T06:08:42.181Z",
+ "totals": {
+  "events": 1148,
+  "mapped": 1148,
+  "unmapped": 0,
+  "eras": 43,
+  "slots": 248,
+  "emptySlots": 60,
+  "emptyRate": 0.242,
+  "oldPeriodLabels": 370
+ },
+ "china": [
+  {
+   "key": "prehistoric",
+   "name": "史前时代",
+   "range": "约前8000—前3000",
+   "lane": "main",
+   "count": 3,
+   "slots": 3,
+   "empty": 1,
+   "periods": [
+    {
+     "id": "prehistoric_p1",
+     "range": "前8000—前5000",
+     "theme": "农业起源：从采集狩猎到定居",
+     "count": 1,
+     "startYear": -8000,
+     "endYear": -5000
+    },
+    {
+     "id": "prehistoric_p2",
+     "range": "前5000—前3500",
+     "theme": "稻作与彩陶：南北并进的聚落时代",
+     "count": 2,
+     "startYear": -5000,
+     "endYear": -3500
+    },
+    {
+     "id": "prehistoric_p3",
+     "range": "前3500—前3000",
+     "theme": "古城、玉器与阶层分化",
+     "count": 0,
+     "startYear": -3500,
+     "endYear": -3000
+    }
+   ]
+  },
+  {
+   "key": "shangu",
+   "name": "上古传说",
+   "range": "约公元前3000年—前2070年",
+   "lane": "main",
+   "count": 1,
+   "slots": 8,
+   "empty": 7,
+   "periods": [
+    {
+     "id": "shangu_p1",
+     "range": "公元前3000—前2700",
+     "theme": "文明曙光：三皇时代与氏族联盟形成",
+     "count": 1,
+     "startYear": -3000,
+     "endYear": -2700
+    },
+    {
+     "id": "shangu_p2",
+     "range": "公元前2700—前2500",
+     "theme": "炎黄融合：阪泉之战与涿鹿之战奠定华夏雏形",
+     "count": 0,
+     "startYear": -2700,
+     "endYear": -2500
+    },
+    {
+     "id": "shangu_p3",
+     "range": "公元前2500—前2350",
+     "theme": "颛顼帝喾：神权改革与部族秩序重构",
+     "count": 0,
+     "startYear": -2500,
+     "endYear": -2350
+    },
+    {
+     "id": "shangu_p4",
+     "range": "公元前2350—前2250",
+     "theme": "尧帝禅让：德治典范与天文历法革新",
+     "count": 0,
+     "startYear": -2350,
+     "endYear": -2250
+    },
+    {
+     "id": "shangu_p5",
+     "range": "公元前2250—前2205",
+     "theme": "舜帝摄政：巡狩四方与治水工程启动",
+     "count": 0,
+     "startYear": -2250,
+     "endYear": -2205
+    },
+    {
+     "id": "shangu_p6",
+     "range": "公元前2205—前2145",
+     "theme": "大禹治水：疏导九河与九州划分完成",
+     "count": 0,
+     "startYear": -2205,
+     "endYear": -2145
+    },
+    {
+     "id": "shangu_p7",
+     "range": "公元前2145—前2100",
+     "theme": "禹王立国：涂山之会与夏后氏权威确立",
+     "count": 0,
+     "startYear": -2145,
+     "endYear": -2100
+    },
+    {
+     "id": "shangu_p8",
+     "range": "公元前2100—前2070",
+     "theme": "家天下转折：启继位前夕，禅让制向世袭制过渡",
+     "count": 0,
+     "startYear": -2100,
+     "endYear": -2070
+    }
+   ]
+  },
+  {
+   "key": "xia",
+   "name": "夏朝",
+   "range": "约公元前2070年—前1600年",
+   "lane": "main",
+   "count": 5,
+   "slots": 8,
+   "empty": 5,
+   "periods": [
+    {
+     "id": "xia_p1",
+     "range": "前2070—前2025",
+     "theme": "大禹建夏与启承父位",
+     "count": 2,
+     "startYear": -2070,
+     "endYear": -2025
+    },
+    {
+     "id": "xia_p2",
+     "range": "前2025—前1980",
+     "theme": "太康失国与后羿代夏",
+     "count": 0,
+     "startYear": -2025,
+     "endYear": -1980
+    },
+    {
+     "id": "xia_p3",
+     "range": "前1980—前1920",
+     "theme": "少康中兴与复国定鼎",
+     "count": 0,
+     "startYear": -1980,
+     "endYear": -1920
+    },
+    {
+     "id": "xia_p4",
+     "range": "前1920—前1800",
+     "theme": "杼、槐拓疆与盛世巩固",
+     "count": 0,
+     "startYear": -1920,
+     "endYear": -1800
+    },
+    {
+     "id": "xia_p5",
+     "range": "前1800—前1700",
+     "theme": "不降征伐与内政稳定",
+     "count": 0,
+     "startYear": -1800,
+     "endYear": -1700
+    },
+    {
+     "id": "xia_p6",
+     "range": "前1700—前1650",
+     "theme": "孔甲乱政与德衰诸侯叛",
+     "count": 0,
+     "startYear": -1700,
+     "endYear": -1650
+    },
+    {
+     "id": "xia_p7",
+     "range": "前1650—前1610",
+     "theme": "桀暴虐与夏室日蹙",
+     "count": 1,
+     "startYear": -1650,
+     "endYear": -1610
+    },
+    {
+     "id": "xia_p8",
+     "range": "前1610—前1600",
+     "theme": "商汤伐桀与夏朝灭亡",
+     "count": 2,
+     "startYear": -1610,
+     "endYear": -1600
+    }
+   ]
+  },
+  {
+   "key": "shang",
+   "name": "商朝",
+   "range": "约公元前1600年—前1046年",
+   "lane": "main",
+   "count": 3,
+   "slots": 8,
+   "empty": 5,
+   "periods": [
+    {
+     "id": "shang_p1",
+     "range": "前1600—前1550",
+     "theme": "成汤革命，灭夏建商",
+     "count": 0,
+     "startYear": -1600,
+     "endYear": -1550
+    },
+    {
+     "id": "shang_p2",
+     "range": "前1550—前1450",
+     "theme": "立国初定，伊尹辅政",
+     "count": 0,
+     "startYear": -1550,
+     "endYear": -1450
+    },
+    {
+     "id": "shang_p3",
+     "range": "前1450—前1300",
+     "theme": "九世之乱，王权中衰",
+     "count": 0,
+     "startYear": -1450,
+     "endYear": -1300
+    },
+    {
+     "id": "shang_p4",
+     "range": "前1300—前1250",
+     "theme": "盘庚迁殷，中兴之始",
+     "count": 1,
+     "startYear": -1300,
+     "endYear": -1250
+    },
+    {
+     "id": "shang_p5",
+     "range": "前1250—前1192",
+     "theme": "武丁盛世，商代极盛",
+     "count": 1,
+     "startYear": -1250,
+     "endYear": -1192
+    },
+    {
+     "id": "shang_p6",
+     "range": "前1192—前1100",
+     "theme": "祖甲改制，由盛转衰",
+     "count": 0,
+     "startYear": -1192,
+     "endYear": -1100
+    },
+    {
+     "id": "shang_p7",
+     "range": "前1100—前1076",
+     "theme": "文丁困周，危机隐伏",
+     "count": 0,
+     "startYear": -1100,
+     "endYear": -1076
+    },
+    {
+     "id": "shang_p8",
+     "range": "前1076—前1046",
+     "theme": "纣王失德，牧野亡国",
+     "count": 1,
+     "startYear": -1076,
+     "endYear": -1046
+    }
+   ]
+  },
+  {
+   "key": "xizhou",
+   "name": "西周",
+   "range": "公元前1046年—前771年",
+   "lane": "main",
+   "count": 3,
+   "slots": 8,
+   "empty": 5,
+   "periods": [
+    {
+     "id": "xizhou_p1",
+     "range": "前1046—前1043",
+     "theme": "武王克商，周朝肇建",
+     "count": 1,
+     "startYear": -1046,
+     "endYear": -1043
+    },
+    {
+     "id": "xizhou_p2",
+     "range": "前1043—前1021",
+     "theme": "成康之治，礼乐初定",
+     "count": 0,
+     "startYear": -1043,
+     "endYear": -1020
+    },
+    {
+     "id": "xizhou_p3",
+     "range": "前1020—前996",
+     "theme": "昭王南征与穆王西巡，疆域拓展",
+     "count": 0,
+     "startYear": -1020,
+     "endYear": -995
+    },
+    {
+     "id": "xizhou_p4",
+     "range": "前995—前878",
+     "theme": "共懿孝夷，守成与渐衰",
+     "count": 0,
+     "startYear": -995,
+     "endYear": -877
+    },
+    {
+     "id": "xizhou_p5",
+     "range": "前877—前842",
+     "theme": "厉王专利，国人暴动",
+     "count": 1,
+     "startYear": -877,
+     "endYear": -841
+    },
+    {
+     "id": "xizhou_p6",
+     "range": "前841—前828",
+     "theme": "共和行政，王权暂替",
+     "count": 0,
+     "startYear": -841,
+     "endYear": -827
+    },
+    {
+     "id": "xizhou_p7",
+     "range": "前827—前782",
+     "theme": "宣王中兴，短暂复振",
+     "count": 0,
+     "startYear": -827,
+     "endYear": -781
+    },
+    {
+     "id": "xizhou_p8",
+     "range": "前781—前771",
+     "theme": "幽王失国，西周终结",
+     "count": 1,
+     "startYear": -781,
+     "endYear": -771
+    }
+   ]
+  },
+  {
+   "key": "chunqiu",
+   "name": "春秋",
+   "range": "公元前770年—前476年",
+   "lane": "main",
+   "count": 4,
+   "slots": 8,
+   "empty": 5,
+   "periods": [
+    {
+     "id": "chunqiu_p1",
+     "range": "前770—前720",
+     "theme": "平王东迁与王权衰落",
+     "count": 2,
+     "startYear": -770,
+     "endYear": -719
+    },
+    {
+     "id": "chunqiu_p2",
+     "range": "前719—前679",
+     "theme": "郑庄小霸与周郑交质",
+     "count": 0,
+     "startYear": -719,
+     "endYear": -678
+    },
+    {
+     "id": "chunqiu_p3",
+     "range": "前678—前632",
+     "theme": "齐桓称霸与葵丘会盟",
+     "count": 1,
+     "startYear": -678,
+     "endYear": -631
+    },
+    {
+     "id": "chunqiu_p4",
+     "range": "前631—前597",
+     "theme": "晋楚争霸与邲之战",
+     "count": 0,
+     "startYear": -631,
+     "endYear": -596
+    },
+    {
+     "id": "chunqiu_p5",
+     "range": "前596—前546",
+     "theme": "弭兵之会与霸主更迭",
+     "count": 1,
+     "startYear": -596,
+     "endYear": -545
+    },
+    {
+     "id": "chunqiu_p6",
+     "range": "前545—前506",
+     "theme": "吴越崛起与阖闾破楚",
+     "count": 0,
+     "startYear": -545,
+     "endYear": -505
+    },
+    {
+     "id": "chunqiu_p7",
+     "range": "前505—前473",
+     "theme": "吴越争锋与勾践灭吴",
+     "count": 0,
+     "startYear": -505,
+     "endYear": -472
+    },
+    {
+     "id": "chunqiu_p8",
+     "range": "前472—前476",
+     "theme": "晋室内乱与春秋尾声",
+     "count": 0,
+     "startYear": -472,
+     "endYear": -476
+    }
+   ]
+  },
+  {
+   "key": "zhanguo",
+   "name": "战国",
+   "range": "公元前475年—前221年",
+   "lane": "main",
+   "count": 10,
+   "slots": 6,
+   "empty": 1,
+   "periods": [
+    {
+     "id": "zhanguo_p1",
+     "range": "前475—前453",
+     "theme": "三家分晋与战国序幕",
+     "count": 0,
+     "startYear": -475,
+     "endYear": -453
+    },
+    {
+     "id": "zhanguo_p2",
+     "range": "前453—前403",
+     "theme": "卿大夫崛起与礼制瓦解",
+     "count": 2,
+     "startYear": -453,
+     "endYear": -403
+    },
+    {
+     "id": "zhanguo_p3",
+     "range": "前403—前356",
+     "theme": "七雄格局初定与变法前夜",
+     "count": 3,
+     "startYear": -403,
+     "endYear": -356
+    },
+    {
+     "id": "zhanguo_p4",
+     "range": "前356—前301",
+     "theme": "商鞅变法与秦齐楚争霸",
+     "count": 2,
+     "startYear": -356,
+     "endYear": -301
+    },
+    {
+     "id": "zhanguo_p5",
+     "range": "前301—前260",
+     "theme": "合纵连横与长平决战前夕",
+     "count": 1,
+     "startYear": -301,
+     "endYear": -260
+    },
+    {
+     "id": "zhanguo_p6",
+     "range": "前260—前221",
+     "theme": "秦并天下与战国终结",
+     "count": 2,
+     "startYear": -260,
+     "endYear": -221
+    }
+   ]
+  },
+  {
+   "key": "qin",
+   "name": "秦朝",
+   "range": "公元前221年—前206年",
+   "lane": "main",
+   "count": 13,
+   "slots": 5,
+   "empty": 1,
+   "periods": [
+    {
+     "id": "qin_p1",
+     "range": "前221—前210",
+     "theme": "秦朝统一与秦始皇集权",
+     "count": 7,
+     "startYear": -221,
+     "endYear": -210
+    },
+    {
+     "id": "qin_p2",
+     "range": "前210—前209",
+     "theme": "沙丘之变与二世继位",
+     "count": 3,
+     "startYear": -210,
+     "endYear": -209
+    },
+    {
+     "id": "qin_p3",
+     "range": "前209—前208",
+     "theme": "陈胜吴广起义与天下反秦",
+     "count": 0,
+     "startYear": -209,
+     "endYear": -208
+    },
+    {
+     "id": "qin_p4",
+     "range": "前208—前207",
+     "theme": "赵高专权与秦军主力覆灭",
+     "count": 2,
+     "startYear": -208,
+     "endYear": -207
+    },
+    {
+     "id": "qin_p5",
+     "range": "前207—前206",
+     "theme": "刘邦入关与秦朝灭亡",
+     "count": 1,
+     "startYear": -207,
+     "endYear": -206
+    }
+   ]
+  },
+  {
+   "key": "xihan",
+   "name": "西汉",
+   "range": "公元前202年—公元8年",
+   "lane": "main",
+   "count": 11,
+   "slots": 7,
+   "empty": 2,
+   "periods": [
+    {
+     "id": "xihan_p1",
+     "range": "前202—前180",
+     "theme": "开国建制与吕后专权",
+     "count": 3,
+     "startYear": -202,
+     "endYear": -179
+    },
+    {
+     "id": "xihan_p2",
+     "range": "前179—前141",
+     "theme": "文景之治与黄老治国",
+     "count": 1,
+     "startYear": -179,
+     "endYear": -140
+    },
+    {
+     "id": "xihan_p3",
+     "range": "前140—前87",
+     "theme": "汉武鼎盛与拓土开疆",
+     "count": 5,
+     "startYear": -140,
+     "endYear": -86
+    },
+    {
+     "id": "xihan_p4",
+     "range": "前86—前49",
+     "theme": "昭宣中兴与西域经营",
+     "count": 1,
+     "startYear": -86,
+     "endYear": -48
+    },
+    {
+     "id": "xihan_p5",
+     "range": "前48—前32",
+     "theme": "元成之世与外戚渐起",
+     "count": 1,
+     "startYear": -48,
+     "endYear": -31
+    },
+    {
+     "id": "xihan_p6",
+     "range": "前31—前7",
+     "theme": "哀平衰微与王莽崛起",
+     "count": 0,
+     "startYear": -31,
+     "endYear": -6
+    },
+    {
+     "id": "xihan_p7",
+     "range": "前6—公元8",
+     "theme": "王莽篡汉与西汉终结",
+     "count": 0,
+     "startYear": -6,
+     "endYear": 8
+    }
+   ]
+  },
+  {
+   "key": "xin",
+   "name": "新朝",
+   "range": "9—23",
+   "lane": "main",
+   "count": 3,
+   "slots": 1,
+   "empty": 0,
+   "periods": [
+    {
+     "id": "xin_p1",
+     "range": "9—23",
+     "theme": "王莽改制与短命新朝",
+     "count": 3,
+     "startYear": 9,
+     "endYear": 23
+    }
+   ]
+  },
+  {
+   "key": "donghan",
+   "name": "东汉",
+   "range": "公元25年—220年",
+   "lane": "main",
+   "count": 11,
+   "slots": 8,
+   "empty": 1,
+   "periods": [
+    {
+     "id": "donghan_p1",
+     "range": "25—36",
+     "theme": "光武中兴与统一战争",
+     "count": 2,
+     "startYear": 25,
+     "endYear": 37
+    },
+    {
+     "id": "donghan_p2",
+     "range": "37—75",
+     "theme": "明章之治与国力鼎盛",
+     "count": 1,
+     "startYear": 37,
+     "endYear": 76
+    },
+    {
+     "id": "donghan_p3",
+     "range": "76—105",
+     "theme": "和帝亲政与宦官外戚初斗",
+     "count": 2,
+     "startYear": 76,
+     "endYear": 106
+    },
+    {
+     "id": "donghan_p4",
+     "range": "106—144",
+     "theme": "安顺之际的动荡与羌乱",
+     "count": 1,
+     "startYear": 106,
+     "endYear": 145
+    },
+    {
+     "id": "donghan_p5",
+     "range": "145—167",
+     "theme": "梁冀专权与党锢之祸",
+     "count": 0,
+     "startYear": 145,
+     "endYear": 168
+    },
+    {
+     "id": "donghan_p6",
+     "range": "168—184",
+     "theme": "桓灵昏政与黄巾起义",
+     "count": 2,
+     "startYear": 168,
+     "endYear": 185
+    },
+    {
+     "id": "donghan_p7",
+     "range": "185—196",
+     "theme": "董卓乱政与群雄割据",
+     "count": 1,
+     "startYear": 185,
+     "endYear": 197
+    },
+    {
+     "id": "donghan_p8",
+     "range": "197—220",
+     "theme": "三国鼎立与汉室终结",
+     "count": 2,
+     "startYear": 197,
+     "endYear": 220
+    }
+   ]
+  },
+  {
+   "key": "sanguo",
+   "name": "三国",
+   "range": "公元220年—280年",
+   "lane": "main",
+   "count": 7,
+   "slots": 6,
+   "empty": 2,
+   "periods": [
+    {
+     "id": "sanguo_p1",
+     "range": "220—226",
+     "theme": "曹魏代汉，三国鼎立格局初定",
+     "count": 2,
+     "startYear": 220,
+     "endYear": 227
+    },
+    {
+     "id": "sanguo_p2",
+     "range": "227—234",
+     "theme": "诸葛亮北伐与蜀汉战略巅峰",
+     "count": 2,
+     "startYear": 227,
+     "endYear": 235
+    },
+    {
+     "id": "sanguo_p3",
+     "range": "235—249",
+     "theme": "魏国内政巩固与司马懿崛起",
+     "count": 0,
+     "startYear": 235,
+     "endYear": 250
+    },
+    {
+     "id": "sanguo_p4",
+     "range": "250—263",
+     "theme": "蜀汉衰落与曹魏权臣更迭",
+     "count": 2,
+     "startYear": 250,
+     "endYear": 264
+    },
+    {
+     "id": "sanguo_p5",
+     "range": "264—279",
+     "theme": "司马氏代魏与西晋建立，蜀吴相继灭亡",
+     "count": 1,
+     "startYear": 264,
+     "endYear": 280
+    },
+    {
+     "id": "sanguo_p6",
+     "range": "280—280",
+     "theme": "西晋灭吴，三国归晋统一",
+     "count": 0,
+     "startYear": 280,
+     "endYear": 280
+    }
+   ]
+  },
+  {
+   "key": "liangjin",
+   "name": "两晋南北朝",
+   "range": "公元265年—589年",
+   "lane": "main",
+   "count": 13,
+   "slots": 8,
+   "empty": 2,
+   "periods": [
+    {
+     "id": "liangjin_p1",
+     "range": "265—280",
+     "theme": "西晋开国与三国一统",
+     "count": 0,
+     "startYear": 265,
+     "endYear": 280
+    },
+    {
+     "id": "liangjin_p2",
+     "range": "280—291",
+     "theme": "太康繁荣与八王之乱前夜",
+     "count": 0,
+     "startYear": 280,
+     "endYear": 291
+    },
+    {
+     "id": "liangjin_p3",
+     "range": "291—306",
+     "theme": "八王之乱与西晋内崩",
+     "count": 1,
+     "startYear": 291,
+     "endYear": 307
+    },
+    {
+     "id": "liangjin_p4",
+     "range": "307—316",
+     "theme": "永嘉之乱与西晋灭亡",
+     "count": 3,
+     "startYear": 307,
+     "endYear": 317
+    },
+    {
+     "id": "liangjin_p5",
+     "range": "317—383",
+     "theme": "东晋立国与淝水之战前对峙",
+     "count": 2,
+     "startYear": 317,
+     "endYear": 383
+    },
+    {
+     "id": "liangjin_p6",
+     "range": "383—420",
+     "theme": "淝水战后南北裂变与东晋衰亡",
+     "count": 2,
+     "startYear": 383,
+     "endYear": 420
+    },
+    {
+     "id": "liangjin_p7",
+     "range": "420—479",
+     "theme": "南朝宋齐更迭与北朝对峙",
+     "count": 2,
+     "startYear": 420,
+     "endYear": 479
+    },
+    {
+     "id": "liangjin_p8",
+     "range": "479—589",
+     "theme": "梁陈兴衰与隋统一南北",
+     "count": 3,
+     "startYear": 479,
+     "endYear": 589
+    }
+   ]
+  },
+  {
+   "key": "sui",
+   "name": "隋朝",
+   "range": "公元581年—618年",
+   "lane": "main",
+   "count": 10,
+   "slots": 6,
+   "empty": 3,
+   "periods": [
+    {
+     "id": "sui_p1",
+     "range": "581—589",
+     "theme": "隋朝开国与统一南北",
+     "count": 4,
+     "startYear": 581,
+     "endYear": 589
+    },
+    {
+     "id": "sui_p2",
+     "range": "589—604",
+     "theme": "开皇之治与制度奠基",
+     "count": 0,
+     "startYear": 589,
+     "endYear": 604
+    },
+    {
+     "id": "sui_p3",
+     "range": "604—612",
+     "theme": "大业前期：营建东都与开凿运河",
+     "count": 1,
+     "startYear": 604,
+     "endYear": 612
+    },
+    {
+     "id": "sui_p4",
+     "range": "612—614",
+     "theme": "三征高句丽与民力透支",
+     "count": 0,
+     "startYear": 612,
+     "endYear": 614
+    },
+    {
+     "id": "sui_p5",
+     "range": "614—617",
+     "theme": "民变蜂起与统治危机",
+     "count": 0,
+     "startYear": 614,
+     "endYear": 617
+    },
+    {
+     "id": "sui_p6",
+     "range": "617—618",
+     "theme": "隋末大乱与隋炀帝遇弑",
+     "count": 5,
+     "startYear": 617,
+     "endYear": 618
+    }
+   ]
+  },
+  {
+   "key": "tang",
+   "name": "唐朝",
+   "range": "公元618年—907年",
+   "lane": "main",
+   "count": 20,
+   "slots": 8,
+   "empty": 0,
+   "periods": [
+    {
+     "id": "tang_p1",
+     "range": "618—649",
+     "theme": "开国奠基与贞观之治",
+     "count": 4,
+     "startYear": 618,
+     "endYear": 650
+    },
+    {
+     "id": "tang_p2",
+     "range": "650—683",
+     "theme": "高宗承业与武后崛起",
+     "count": 3,
+     "startYear": 650,
+     "endYear": 684
+    },
+    {
+     "id": "tang_p3",
+     "range": "684—705",
+     "theme": "武周革命与女皇时代",
+     "count": 1,
+     "startYear": 684,
+     "endYear": 706
+    },
+    {
+     "id": "tang_p4",
+     "range": "706—755",
+     "theme": "开元盛世与天宝繁华",
+     "count": 5,
+     "startYear": 706,
+     "endYear": 756
+    },
+    {
+     "id": "tang_p5",
+     "range": "756—762",
+     "theme": "安史之乱与帝国转折",
+     "count": 1,
+     "startYear": 756,
+     "endYear": 763
+    },
+    {
+     "id": "tang_p6",
+     "range": "763—820",
+     "theme": "中唐中兴与藩镇割据",
+     "count": 1,
+     "startYear": 763,
+     "endYear": 821
+    },
+    {
+     "id": "tang_p7",
+     "range": "821—859",
+     "theme": "甘露之变与牛李党争",
+     "count": 3,
+     "startYear": 821,
+     "endYear": 860
+    },
+    {
+     "id": "tang_p8",
+     "range": "860—907",
+     "theme": "黄巢起义与王朝覆灭",
+     "count": 2,
+     "startYear": 860,
+     "endYear": 907
+    }
+   ]
+  },
+  {
+   "key": "wudai",
+   "name": "五代十国",
+   "range": "公元907年—979年",
+   "lane": "main",
+   "count": 6,
+   "slots": 6,
+   "empty": 3,
+   "periods": [
+    {
+     "id": "wudai_p1",
+     "range": "907—923",
+     "theme": "后梁代唐与北方混战开启",
+     "count": 3,
+     "startYear": 907,
+     "endYear": 923
+    },
+    {
+     "id": "wudai_p2",
+     "range": "923—936",
+     "theme": "后唐灭梁，沙陀势力主导中原",
+     "count": 0,
+     "startYear": 923,
+     "endYear": 936
+    },
+    {
+     "id": "wudai_p3",
+     "range": "936—947",
+     "theme": "石晋割燕云，契丹入主中原",
+     "count": 0,
+     "startYear": 936,
+     "endYear": 947
+    },
+    {
+     "id": "wudai_p4",
+     "range": "947—951",
+     "theme": "后汉短祚，郭威代汉建周",
+     "count": 0,
+     "startYear": 947,
+     "endYear": 951
+    },
+    {
+     "id": "wudai_p5",
+     "range": "951—960",
+     "theme": "后周改革，世宗北伐与统一前奏",
+     "count": 2,
+     "startYear": 951,
+     "endYear": 960
+    },
+    {
+     "id": "wudai_p6",
+     "range": "960—979",
+     "theme": "北宋建立，南方诸国次第削平",
+     "count": 1,
+     "startYear": 960,
+     "endYear": 979
+    }
+   ]
+  },
+  {
+   "key": "song",
+   "name": "宋朝",
+   "range": "公元960年—1279年",
+   "lane": "main",
+   "count": 28,
+   "slots": 8,
+   "empty": 1,
+   "periods": [
+    {
+     "id": "song_p1",
+     "range": "960—976",
+     "theme": "北宋开国与统一战争",
+     "count": 0,
+     "startYear": 960,
+     "endYear": 976
+    },
+    {
+     "id": "song_p2",
+     "range": "976—1022",
+     "theme": "太宗真宗朝与澶渊之盟",
+     "count": 1,
+     "startYear": 976,
+     "endYear": 1022
+    },
+    {
+     "id": "song_p3",
+     "range": "1022—1067",
+     "theme": "仁宗英宗朝：庆历新政与文治高峰",
+     "count": 5,
+     "startYear": 1022,
+     "endYear": 1067
+    },
+    {
+     "id": "song_p4",
+     "range": "1067—1085",
+     "theme": "神宗朝：王安石变法与新旧党争",
+     "count": 3,
+     "startYear": 1067,
+     "endYear": 1085
+    },
+    {
+     "id": "song_p5",
+     "range": "1085—1127",
+     "theme": "哲宗徽宗钦宗朝：党争加剧至靖康之变",
+     "count": 9,
+     "startYear": 1085,
+     "endYear": 1127
+    },
+    {
+     "id": "song_p6",
+     "range": "1127—1162",
+     "theme": "南宋建立与宋金和战（绍兴和议）",
+     "count": 3,
+     "startYear": 1127,
+     "endYear": 1162
+    },
+    {
+     "id": "song_p7",
+     "range": "1162—1224",
+     "theme": "孝宗光宗宁宗朝：乾淳之治与开禧北伐",
+     "count": 2,
+     "startYear": 1162,
+     "endYear": 1224
+    },
+    {
+     "id": "song_p8",
+     "range": "1224—1279",
+     "theme": "理宗度宗至崖山：联蒙灭金与南宋灭亡",
+     "count": 5,
+     "startYear": 1224,
+     "endYear": 1279
+    }
+   ]
+  },
+  {
+   "key": "yuan",
+   "name": "元朝",
+   "range": "公元1271年—1368年",
+   "lane": "main",
+   "count": 8,
+   "slots": 7,
+   "empty": 2,
+   "periods": [
+    {
+     "id": "yuan_p1",
+     "range": "1271—1276",
+     "theme": "建国与灭宋统一",
+     "count": 2,
+     "startYear": 1271,
+     "endYear": 1276
+    },
+    {
+     "id": "yuan_p2",
+     "range": "1276—1294",
+     "theme": "世祖治世与制度奠基",
+     "count": 1,
+     "startYear": 1276,
+     "endYear": 1294
+    },
+    {
+     "id": "yuan_p3",
+     "range": "1294—1307",
+     "theme": "成宗守成与平稳过渡",
+     "count": 3,
+     "startYear": 1294,
+     "endYear": 1307
+    },
+    {
+     "id": "yuan_p4",
+     "range": "1307—1328",
+     "theme": "武仁相承与权臣更迭",
+     "count": 0,
+     "startYear": 1307,
+     "endYear": 1328
+    },
+    {
+     "id": "yuan_p5",
+     "range": "1328—1333",
+     "theme": "两都之战与帝位频换",
+     "count": 0,
+     "startYear": 1328,
+     "endYear": 1333
+    },
+    {
+     "id": "yuan_p6",
+     "range": "1333—1351",
+     "theme": "顺帝初政与脱脱更化",
+     "count": 1,
+     "startYear": 1333,
+     "endYear": 1351
+    },
+    {
+     "id": "yuan_p7",
+     "range": "1351—1368",
+     "theme": "红巾起义与王朝倾覆",
+     "count": 1,
+     "startYear": 1351,
+     "endYear": 1368
+    }
+   ]
+  },
+  {
+   "key": "ming",
+   "name": "明朝",
+   "range": "公元1368年—1644年",
+   "lane": "main",
+   "count": 12,
+   "slots": 8,
+   "empty": 3,
+   "periods": [
+    {
+     "id": "ming_p1",
+     "range": "1368—1398",
+     "theme": "洪武开国与制度奠基",
+     "count": 1,
+     "startYear": 1368,
+     "endYear": 1399
+    },
+    {
+     "id": "ming_p2",
+     "range": "1399—1402",
+     "theme": "靖难之役与皇权更迭",
+     "count": 1,
+     "startYear": 1399,
+     "endYear": 1403
+    },
+    {
+     "id": "ming_p3",
+     "range": "1403—1424",
+     "theme": "永乐盛世与迁都北京",
+     "count": 2,
+     "startYear": 1403,
+     "endYear": 1425
+    },
+    {
+     "id": "ming_p4",
+     "range": "1425—1435",
+     "theme": "仁宣之治与守成过渡",
+     "count": 0,
+     "startYear": 1425,
+     "endYear": 1436
+    },
+    {
+     "id": "ming_p5",
+     "range": "1436—1449",
+     "theme": "英宗初政与土木之变",
+     "count": 1,
+     "startYear": 1436,
+     "endYear": 1450
+    },
+    {
+     "id": "ming_p6",
+     "range": "1450—1464",
+     "theme": "景泰中兴与夺门复辟",
+     "count": 0,
+     "startYear": 1450,
+     "endYear": 1465
+    },
+    {
+     "id": "ming_p7",
+     "range": "1465—1521",
+     "theme": "成弘治世至正德乱局",
+     "count": 0,
+     "startYear": 1465,
+     "endYear": 1522
+    },
+    {
+     "id": "ming_p8",
+     "range": "1522—1644",
+     "theme": "嘉靖至崇祯的衰变与灭亡",
+     "count": 7,
+     "startYear": 1522,
+     "endYear": 1644
+    }
+   ]
+  },
+  {
+   "key": "qing",
+   "name": "清朝",
+   "range": "公元1636年—1840年",
+   "lane": "main",
+   "count": 19,
+   "slots": 8,
+   "empty": 3,
+   "periods": [
+    {
+     "id": "qing_p1",
+     "range": "1636—1644",
+     "theme": "后金改清与入关定鼎",
+     "count": 4,
+     "startYear": 1636,
+     "endYear": 1644
+    },
+    {
+     "id": "qing_p2",
+     "range": "1644—1683",
+     "theme": "定鼎中原与削平三藩",
+     "count": 2,
+     "startYear": 1644,
+     "endYear": 1683
+    },
+    {
+     "id": "qing_p3",
+     "range": "1683—1722",
+     "theme": "康雍乾盛世之奠基与开拓",
+     "count": 3,
+     "startYear": 1683,
+     "endYear": 1722
+    },
+    {
+     "id": "qing_p4",
+     "range": "1722—1796",
+     "theme": "盛世巅峰与帝国极盛",
+     "count": 8,
+     "startYear": 1722,
+     "endYear": 1796
+    },
+    {
+     "id": "qing_p5",
+     "range": "1796—1840",
+     "theme": "由盛转衰与白莲教起义",
+     "count": 2,
+     "startYear": 1796,
+     "endYear": 1840
+    },
+    {
+     "id": "qing_p6",
+     "range": "1840—1864",
+     "theme": "鸦片战争与太平天国冲击",
+     "count": 0,
+     "startYear": 1840,
+     "endYear": 1864
+    },
+    {
+     "id": "qing_p7",
+     "range": "1864—1895",
+     "theme": "洋务自强与甲午战败",
+     "count": 0,
+     "startYear": 1864,
+     "endYear": 1895
+    },
+    {
+     "id": "qing_p8",
+     "range": "1895—1912",
+     "theme": "维新变法、新政与王朝覆灭",
+     "count": 0,
+     "startYear": 1895,
+     "endYear": 1840
+    }
+   ]
+  },
+  {
+   "key": "jindai",
+   "name": "近代",
+   "range": "公元1840年—1949年",
+   "lane": "main",
+   "count": 155,
+   "slots": 8,
+   "empty": 0,
+   "periods": [
+    {
+     "id": "jindai_p1",
+     "range": "1840—1860",
+     "theme": "国门洞开与鸦片战争",
+     "count": 20,
+     "startYear": 1840,
+     "endYear": 1861
+    },
+    {
+     "id": "jindai_p2",
+     "range": "1861—1894",
+     "theme": "洋务自强与边疆危机",
+     "count": 21,
+     "startYear": 1861,
+     "endYear": 1895
+    },
+    {
+     "id": "jindai_p3",
+     "range": "1895—1911",
+     "theme": "甲午创痛与变法革命",
+     "count": 30,
+     "startYear": 1895,
+     "endYear": 1912
+    },
+    {
+     "id": "jindai_p4",
+     "range": "1912—1916",
+     "theme": "共和初立与洪宪帝制",
+     "count": 10,
+     "startYear": 1912,
+     "endYear": 1917
+    },
+    {
+     "id": "jindai_p5",
+     "range": "1917—1927",
+     "theme": "军阀混战与五四新潮",
+     "count": 25,
+     "startYear": 1917,
+     "endYear": 1928
+    },
+    {
+     "id": "jindai_p6",
+     "range": "1928—1937",
+     "theme": "南京十年与红区崛起",
+     "count": 19,
+     "startYear": 1928,
+     "endYear": 1937
+    },
+    {
+     "id": "jindai_p7",
+     "range": "1937—1945",
+     "theme": "全面抗战与民族救亡",
+     "count": 25,
+     "startYear": 1937,
+     "endYear": 1946
+    },
+    {
+     "id": "jindai_p8",
+     "range": "1946—1949",
+     "theme": "内战决胜与新中国诞生",
+     "count": 5,
+     "startYear": 1946,
+     "endYear": 1949
+    }
+   ]
+  },
+  {
+   "key": "prc",
+   "name": "中华人民共和国",
+   "range": "1949—1978",
+   "lane": "main",
+   "count": 62,
+   "slots": 4,
+   "empty": 0,
+   "periods": [
+    {
+     "id": "prc_p1",
+     "range": "1949—1956",
+     "theme": "建政与社会主义改造",
+     "count": 43,
+     "startYear": 1949,
+     "endYear": 1956
+    },
+    {
+     "id": "prc_p2",
+     "range": "1956—1966",
+     "theme": "十年探索：跃进、调整与曲折",
+     "count": 9,
+     "startYear": 1956,
+     "endYear": 1966
+    },
+    {
+     "id": "prc_p3",
+     "range": "1966—1976",
+     "theme": "文化大革命十年",
+     "count": 5,
+     "startYear": 1966,
+     "endYear": 1976
+    },
+    {
+     "id": "prc_p4",
+     "range": "1976—1978",
+     "theme": "转折前夜：从徘徊到改革",
+     "count": 5,
+     "startYear": 1976,
+     "endYear": 1978
+    }
+   ]
+  },
+  {
+   "key": "contemporary",
+   "name": "改革开放与当代",
+   "range": "1978—今",
+   "lane": "main",
+   "count": 41,
+   "slots": 4,
+   "empty": 0,
+   "periods": [
+    {
+     "id": "contemporary_p1",
+     "range": "1978—1992",
+     "theme": "改革开放启动：农村、特区与思想解放",
+     "count": 21,
+     "startYear": 1978,
+     "endYear": 1992
+    },
+    {
+     "id": "contemporary_p2",
+     "range": "1992—2001",
+     "theme": "市场经济体制的确立与国企改革",
+     "count": 6,
+     "startYear": 1992,
+     "endYear": 2001
+    },
+    {
+     "id": "contemporary_p3",
+     "range": "2001—2012",
+     "theme": "入世、城镇化与高速增长",
+     "count": 7,
+     "startYear": 2001,
+     "endYear": 2012
+    },
+    {
+     "id": "contemporary_p4",
+     "range": "2012—2026",
+     "theme": "新时代：结构调整与全球角色",
+     "count": 7,
+     "startYear": 2012,
+     "endYear": 2026
+    }
+   ]
+  }
+ ],
+ "world": [
+  {
+   "key": "prehistoric",
+   "name": "史前世界",
+   "range": "约前8000—前3500",
+   "lane": "main",
+   "count": 4,
+   "slots": 2,
+   "empty": 1,
+   "periods": [
+    {
+     "id": "prehistoric_p1",
+     "range": "前8000—前5000",
+     "theme": "农业起源：新月沃地、长江黄河流域与美洲",
+     "count": 0,
+     "startYear": -8000,
+     "endYear": -5000
+    },
+    {
+     "id": "prehistoric_p2",
+     "range": "前5000—前3500",
+     "theme": "早期城市、冶铜与文字前夜",
+     "count": 4,
+     "startYear": -5000,
+     "endYear": -3500
+    }
+   ]
+  },
+  {
+   "key": "mesopotamia",
+   "name": "美索不达米亚",
+   "range": "约公元前3500年—前539年",
+   "lane": "main",
+   "count": 38,
+   "slots": 6,
+   "empty": 0,
+   "periods": [
+    {
+     "id": "mesopotamia_p1",
+     "range": "公元前3500—前2334",
+     "theme": "文明初啼：苏美尔城邦与楔形文字的诞生",
+     "count": 12,
+     "startYear": -3500,
+     "endYear": -2334
+    },
+    {
+     "id": "mesopotamia_p2",
+     "range": "公元前2334—前2000",
+     "theme": "天下一统：阿卡德帝国与乌尔第三王朝",
+     "count": 3,
+     "startYear": -2334,
+     "endYear": -1894
+    },
+    {
+     "id": "mesopotamia_p3",
+     "range": "公元前1894—前1595",
+     "theme": "法典之光：古巴比伦王国与汉谟拉比时代",
+     "count": 6,
+     "startYear": -1894,
+     "endYear": -1365
+    },
+    {
+     "id": "mesopotamia_p4",
+     "range": "公元前1365—前1000",
+     "theme": "铁血淬炼：中亚述崛起与海上民族动荡",
+     "count": 6,
+     "startYear": -1365,
+     "endYear": -911
+    },
+    {
+     "id": "mesopotamia_p5",
+     "range": "公元前911—前609",
+     "theme": "帝国巅峰：新亚述的铁腕与覆灭",
+     "count": 4,
+     "startYear": -911,
+     "endYear": -626
+    },
+    {
+     "id": "mesopotamia_p6",
+     "range": "公元前626—前539",
+     "theme": "最后的辉煌：新巴比伦与波斯征服",
+     "count": 7,
+     "startYear": -626,
+     "endYear": -539
+    }
+   ]
+  },
+  {
+   "key": "egypt",
+   "name": "古埃及",
+   "range": "约公元前3100年—前30年",
+   "lane": "main",
+   "count": 26,
+   "slots": 5,
+   "empty": 0,
+   "periods": [
+    {
+     "id": "egypt_p1",
+     "range": "公元前3100—前2686",
+     "theme": "南北统一：尼罗河畔诞生第一个王国",
+     "count": 2,
+     "startYear": -3100,
+     "endYear": -2686
+    },
+    {
+     "id": "egypt_p2",
+     "range": "公元前2686—前2181",
+     "theme": "金字塔时代：法老的永生赌局",
+     "count": 5,
+     "startYear": -2686,
+     "endYear": -2055
+    },
+    {
+     "id": "egypt_p3",
+     "range": "公元前2055—前1650",
+     "theme": "中王国复兴：乱世之后的重建",
+     "count": 1,
+     "startYear": -2055,
+     "endYear": -1550
+    },
+    {
+     "id": "egypt_p4",
+     "range": "公元前1550—前1069",
+     "theme": "新王国：战神法老与黄金帝国",
+     "count": 10,
+     "startYear": -1550,
+     "endYear": -747
+    },
+    {
+     "id": "egypt_p5",
+     "range": "公元前747—前30",
+     "theme": "王朝落幕：艳后的最后赌局",
+     "count": 8,
+     "startYear": -747,
+     "endYear": -30
+    }
+   ]
+  },
+  {
+   "key": "greece",
+   "name": "古希腊",
+   "range": "约前3000—前146",
+   "lane": "main",
+   "count": 26,
+   "slots": 6,
+   "empty": 0,
+   "periods": [
+    {
+     "id": "greece_p0",
+     "range": "约前3000—前800",
+     "theme": "爱琴文明：克里特宫殿与迈锡尼的黄金面具",
+     "count": 6,
+     "startYear": -3000,
+     "endYear": -800
+    },
+    {
+     "id": "greece_p1",
+     "range": "公元前800—前500",
+     "theme": "古风时代：城邦兴起与希腊世界的成型",
+     "count": 5,
+     "startYear": -800,
+     "endYear": -499
+    },
+    {
+     "id": "greece_p2",
+     "range": "公元前499—前479",
+     "theme": "希波战争：小城邦硬撼大帝国",
+     "count": 4,
+     "startYear": -499,
+     "endYear": -478
+    },
+    {
+     "id": "greece_p3",
+     "range": "公元前478—前431",
+     "theme": "雅典黄金时代：民主、艺术与思想的巅峰",
+     "count": 2,
+     "startYear": -478,
+     "endYear": -431
+    },
+    {
+     "id": "greece_p4",
+     "range": "公元前431—前404",
+     "theme": "伯罗奔尼撒战争：希腊人的自相残杀",
+     "count": 3,
+     "startYear": -431,
+     "endYear": -356
+    },
+    {
+     "id": "greece_p5",
+     "range": "公元前356—前146",
+     "theme": "亚历山大与希腊化时代：从征服世界到罗马征服",
+     "count": 6,
+     "startYear": -356,
+     "endYear": -146
+    }
+   ]
+  },
+  {
+   "key": "india",
+   "name": "古印度",
+   "range": "约公元前2600年—公元185年",
+   "lane": "main",
+   "count": 17,
+   "slots": 5,
+   "empty": 0,
+   "periods": [
+    {
+     "id": "india_p1",
+     "range": "公元前2600—前1900",
+     "theme": "印度河文明：没有文字的超级都市",
+     "count": 8,
+     "startYear": -2600,
+     "endYear": -1500
+    },
+    {
+     "id": "india_p2",
+     "range": "公元前1500—前600",
+     "theme": "吠陀时代：草原外来者写下神圣经典",
+     "count": 1,
+     "startYear": -1500,
+     "endYear": -600
+    },
+    {
+     "id": "india_p3",
+     "range": "公元前600—前400",
+     "theme": "列国时代：国王、富商与出走者",
+     "count": 3,
+     "startYear": -600,
+     "endYear": -400
+    },
+    {
+     "id": "india_p4",
+     "range": "公元前400—前321",
+     "theme": "通往帝国：难陀王朝与西方来客",
+     "count": 1,
+     "startYear": -400,
+     "endYear": -321
+    },
+    {
+     "id": "india_p5",
+     "range": "公元前321—前185",
+     "theme": "孔雀王朝：从刺客到转轮圣王",
+     "count": 4,
+     "startYear": -321,
+     "endYear": 185
+    }
+   ]
+  },
+  {
+   "key": "americas",
+   "name": "美洲古文明",
+   "range": "约公元前1200年—公元1532年",
+   "lane": "main",
+   "count": 19,
+   "slots": 5,
+   "empty": 1,
+   "periods": [
+    {
+     "id": "americas_p1",
+     "range": "公元前1200—前400",
+     "theme": "文明曙光：奥尔梅克与中美洲之母文明",
+     "count": 6,
+     "startYear": -1200,
+     "endYear": 250
+    },
+    {
+     "id": "americas_p2",
+     "range": "250—900",
+     "theme": "双城记：特奥蒂瓦坎与玛雅古典期",
+     "count": 4,
+     "startYear": 250,
+     "endYear": 900
+    },
+    {
+     "id": "americas_p3",
+     "range": "900—1325",
+     "theme": "诸城并起：玛雅后古典与托尔特克霸权",
+     "count": 2,
+     "startYear": 900,
+     "endYear": 1325
+    },
+    {
+     "id": "americas_p4",
+     "range": "1325—1521",
+     "theme": "湖上霸权：阿兹特克帝国的崛起与毁灭",
+     "count": 0,
+     "startYear": 1325,
+     "endYear": 1438
+    },
+    {
+     "id": "americas_p5",
+     "range": "1438—1532",
+     "theme": "山巅帝国：印加的扩张与西班牙征服",
+     "count": 7,
+     "startYear": 1438,
+     "endYear": 1532
+    }
+   ]
+  },
+  {
+   "key": "rome",
+   "name": "古罗马",
+   "range": "公元前753年—公元476年",
+   "lane": "main",
+   "count": 42,
+   "slots": 5,
+   "empty": 0,
+   "periods": [
+    {
+     "id": "rome_p1",
+     "range": "公元前753—前264",
+     "theme": "建城与王政终结：台伯河畔的小村如何吞并意大利",
+     "count": 11,
+     "startYear": -753,
+     "endYear": -264
+    },
+    {
+     "id": "rome_p2",
+     "range": "公元前264—前146",
+     "theme": "布匿战争：罗马与迦太基的地中海生死局",
+     "count": 8,
+     "startYear": -264,
+     "endYear": -133
+    },
+    {
+     "id": "rome_p3",
+     "range": "公元前133—前44",
+     "theme": "共和国危机：内斗、军头与凯撒的卢比孔河",
+     "count": 6,
+     "startYear": -133,
+     "endYear": -27
+    },
+    {
+     "id": "rome_p4",
+     "range": "公元前27—180",
+     "theme": "帝国黄金时代：从奥古斯都到五贤帝的和平两百年",
+     "count": 6,
+     "startYear": -27,
+     "endYear": 180
+    },
+    {
+     "id": "rome_p5",
+     "range": "180—476",
+     "theme": "危机与衰亡：三世纪动乱到蛮族踏平永恒之城",
+     "count": 11,
+     "startYear": 180,
+     "endYear": 476
+    }
+   ]
+  },
+  {
+   "key": "byzantium",
+   "name": "拜占庭",
+   "range": "公元330年—1453年",
+   "lane": "main",
+   "count": 8,
+   "slots": 5,
+   "empty": 1,
+   "periods": [
+    {
+     "id": "byzantium_p1",
+     "range": "330—527",
+     "theme": "帝国转身：从罗马旧城到君士坦丁堡",
+     "count": 2,
+     "startYear": 330,
+     "endYear": 527
+    },
+    {
+     "id": "byzantium_p2",
+     "range": "527—565",
+     "theme": "查士丁尼时代：最后一次光复罗马的梦",
+     "count": 1,
+     "startYear": 527,
+     "endYear": 610
+    },
+    {
+     "id": "byzantium_p3",
+     "range": "610—717",
+     "theme": "生死存亡：希拉克略与阿拉伯大冲击",
+     "count": 0,
+     "startYear": 610,
+     "endYear": 867
+    },
+    {
+     "id": "byzantium_p4",
+     "range": "867—1056",
+     "theme": "马其顿王朝：拜占庭的黄金复兴",
+     "count": 2,
+     "startYear": 867,
+     "endYear": 1071
+    },
+    {
+     "id": "byzantium_p5",
+     "range": "1071—1453",
+     "theme": "落日余晖：十字军东侵与帝国终局",
+     "count": 3,
+     "startYear": 1071,
+     "endYear": 1453
+    }
+   ]
+  },
+  {
+   "key": "medieval",
+   "name": "中世纪欧洲",
+   "range": "公元476年—1453年",
+   "lane": "main",
+   "count": 29,
+   "slots": 5,
+   "empty": 0,
+   "periods": [
+    {
+     "id": "medieval_p1",
+     "range": "476—768",
+     "theme": "蛮族王国与黑暗时代：罗马倒下之后谁来接盘",
+     "count": 5,
+     "startYear": 476,
+     "endYear": 768
+    },
+    {
+     "id": "medieval_p2",
+     "range": "768—1000",
+     "theme": "查理曼与封建制确立：欧洲之父的拼图游戏",
+     "count": 4,
+     "startYear": 768,
+     "endYear": 1000
+    },
+    {
+     "id": "medieval_p3",
+     "range": "1000—1200",
+     "theme": "教会权势与十字军：上帝之剑出鞘",
+     "count": 7,
+     "startYear": 1000,
+     "endYear": 1200
+    },
+    {
+     "id": "medieval_p4",
+     "range": "1200—1347",
+     "theme": "中世纪盛世与大学兴起：光明短暂的高光时刻",
+     "count": 6,
+     "startYear": 1200,
+     "endYear": 1347
+    },
+    {
+     "id": "medieval_p5",
+     "range": "1347—1453",
+     "theme": "黑死病与百年战争：旧世界在废墟上谢幕",
+     "count": 7,
+     "startYear": 1347,
+     "endYear": 1453
+    }
+   ]
+  },
+  {
+   "key": "islam",
+   "name": "伊斯兰文明",
+   "range": "公元610年—1258年",
+   "lane": "main",
+   "count": 46,
+   "slots": 5,
+   "empty": 0,
+   "periods": [
+    {
+     "id": "islam_p1",
+     "range": "公元610—661",
+     "theme": "沙漠中的启示：从麦加山洞到大帝国雏形",
+     "count": 9,
+     "startYear": 610,
+     "endYear": 661
+    },
+    {
+     "id": "islam_p2",
+     "range": "公元661—750",
+     "theme": "大马士革的新月：倭马亚王朝大扩张",
+     "count": 5,
+     "startYear": 661,
+     "endYear": 750
+    },
+    {
+     "id": "islam_p3",
+     "range": "公元750—945",
+     "theme": "巴格达之光：阿拔斯黄金时代",
+     "count": 7,
+     "startYear": 750,
+     "endYear": 945
+    },
+    {
+     "id": "islam_p4",
+     "range": "公元945—1099",
+     "theme": "哈里发成了吉祥物：分裂时代与塞尔柱崛起",
+     "count": 11,
+     "startYear": 945,
+     "endYear": 1099
+    },
+    {
+     "id": "islam_p5",
+     "range": "公元1099—1258",
+     "theme": "血与火的两百年：十字军东征与蒙古西征",
+     "count": 14,
+     "startYear": 1099,
+     "endYear": 1258
+    }
+   ]
+  },
+  {
+   "key": "mongol",
+   "name": "蒙古帝国与欧亚",
+   "range": "公元1206年—1368年",
+   "lane": "main",
+   "count": 3,
+   "slots": 4,
+   "empty": 1,
+   "periods": [
+    {
+     "id": "mongol_p1",
+     "range": "1206—1227",
+     "theme": "成吉思汗崛起：草原孤儿的逆袭",
+     "count": 1,
+     "startYear": 1206,
+     "endYear": 1227
+    },
+    {
+     "id": "mongol_p2",
+     "range": "1227—1260",
+     "theme": "三次西征与四大汗国：马蹄踏到多瑙河",
+     "count": 1,
+     "startYear": 1227,
+     "endYear": 1260
+    },
+    {
+     "id": "mongol_p3",
+     "range": "1260—1300",
+     "theme": "帝国治理与欧亚商路：蒙古治下的和平",
+     "count": 0,
+     "startYear": 1260,
+     "endYear": 1300
+    },
+    {
+     "id": "mongol_p4",
+     "range": "1300—1368",
+     "theme": "分裂衰亡与帖木儿：商路变黑死病之路",
+     "count": 1,
+     "startYear": 1300,
+     "endYear": 1368
+    }
+   ]
+  },
+  {
+   "key": "renaissance",
+   "name": "文艺复兴与宗教改革",
+   "range": "公元1300年—1648年",
+   "lane": "main",
+   "count": 24,
+   "slots": 4,
+   "empty": 1,
+   "periods": [
+    {
+     "id": "renaissance_p1",
+     "range": "1300—1400",
+     "theme": "黑夜里的第一束光：但丁与意大利城邦觉醒",
+     "count": 0,
+     "startYear": 1300,
+     "endYear": 1400
+    },
+    {
+     "id": "renaissance_p2",
+     "range": "1400—1517",
+     "theme": "黄金时代：巨匠、美第奇与印刷革命",
+     "count": 6,
+     "startYear": 1400,
+     "endYear": 1517
+    },
+    {
+     "id": "renaissance_p3",
+     "range": "1517—1555",
+     "theme": "宗教改革风暴：一个人的论纲，半个欧洲的战争",
+     "count": 8,
+     "startYear": 1517,
+     "endYear": 1555
+    },
+    {
+     "id": "renaissance_p4",
+     "range": "1555—1648",
+     "theme": "血与火的百年：宗教战争与欧洲新秩序",
+     "count": 10,
+     "startYear": 1555,
+     "endYear": 1648
+    }
+   ]
+  },
+  {
+   "key": "discovery",
+   "name": "大航海与启蒙时代",
+   "range": "公元1450年—1789年",
+   "lane": "main",
+   "count": 38,
+   "slots": 5,
+   "empty": 0,
+   "periods": [
+    {
+     "id": "discovery_p1",
+     "range": "公元1450—1550",
+     "theme": "地理大发现：欧洲驶向未知的海平线",
+     "count": 1,
+     "startYear": 1450,
+     "endYear": 1500
+    },
+    {
+     "id": "discovery_p3",
+     "range": "公元1500—1800",
+     "theme": "中途航道：被贩卖的三百年",
+     "count": 3,
+     "startYear": 1500,
+     "endYear": 1543
+    },
+    {
+     "id": "discovery_p4",
+     "range": "公元1543—1727",
+     "theme": "科学革命：人类重写宇宙说明书",
+     "count": 3,
+     "startYear": 1543,
+     "endYear": 1550
+    },
+    {
+     "id": "discovery_p2",
+     "range": "公元1550—1700",
+     "theme": "白银与火枪：殖民扩张与全球贸易网",
+     "count": 19,
+     "startYear": 1550,
+     "endYear": 1688
+    },
+    {
+     "id": "discovery_p5",
+     "range": "公元1688—1789",
+     "theme": "启蒙运动：理性点燃革命的火种",
+     "count": 12,
+     "startYear": 1688,
+     "endYear": 1789
+    }
+   ]
+  },
+  {
+   "key": "industrial",
+   "name": "工业革命与帝国时代",
+   "range": "公元1760年—1914年",
+   "lane": "main",
+   "count": 95,
+   "slots": 5,
+   "empty": 0,
+   "periods": [
+    {
+     "id": "industrial_p1",
+     "range": "1760—1840",
+     "theme": "蒸汽与棉花：工业革命爆发",
+     "count": 7,
+     "startYear": 1760,
+     "endYear": 1789
+    },
+    {
+     "id": "industrial_p2",
+     "range": "1789—1815",
+     "theme": "革命与皇帝：法国大革命与拿破仑战争",
+     "count": 18,
+     "startYear": 1789,
+     "endYear": 1815
+    },
+    {
+     "id": "industrial_p3",
+     "range": "1815—1871",
+     "theme": "铁血与铁轨：民族主义与帝国扩张",
+     "count": 30,
+     "startYear": 1815,
+     "endYear": 1859
+    },
+    {
+     "id": "industrial_p4",
+     "range": "1859—1900",
+     "theme": "进化与电灯：科学与思想的大爆炸",
+     "count": 15,
+     "startYear": 1859,
+     "endYear": 1871
+    },
+    {
+     "id": "industrial_p5",
+     "range": "1871—1914",
+     "theme": "瓜分世界：帝国主义的狂欢与大战前夜",
+     "count": 25,
+     "startYear": 1871,
+     "endYear": 1914
+    }
+   ]
+  },
+  {
+   "key": "modern",
+   "name": "世界大战与冷战",
+   "range": "公元1914年—1991年",
+   "lane": "main",
+   "count": 125,
+   "slots": 5,
+   "empty": 0,
+   "periods": [
+    {
+     "id": "modern_p1",
+     "range": "公元1914—1918",
+     "theme": "第一次世界大战：帝国在壕沟里流血",
+     "count": 10,
+     "startYear": 1914,
+     "endYear": 1917
+    },
+    {
+     "id": "modern_p2",
+     "range": "公元1917—1923",
+     "theme": "俄国革命：从二月惊雷到苏联诞生",
+     "count": 5,
+     "startYear": 1917,
+     "endYear": 1919
+    },
+    {
+     "id": "modern_p3",
+     "range": "公元1919—1939",
+     "theme": "战间二十年：和约、崩盘与独裁崛起",
+     "count": 22,
+     "startYear": 1919,
+     "endYear": 1939
+    },
+    {
+     "id": "modern_p4",
+     "range": "公元1939—1945",
+     "theme": "第二次世界大战：总体战与核黎明",
+     "count": 9,
+     "startYear": 1939,
+     "endYear": 1945
+    },
+    {
+     "id": "modern_p5",
+     "range": "公元1945—1991",
+     "theme": "冷战：铁幕下的四十六年",
+     "count": 79,
+     "startYear": 1945,
+     "endYear": 1991
+    }
+   ]
+  },
+  {
+   "key": "globalization",
+   "name": "当代全球化",
+   "range": "1991—今",
+   "lane": "main",
+   "count": 29,
+   "slots": 3,
+   "empty": 0,
+   "periods": [
+    {
+     "id": "globalization_p1",
+     "range": "1991—2001",
+     "theme": "单极时刻与全球化扩张",
+     "count": 15,
+     "startYear": 1991,
+     "endYear": 2001
+    },
+    {
+     "id": "globalization_p2",
+     "range": "2001—2008",
+     "theme": "反恐战争与新兴市场崛起",
+     "count": 4,
+     "startYear": 2001,
+     "endYear": 2008
+    },
+    {
+     "id": "globalization_p3",
+     "range": "2008—2026",
+     "theme": "多极转向与区域化重组",
+     "count": 10,
+     "startYear": 2008,
+     "endYear": 2026
+    }
+   ]
+  },
+  {
+   "key": "africa",
+   "name": "非洲",
+   "range": "约前3500—今",
+   "lane": "region",
+   "count": 50,
+   "slots": 5,
+   "empty": 2,
+   "periods": [
+    {
+     "id": "africa_p1",
+     "range": "前3500—500",
+     "theme": "尼罗河之外：班图扩散与诺克文化",
+     "count": 23,
+     "startYear": -3500,
+     "endYear": 500
+    },
+    {
+     "id": "africa_p2",
+     "range": "500—1500",
+     "theme": "王国与商路：加纳、马里、桑海、大津巴布韦",
+     "count": 18,
+     "startYear": 500,
+     "endYear": 1500
+    },
+    {
+     "id": "africa_p3",
+     "range": "1500—1880",
+     "theme": "大西洋奴隶贸易与内陆王国重组",
+     "count": 9,
+     "startYear": 1500,
+     "endYear": 1880
+    },
+    {
+     "id": "africa_p4",
+     "range": "1880—1960",
+     "theme": "瓜分非洲与殖民统治",
+     "count": 0,
+     "startYear": 1880,
+     "endYear": 1960
+    },
+    {
+     "id": "africa_p5",
+     "range": "1960—2026",
+     "theme": "独立、发展与区域冲突",
+     "count": 0,
+     "startYear": 1960,
+     "endYear": 2026
+    }
+   ]
+  },
+  {
+   "key": "central-asia",
+   "name": "中亚",
+   "range": "约前2000—今",
+   "lane": "region",
+   "count": 13,
+   "slots": 5,
+   "empty": 1,
+   "periods": [
+    {
+     "id": "central-asia_p1",
+     "range": "前2000—前550",
+     "theme": "草原与绿洲：游牧、灌溉与早期城市",
+     "count": 3,
+     "startYear": -2000,
+     "endYear": -550
+    },
+    {
+     "id": "central-asia_p2",
+     "range": "前550—750",
+     "theme": "波斯、希腊与突厥的交替",
+     "count": 4,
+     "startYear": -550,
+     "endYear": 750
+    },
+    {
+     "id": "central-asia_p3",
+     "range": "750—1220",
+     "theme": "伊斯兰化与丝绸之路的黄金期",
+     "count": 0,
+     "startYear": 750,
+     "endYear": 1220
+    },
+    {
+     "id": "central-asia_p4",
+     "range": "1220—1500",
+     "theme": "蒙古征服与帖木儿的文艺复兴",
+     "count": 5,
+     "startYear": 1220,
+     "endYear": 1500
+    },
+    {
+     "id": "central-asia_p5",
+     "range": "1500—2026",
+     "theme": "俄清之间：汗国、帝国与苏联遗产",
+     "count": 1,
+     "startYear": 1500,
+     "endYear": 2026
+    }
+   ]
+  },
+  {
+   "key": "east-asia",
+   "name": "东亚",
+   "range": "约前1000—今",
+   "lane": "region",
+   "count": 34,
+   "slots": 7,
+   "empty": 0,
+   "periods": [
+    {
+     "id": "east-asia_p1",
+     "range": "前1000—前221",
+     "theme": "先秦东亚：青铜、文字与诸国",
+     "count": 2,
+     "startYear": -1000,
+     "endYear": -221
+    },
+    {
+     "id": "east-asia_p2",
+     "range": "前221—589",
+     "theme": "中华帝国的辐射与册封秩序",
+     "count": 3,
+     "startYear": -221,
+     "endYear": 589
+    },
+    {
+     "id": "east-asia_p3",
+     "range": "589—960",
+     "theme": "律令制传播：遣唐使与新罗、日本",
+     "count": 4,
+     "startYear": 589,
+     "endYear": 960
+    },
+    {
+     "id": "east-asia_p4",
+     "range": "960—1368",
+     "theme": "宋元海域：贸易、蒙古与朝贡",
+     "count": 5,
+     "startYear": 960,
+     "endYear": 1368
+    },
+    {
+     "id": "east-asia_p5",
+     "range": "1368—1840",
+     "theme": "明清与锁国：朝鲜、日本、琉球",
+     "count": 6,
+     "startYear": 1368,
+     "endYear": 1840
+    },
+    {
+     "id": "east-asia_p6",
+     "range": "1840—1945",
+     "theme": "近代化冲击与帝国扩张",
+     "count": 11,
+     "startYear": 1840,
+     "endYear": 1945
+    },
+    {
+     "id": "east-asia_p7",
+     "range": "1945—2026",
+     "theme": "战后东亚：复兴、分裂与奇迹",
+     "count": 3,
+     "startYear": 1945,
+     "endYear": 2026
+    }
+   ]
+  },
+  {
+   "key": "southeast-asia",
+   "name": "东南亚",
+   "range": "约前1000—今",
+   "lane": "region",
+   "count": 34,
+   "slots": 5,
+   "empty": 0,
+   "periods": [
+    {
+     "id": "southeast-asia_p1",
+     "range": "前1000—500",
+     "theme": "早期国家与水稻社会",
+     "count": 3,
+     "startYear": -1000,
+     "endYear": 500
+    },
+    {
+     "id": "southeast-asia_p2",
+     "range": "500—1400",
+     "theme": "印度化王国：扶南、真腊、室利佛逝",
+     "count": 15,
+     "startYear": 500,
+     "endYear": 1400
+    },
+    {
+     "id": "southeast-asia_p3",
+     "range": "1400—1800",
+     "theme": "海贸时代：马六甲与伊斯兰化",
+     "count": 3,
+     "startYear": 1400,
+     "endYear": 1800
+    },
+    {
+     "id": "southeast-asia_p4",
+     "range": "1800—1945",
+     "theme": "殖民体系与种植园经济",
+     "count": 4,
+     "startYear": 1800,
+     "endYear": 1945
+    },
+    {
+     "id": "southeast-asia_p5",
+     "range": "1945—2026",
+     "theme": "独立、冷战与东盟",
+     "count": 9,
+     "startYear": 1945,
+     "endYear": 2026
+    }
+   ]
+  }
+ ],
+ "misses": [],
+ "dataErrors": [
+  {
+   "id": "pc-sumer-writing",
+   "title": "苏美尔人使用早期楔形文字",
+   "field": "civilization",
+   "value": "(缺失)",
+   "fix": "补上区域字段；现由 regionFromText 推导为 mesopotamia"
+  },
+  {
+   "id": "hammurabi",
+   "title": "汉谟拉比法典刻成",
+   "field": "civilization",
+   "value": "(缺失)",
+   "fix": "补上区域字段；现由 regionFromText 推导为 mesopotamia"
+  },
+  {
+   "id": "pc-olympics",
+   "title": "奥林匹亚竞技会形成传统纪年",
+   "field": "civilization",
+   "value": "(缺失)",
+   "fix": "补上区域字段；现由 regionFromText 推导为 greece"
+  },
+  {
+   "id": "pc-persia",
+   "title": "阿契美尼德波斯帝国兴起",
+   "field": "civilization",
+   "value": "(缺失)",
+   "fix": "补上区域字段；现由 regionFromText 推导为 west-asia"
+  },
+  {
+   "id": "rome-republic",
+   "title": "罗马共和国传统上建立",
+   "field": "civilization",
+   "value": "(缺失)",
+   "fix": "补上区域字段；现由 regionFromText 推导为 rome"
+  },
+  {
+   "id": "athens-reform",
+   "title": "雅典政治改革开启新阶段",
+   "field": "civilization",
+   "value": "(缺失)",
+   "fix": "补上区域字段；现由 regionFromText 推导为 greece"
+  },
+  {
+   "id": "alexander",
+   "title": "亚历山大东征开始",
+   "field": "civilization",
+   "value": "(缺失)",
+   "fix": "补上区域字段；现由 regionFromText 推导为 greece"
+  },
+  {
+   "id": "pc-maurya",
+   "title": "孔雀王朝建立并统一印度北部",
+   "field": "civilization",
+   "value": "(缺失)",
+   "fix": "补上区域字段；现由 regionFromText 推导为 south-asia"
+  },
+  {
+   "id": "pc-roman-empire",
+   "title": "奥古斯都建立罗马元首制",
+   "field": "civilization",
+   "value": "(缺失)",
+   "fix": "补上区域字段；现由 regionFromText 推导为 rome"
+  },
+  {
+   "id": "pc-constantine",
+   "title": "罗马帝国发布米兰敕令",
+   "field": "civilization",
+   "value": "(缺失)",
+   "fix": "补上区域字段；现由 regionFromText 推导为 rome"
+  },
+  {
+   "id": "western-rome",
+   "title": "西罗马皇帝被废黜",
+   "field": "civilization",
+   "value": "(缺失)",
+   "fix": "补上区域字段；现由 regionFromText 推导为 rome"
+  },
+  {
+   "id": "pc-hijra",
+   "title": "穆罕默德迁徙至麦地那",
+   "field": "civilization",
+   "value": "(缺失)",
+   "fix": "补上区域字段；现由 regionFromText 推导为 islamic-world"
+  },
+  {
+   "id": "pc-viking",
+   "title": "维京人袭击林迪斯法恩修道院",
+   "field": "civilization",
+   "value": "(缺失)",
+   "fix": "补上区域字段；现由 regionFromText 推导为 europe"
+  },
+  {
+   "id": "pc-charlemagne",
+   "title": "查理曼加冕为皇帝",
+   "field": "civilization",
+   "value": "(缺失)",
+   "fix": "补上区域字段；现由 regionFromText 推导为 europe"
+  },
+  {
+   "id": "pc-crusade",
+   "title": "第一次十字军东征启程",
+   "field": "civilization",
+   "value": "(缺失)",
+   "fix": "补上区域字段；现由 regionFromText 推导为 west-asia"
+  },
+  {
+   "id": "pc-mongol",
+   "title": "蒙古帝国联盟建立",
+   "field": "civilization",
+   "value": "(缺失)",
+   "fix": "补上区域字段；现由 regionFromText 推导为 central-asia"
+  },
+  {
+   "id": "pc-black-death",
+   "title": "黑死病大流行抵达欧洲",
+   "field": "civilization",
+   "value": "(缺失)",
+   "fix": "补上区域字段；现由 regionFromText 推导为 europe"
+  },
+  {
+   "id": "zheng-he-voyages",
+   "title": "郑和七下西洋，连接亚非海上航路",
+   "field": "line",
+   "value": "china",
+   "fix": "放在 worldEvents 里但 line=china、period=「明朝」，应移入 chinaEvents 否则世界时间轴上会多出一条中国朝代事件"
+  },
+  {
+   "id": "pc-gutenberg",
+   "title": "欧洲金属活字印刷术传播",
+   "field": "civilization",
+   "value": "(缺失)",
+   "fix": "补上区域字段；现由 regionFromText 推导为 europe"
+  },
+  {
+   "id": "pc-constantinople",
+   "title": "君士坦丁堡被奥斯曼军队攻占",
+   "field": "civilization",
+   "value": "(缺失)",
+   "fix": "补上区域字段；现由 regionFromText 推导为 rome"
+  },
+  {
+   "id": "pc-columbus",
+   "title": "哥伦布航行抵达加勒比地区",
+   "field": "civilization",
+   "value": "(缺失)",
+   "fix": "补上区域字段；现由 regionFromText 推导为 americas"
+  },
+  {
+   "id": "pc-reformation",
+   "title": "马丁·路德发表《九十五条论纲》",
+   "field": "civilization",
+   "value": "(缺失)",
+   "fix": "补上区域字段；现由 regionFromText 推导为 europe"
+  },
+  {
+   "id": "pc-industrial",
+   "title": "英国工业化逐步展开",
+   "field": "civilization",
+   "value": "(缺失)",
+   "fix": "补上区域字段；现由 regionFromText 推导为 europe"
+  },
+  {
+   "id": "pc-us-independence",
+   "title": "北美十三殖民地发表独立宣言",
+   "field": "civilization",
+   "value": "(缺失)",
+   "fix": "补上区域字段；现由 regionFromText 推导为 americas"
+  },
+  {
+   "id": "pc-french-rev",
+   "title": "法国大革命爆发",
+   "field": "civilization",
+   "value": "(缺失)",
+   "fix": "补上区域字段；现由 regionFromText 推导为 europe"
+  },
+  {
+   "id": "pc-meiji",
+   "title": "明治维新开启日本近代国家改革",
+   "field": "civilization",
+   "value": "(缺失)",
+   "fix": "补上区域字段；现由 regionFromText 推导为 east-asia"
+  },
+  {
+   "id": "pc-wwi",
+   "title": "第一次世界大战爆发",
+   "field": "civilization",
+   "value": "(缺失)",
+   "fix": "补上区域字段；现由 regionFromText 推导为 global"
+  },
+  {
+   "id": "pc-russian-revolution",
+   "title": "俄国革命推翻沙皇政权并改写政治格局",
+   "field": "civilization",
+   "value": "(缺失)",
+   "fix": "补上区域字段；现由 regionFromText 推导为 europe"
+  },
+  {
+   "id": "pc-wwi-armistice",
+   "title": "第一次世界大战停战",
+   "field": "civilization",
+   "value": "(缺失)",
+   "fix": "补上区域字段；现由 regionFromText 推导为 global"
+  },
+  {
+   "id": "pc-wwii-end",
+   "title": "第二次世界大战结束",
+   "field": "civilization",
+   "value": "(缺失)",
+   "fix": "补上区域字段；现由 regionFromText 推导为 global"
+  }
+ ]
+}

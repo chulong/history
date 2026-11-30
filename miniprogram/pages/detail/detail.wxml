@@ -2,6 +2,11 @@
   <view class="detail-cover">
     <view class="detail-cover__meta"><text>{{typeLabel}} · {{item.period}}</text><view class="detail-cover__actions"><view bindtap="toggleFavorite">{{isFavorite ? '已收藏' : '收藏'}}</view><button open-type="share">分享</button></view></view>
     <view class="detail-cover__title">{{item.title}}</view>
+    <view wx:if="{{layerInfo}}" class="detail-layer">
+      <text class="detail-layer__badge detail-layer__badge--{{layerInfo.code}}">{{layerInfo.name}}</text>
+      <text wx:if="{{layerInfo.anchor}}" class="detail-layer__anchor">课本 {{layerInfo.anchor}}</text>
+      <text wx:if="{{!layerInfo.anchor}}" class="detail-layer__anchor detail-layer__anchor--none">本条为项目扩充，教材中无对应表述</text>
+    </view>
     <view wx:if="{{itemType === 'events'}}" class="detail-cover__date">{{item.year}}　·　{{item.dates}}</view>
     <view wx:else class="detail-cover__date">{{item.period}}</view>
     <view class="detail-cover__summary">{{item.summary}}</view>

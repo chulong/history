@@ -1,0 +1,432 @@
+[
+ {
+  "name": "史前时代",
+  "count": 3,
+  "yrs": 5000,
+  "density": 0.06,
+  "empty": 1,
+  "slots": 3,
+  "era": "prehistoric",
+  "line": "china"
+ },
+ {
+  "name": "史前世界",
+  "count": 4,
+  "yrs": 4500,
+  "density": 0.09,
+  "empty": 1,
+  "slots": 2,
+  "era": "prehistoric",
+  "line": "world"
+ },
+ {
+  "name": "上古传说",
+  "count": 1,
+  "yrs": 930,
+  "density": 0.11,
+  "empty": 7,
+  "slots": 8,
+  "era": "shangu",
+  "line": "china"
+ },
+ {
+  "name": "·中亚",
+  "count": 13,
+  "yrs": 4026,
+  "density": 0.32,
+  "empty": 1,
+  "slots": 5,
+  "era": "central-asia",
+  "line": "world"
+ },
+ {
+  "name": "商朝",
+  "count": 3,
+  "yrs": 554,
+  "density": 0.54,
+  "empty": 5,
+  "slots": 8,
+  "era": "shang",
+  "line": "china"
+ },
+ {
+  "name": "古印度",
+  "count": 18,
+  "yrs": 2785,
+  "density": 0.65,
+  "empty": 1,
+  "slots": 5,
+  "era": "india",
+  "line": "world"
+ },
+ {
+  "name": "美洲古文明",
+  "count": 19,
+  "yrs": 2732,
+  "density": 0.7,
+  "empty": 1,
+  "slots": 5,
+  "era": "americas",
+  "line": "world"
+ },
+ {
+  "name": "拜占庭",
+  "count": 8,
+  "yrs": 1123,
+  "density": 0.71,
+  "empty": 1,
+  "slots": 5,
+  "era": "byzantium",
+  "line": "world"
+ },
+ {
+  "name": "古希腊",
+  "count": 23,
+  "yrs": 2854,
+  "density": 0.81,
+  "empty": 0,
+  "slots": 6,
+  "era": "greece",
+  "line": "world"
+ },
+ {
+  "name": "古埃及",
+  "count": 26,
+  "yrs": 3070,
+  "density": 0.85,
+  "empty": 0,
+  "slots": 5,
+  "era": "egypt",
+  "line": "world"
+ },
+ {
+  "name": "·非洲",
+  "count": 49,
+  "yrs": 5526,
+  "density": 0.89,
+  "empty": 2,
+  "slots": 5,
+  "era": "africa",
+  "line": "world"
+ },
+ {
+  "name": "夏朝",
+  "count": 5,
+  "yrs": 470,
+  "density": 1.06,
+  "empty": 5,
+  "slots": 8,
+  "era": "xia",
+  "line": "china"
+ },
+ {
+  "name": "西周",
+  "count": 3,
+  "yrs": 275,
+  "density": 1.09,
+  "empty": 5,
+  "slots": 8,
+  "era": "xizhou",
+  "line": "china"
+ },
+ {
+  "name": "·东亚",
+  "count": 34,
+  "yrs": 3026,
+  "density": 1.12,
+  "empty": 0,
+  "slots": 7,
+  "era": "east-asia",
+  "line": "world"
+ },
+ {
+  "name": "·东南亚",
+  "count": 35,
+  "yrs": 3026,
+  "density": 1.16,
+  "empty": 0,
+  "slots": 5,
+  "era": "southeast-asia",
+  "line": "world"
+ },
+ {
+  "name": "美索不达米亚",
+  "count": 36,
+  "yrs": 2961,
+  "density": 1.22,
+  "empty": 0,
+  "slots": 6,
+  "era": "mesopotamia",
+  "line": "world"
+ },
+ {
+  "name": "春秋",
+  "count": 4,
+  "yrs": 294,
+  "density": 1.36,
+  "empty": 5,
+  "slots": 8,
+  "era": "chunqiu",
+  "line": "china"
+ },
+ {
+  "name": "中世纪欧洲",
+  "count": 26,
+  "yrs": 977,
+  "density": 2.66,
+  "empty": 0,
+  "slots": 5,
+  "era": "medieval",
+  "line": "world"
+ },
+ {
+  "name": "蒙古帝国与欧亚",
+  "count": 5,
+  "yrs": 162,
+  "density": 3.09,
+  "empty": 1,
+  "slots": 4,
+  "era": "mongol",
+  "line": "world"
+ },
+ {
+  "name": "古罗马",
+  "count": 43,
+  "yrs": 1229,
+  "density": 3.5,
+  "empty": 0,
+  "slots": 5,
+  "era": "rome",
+  "line": "world"
+ },
+ {
+  "name": "战国",
+  "count": 10,
+  "yrs": 254,
+  "density": 3.94,
+  "empty": 1,
+  "slots": 6,
+  "era": "zhanguo",
+  "line": "china"
+ },
+ {
+  "name": "两晋南北朝",
+  "count": 13,
+  "yrs": 324,
+  "density": 4.01,
+  "empty": 2,
+  "slots": 8,
+  "era": "liangjin",
+  "line": "china"
+ },
+ {
+  "name": "西汉",
+  "count": 11,
+  "yrs": 210,
+  "density": 5.24,
+  "empty": 2,
+  "slots": 7,
+  "era": "xihan",
+  "line": "china"
+ },
+ {
+  "name": "东汉",
+  "count": 11,
+  "yrs": 195,
+  "density": 5.64,
+  "empty": 1,
+  "slots": 8,
+  "era": "donghan",
+  "line": "china"
+ },
+ {
+  "name": "明朝",
+  "count": 16,
+  "yrs": 276,
+  "density": 5.8,
+  "empty": 3,
+  "slots": 8,
+  "era": "ming",
+  "line": "china"
+ },
+ {
+  "name": "文艺复兴与宗教改革",
+  "count": 23,
+  "yrs": 348,
+  "density": 6.61,
+  "empty": 1,
+  "slots": 4,
+  "era": "renaissance",
+  "line": "world"
+ },
+ {
+  "name": "唐朝",
+  "count": 20,
+  "yrs": 289,
+  "density": 6.92,
+  "empty": 0,
+  "slots": 8,
+  "era": "tang",
+  "line": "china"
+ },
+ {
+  "name": "伊斯兰文明",
+  "count": 46,
+  "yrs": 648,
+  "density": 7.1,
+  "empty": 0,
+  "slots": 5,
+  "era": "islam",
+  "line": "world"
+ },
+ {
+  "name": "元朝",
+  "count": 8,
+  "yrs": 97,
+  "density": 8.25,
+  "empty": 2,
+  "slots": 7,
+  "era": "yuan",
+  "line": "china"
+ },
+ {
+  "name": "五代十国",
+  "count": 6,
+  "yrs": 72,
+  "density": 8.33,
+  "empty": 3,
+  "slots": 6,
+  "era": "wudai",
+  "line": "china"
+ },
+ {
+  "name": "宋朝",
+  "count": 28,
+  "yrs": 319,
+  "density": 8.78,
+  "empty": 1,
+  "slots": 8,
+  "era": "song",
+  "line": "china"
+ },
+ {
+  "name": "三国",
+  "count": 7,
+  "yrs": 60,
+  "density": 11.67,
+  "empty": 2,
+  "slots": 6,
+  "era": "sanguo",
+  "line": "china"
+ },
+ {
+  "name": "大航海与启蒙时代",
+  "count": 41,
+  "yrs": 339,
+  "density": 12.09,
+  "empty": 0,
+  "slots": 5,
+  "era": "discovery",
+  "line": "world"
+ },
+ {
+  "name": "新朝",
+  "count": 3,
+  "yrs": 14,
+  "density": 21.43,
+  "empty": 0,
+  "slots": 1,
+  "era": "xin",
+  "line": "china"
+ },
+ {
+  "name": "隋朝",
+  "count": 10,
+  "yrs": 37,
+  "density": 27.03,
+  "empty": 3,
+  "slots": 6,
+  "era": "sui",
+  "line": "china"
+ },
+ {
+  "name": "清朝",
+  "count": 82,
+  "yrs": 276,
+  "density": 29.71,
+  "empty": 1,
+  "slots": 8,
+  "era": "qing",
+  "line": "china"
+ },
+ {
+  "name": "工业革命与帝国时代",
+  "count": 97,
+  "yrs": 154,
+  "density": 62.99,
+  "empty": 0,
+  "slots": 5,
+  "era": "industrial",
+  "line": "world"
+ },
+ {
+  "name": "当代全球化",
+  "count": 29,
+  "yrs": 35,
+  "density": 82.86,
+  "empty": 0,
+  "slots": 3,
+  "era": "globalization",
+  "line": "world"
+ },
+ {
+  "name": "改革开放与当代",
+  "count": 41,
+  "yrs": 48,
+  "density": 85.42,
+  "empty": 0,
+  "slots": 4,
+  "era": "contemporary",
+  "line": "china"
+ },
+ {
+  "name": "秦朝",
+  "count": 13,
+  "yrs": 15,
+  "density": 86.67,
+  "empty": 1,
+  "slots": 5,
+  "era": "qin",
+  "line": "china"
+ },
+ {
+  "name": "世界大战与冷战",
+  "count": 125,
+  "yrs": 77,
+  "density": 162.34,
+  "empty": 0,
+  "slots": 5,
+  "era": "modern",
+  "line": "world"
+ },
+ {
+  "name": "中华人民共和国",
+  "count": 62,
+  "yrs": 29,
+  "density": 213.79,
+  "empty": 0,
+  "slots": 4,
+  "era": "prc",
+  "line": "china"
+ },
+ {
+  "name": "近代",
+  "count": 88,
+  "yrs": 37,
+  "density": 237.84,
+  "empty": 2,
+  "slots": 8,
+  "era": "jindai",
+  "line": "china"
+ }
+]

@@ -1,0 +1,15 @@
+<view class="page doc-page">
+  <view class="eyebrow">HISTORY SCALE</view>
+  <view class="page-title">{{title}}</view>
+  <view class="page-subtitle">更新于 {{updated}} · 历史刻度</view>
+
+  <view wx:for="{{sections}}" wx:key="h" class="card doc-card">
+    <view class="doc-card__heading">{{item.h}}</view>
+    <view wx:for="{{item.p}}" wx:for-item="para" wx:key="*this" class="doc-card__para">{{para}}</view>
+  </view>
+
+  <view class="doc-foot">
+    <text class="doc-foot__line">内容有出处，判断有分层；找不到底本的课标注「暂无」，不拿转述冒充原文。</text>
+    <button class="doc-foot__feedback" open-type="feedback">意见反馈</button>
+  </view>
+</view>

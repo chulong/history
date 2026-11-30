@@ -7,7 +7,8 @@
     "pages/matrix/matrix",
     "pages/detail/detail",
     "pages/profile/profile",
-    "pages/share/share"
+    "pages/share/share",
+    "pages/doc/doc"
   ],
   "window": {
     "navigationBarBackgroundColor": "#0b121a",

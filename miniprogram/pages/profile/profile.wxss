@@ -19,3 +19,8 @@
 .favorite-item__remove:active { opacity:.75; }
 .favorite-empty { padding:24rpx 4rpx; color:#9aaeb1; font-size:24rpx; line-height:1.65; }
 .completed-item { padding-right: 4rpx; }
+.feedback-card { display:flex; align-items:center; gap:14rpx; padding:24rpx 20rpx; }
+.feedback-card .matrix-copy { min-width:0; flex:1; }
+.feedback-card__btn { flex:none; margin:0; padding:0 22rpx; border:1rpx solid #3c6667; border-radius:12rpx; background:#172a30; color:#9edbd7; font-size:23rpx; line-height:64rpx; }
+.feedback-card__btn::after { border:0; }
+.feedback-card__btn:active { opacity:.8; }

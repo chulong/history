@@ -1,6 +1,19 @@
 const book = require('../../data/book');
+const contentQuotes = require('../../data/content-quotes');
+const contentLayers = require('../../../../data/content-layers');
 const verificationPath = require('../../../../data/verification-path');
 const recentReading = require('../../../../utils/recent-reading');
+
+const MODE_TEXT = {
+  general: {
+    intro: '这里是当时人自己写下的文字。教材替你总结过一遍，原文让你听见当事人的口气。',
+    outro: '原文不替代教材——教材讲「发生了什么」，原文让你看见「当时人怎么说」。'
+  },
+  student: {
+    intro: '教材给的是结论，这里是结论所依的原文。答题要用的是三样：谁、在哪份文件里、怎么说的。',
+    outro: '史料原文不替代教材正文。材料题考的正是这两者的落差：教材讲「发生了什么」，原文让你看见「当时人怎么说」。'
+  }
+};
 
 Page({
   data: {
@@ -11,6 +24,7 @@ Page({
     lesson: null,
     study: {},
     expanded: [],
+    groups: [],
     keyPoints: [],
     narrative: [],
     deepReading: [],
@@ -21,7 +35,17 @@ Page({
     nextLesson: null,
     historyLinks: [],
     sourcePageLabel: '原书页码待核',
-    isFavorite: false
+    isFavorite: false,
+    mode: 'general',
+    modes: [],
+    modeDesc: '',
+    openFolded: false,
+    quotes: [],
+    sourceState: 'empty',
+    sourceWhy: '',
+    quoteIntro: MODE_TEXT.general.intro,
+    quoteOutro: MODE_TEXT.general.outro,
+    illustrations: []
   },
 
   onLoad(options) {
@@ -61,9 +85,13 @@ Page({
       path: '/packages/book' + book.id.slice(-2) + '/pages/lesson/lesson?id=' + encodeURIComponent(lesson.id)
     });
     const study = lesson.study || {};
+    const layerEntry = contentLayers.LESSONS[lesson.id] || {};
+    const citesTextbook = layerEntry.k || [];
     const expanded = (study.expanded || []).map((item, itemIndex) => ({
       ...item,
-      ordinal: String(itemIndex + 1).padStart(2, '0')
+      ordinal: String(itemIndex + 1).padStart(2, '0'),
+      // 这块正文里引了教材原句（逐字 ≥10 字），页面上要标出来
+      cite: citesTextbook.indexOf(itemIndex) >= 0
     }));
     const keyPoints = (study.keyPoints || []).map((text, itemIndex) => ({
       text,
@@ -85,6 +113,11 @@ Page({
         : `原书第 ${pages.printStart} 页`;
     }
     const favorites = wx.getStorageSync('historyFavorites') || [];
+    const illustrations = (layerEntry.f || []).map((name, nameIndex) => ({
+      name,
+      ordinal: String(nameIndex + 1).padStart(2, '0')
+    }));
+    this.lessonId = lesson.id;
     this.setData({
       bookTitle: book.title,
       bookSource: book.source || '统编版 · 人民教育出版社',
@@ -102,10 +135,54 @@ Page({
       nextLesson: book.lessons[index + 1] || null,
       historyLinks: verificationPath.getHistoryLinksForLesson(lesson.id),
       sourcePageLabel,
+      illustrations,
+      quotes: contentQuotes.forLesson(lesson.id),
+      sourceState: contentQuotes.state(lesson.id),
+      sourceWhy: contentQuotes.why(lesson.id),
       isFavorite: favorites.includes(lesson.id),
       isCompleted: (wx.getStorageSync('historyLessonCompletions') || []).includes(lesson.id)
-    }, () => wx.pageScrollTo({ scrollTop: 0, duration: 180 }));
+    }, () => {
+      this.applyMode(wx.getStorageSync('historyReadMode') || 'general');
+      wx.pageScrollTo({ scrollTop: 0, duration: 180 });
+    });
     wx.setNavigationBarTitle({ title: `历史刻度｜${lesson.title}` });
+  },
+
+  applyMode(modeId) {
+    const mode = contentLayers.MODES[modeId] ? modeId : 'general';
+    const groups = contentLayers.group(this.data.expanded, this.lessonId, mode)
+      .map((groupItem) => ({
+        ...groupItem,
+        blocks: groupItem.blocks.map((block, blockIndex) => ({
+          ...block,
+          ordinal: String(blockIndex + 1).padStart(2, '0')
+        }))
+      }));
+    const text = MODE_TEXT[mode] || MODE_TEXT.general;
+    this.setData({
+      mode,
+      modeDesc: contentLayers.MODES[mode].desc,
+      modes: Object.keys(contentLayers.MODES).map((key) => ({
+        key,
+        name: contentLayers.MODES[key].name,
+        active: key === mode
+      })),
+      groups,
+      quoteIntro: text.intro,
+      quoteOutro: text.outro,
+      openFolded: false
+    });
+  },
+
+  setMode(e) {
+    const mode = e.currentTarget.dataset.mode;
+    if (!mode || mode === this.data.mode) return;
+    wx.setStorageSync('historyReadMode', mode);
+    this.applyMode(mode);
+  },
+
+  toggleFolded() {
+    this.setData({ openFolded: !this.data.openFolded });
   },
 
   toggleFavorite() {
@@ -122,19 +199,21 @@ Page({
   },
 
   toggleLessonCompletion() {
-    if (!this.data.lesson) return;
     const id = this.data.lesson.id;
     const completed = wx.getStorageSync('historyLessonCompletions') || [];
-    const next = completed.includes(id) ? completed.filter((item) => item !== id) : completed.concat(id);
+    const isCompleted = completed.includes(id);
+    const next = isCompleted ? completed.filter((item) => item !== id) : completed.concat(id);
     wx.setStorageSync('historyLessonCompletions', next);
-    const isCompleted = next.includes(id);
     this.setData({ isCompleted });
-    wx.showToast({ title: isCompleted ? '已记录本课完成' : '已取消完成记录', icon: 'none' });
+    wx.showToast({ title: isCompleted ? '已取消记录' : '已标记完成', icon: 'none' });
   },
 
   openNeighbor(e) {
     const id = e.currentTarget.dataset.id;
-    if (id) this.loadLesson(id);
+    if (!id) return;
+    wx.navigateTo({
+      url: `/packages/book${book.id.slice(-2)}/pages/lesson/lesson?id=${id}`
+    });
   },
 
   openHistoryItem(e) {

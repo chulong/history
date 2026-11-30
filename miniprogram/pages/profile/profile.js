@@ -64,6 +64,11 @@ Page({
 
   openMatrix() { wx.switchTab({ url: '/pages/matrix/matrix' }); },
 
+  openDoc(e) {
+    const type = (e.currentTarget.dataset.type) || 'about';
+    wx.navigateTo({ url: '/pages/doc/doc?type=' + type });
+  },
+
   openRecent(e) {
     const path = e.currentTarget.dataset.path || '';
     const validDetail = path.indexOf('/pages/detail/detail?') === 0;

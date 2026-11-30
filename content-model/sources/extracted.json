@@ -1,0 +1,3252 @@
+[
+ {
+  "book": "book01",
+  "pdfPage": 20,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-01-l03",
+  "citation": "饮冰室合集",
+  "kind": "primary",
+  "quote": "华夏民族，非一族所成。太古以来，诸族错居，接触交通，各去小异而大同，渐化合以成一族之形，后世所谓诸夏是也"
+ },
+ {
+  "book": "book01",
+  "pdfPage": 25,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-01-l04",
+  "citation": "礼记·礼运",
+  "kind": "primary",
+  "quote": "大道之行也，天下为公。选贤与能，……是谓大同。今大道既隐，天下为家，……是谓小康"
+ },
+ {
+  "book": "book01",
+  "pdfPage": 35,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-01-l06",
+  "citation": "史记·周本纪",
+  "kind": "primary",
+  "quote": "平王之时，周室衰微，诸侯强并弱，齐、楚、秦、晋始大，政由方伯"
+ },
+ {
+  "book": "book01",
+  "pdfPage": 40,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-01-l07",
+  "citation": "战国策·秦策一",
+  "kind": "primary",
+  "quote": "商君治秦，法令至行，公平无私，罚不讳强大，赏不私亲近，……"
+ },
+ {
+  "book": "book01",
+  "pdfPage": 44,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-01-l08",
+  "citation": "论语·为政",
+  "kind": "primary",
+  "quote": "为政以德，譬如北辰，居其所而众星共之。道之以政，齐之以刑，民免而无耻；道之以德，齐之以礼，有耻且格"
+ },
+ {
+  "book": "book01",
+  "pdfPage": 46,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-01-l08",
+  "citation": "孟子·滕文公下",
+  "kind": "primary",
+  "quote": "富贵不能淫，贫贱不能移，威武不能屈。此之谓大丈夫"
+ },
+ {
+  "book": "book01",
+  "pdfPage": 47,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-01-l08",
+  "citation": "论语",
+  "kind": "primary",
+  "quote": "1．请说出下列孔子言论对于我们今天的学习有什么指导意义。知之为知之，不知为不知，是知也。三人行，必有我师焉。学而不思则罔，思而不学则殆。温故而知新，可以为师矣。敏而好学，不耻下问，是以谓之文也"
+ },
+ {
+  "book": "book01",
+  "pdfPage": 47,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-01-l08",
+  "citation": "孟子·告子上",
+  "kind": "primary",
+  "quote": "鱼，我所欲也；熊掌，亦我所欲也。二者不可得兼，舍鱼而取熊掌者也。生，亦我所欲也；义，亦我所欲也。二者不可得兼，舍生而取义者也。学而不思则罔，思而不学则殆"
+ },
+ {
+  "book": "book01",
+  "pdfPage": 47,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-01-l08",
+  "citation": "离骚",
+  "kind": "primary",
+  "quote": "《诗经》是我国第一部诗歌总集，汇集了西周到春秋时期的诗歌300多篇。《诗经》里的作品，有的反映民俗民情，有的歌颂美好爱情和高尚情操，有的描写劳动者勤劳勇敢，有的赞扬反抗压迫，同时也保存了丰富的商周时期的史料，在中国文学史上具有光辉的地位。战国末期，楚国爱国诗人屈原吸收民歌精华，采用楚国方言，创造出一种新体诗歌"
+ },
+ {
+  "book": "book01",
+  "pdfPage": 53,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-01-l09",
+  "citation": "史记·秦始皇本纪",
+  "kind": "primary",
+  "quote": "一法度衡石丈尺。车同轨。书同文字"
+ },
+ {
+  "book": "book01",
+  "pdfPage": 81,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-01-l15",
+  "citation": "报任少卿书",
+  "kind": "primary",
+  "quote": "人固有一死，或重于泰山，或轻于鸿毛"
+ },
+ {
+  "book": "book01",
+  "pdfPage": 89,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-01-l16",
+  "citation": "蒿里行",
+  "kind": "primary",
+  "quote": "（1）白骨露于野，千里无鸡鸣。生民百遗一，念之断人肠"
+ },
+ {
+  "book": "book01",
+  "pdfPage": 89,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-01-l16",
+  "citation": "步出夏门行",
+  "kind": "primary",
+  "quote": "（2）老骥伏枥，志在千里；烈士暮年，壮心不已"
+ },
+ {
+  "book": "book01",
+  "pdfPage": 97,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-01-l18",
+  "citation": "史记·货殖列传",
+  "kind": "primary",
+  "quote": "材料一楚越之地，地广人希（稀），饭稻羹鱼，或火耕而水耨……无积聚而多贫"
+ },
+ {
+  "book": "book02",
+  "pdfPage": 15,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-02-l02",
+  "citation": "通典",
+  "kind": "primary",
+  "quote": "自贞观以后，太宗励精为理。至（贞观）八年、九年，频至丰稔，米斗四五钱，马牛布野，外户动则数月不闭。至（贞观）十五年，米每斗值两钱"
+ },
+ {
+  "book": "book02",
+  "pdfPage": 15,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-02-l02",
+  "citation": "忆昔",
+  "kind": "primary",
+  "quote": "2．诗歌赏析。忆昔开元全盛日，小邑犹藏万家室。稻米流脂粟米白，公私仓廪俱丰实"
+ },
+ {
+  "book": "book02",
+  "pdfPage": 22,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-02-l03",
+  "citation": "旧唐书·崔融传",
+  "kind": "primary",
+  "quote": "天下诸津，舟航所聚……弘舸巨舰，千舳万艘，交贸往还，昧旦永日"
+ },
+ {
+  "book": "book02",
+  "pdfPage": 22,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-02-l03",
+  "citation": "凉州行",
+  "kind": "primary",
+  "quote": "说一说：这则材料反映出了什么样的景况？2．诗歌赏析。蕃人旧日不耕犁，相学如今种禾黍。……城头山鸡鸣角角，洛阳家家学胡乐"
+ },
+ {
+  "book": "book02",
+  "pdfPage": 22,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-02-l03",
+  "citation": "法曲",
+  "kind": "primary",
+  "quote": "女为胡妇学胡妆，伎进胡音务胡乐。……胡音胡骑与胡妆，五十年来竞纷泊"
+ },
+ {
+  "book": "book02",
+  "pdfPage": 49,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-02-l09",
+  "citation": "东京梦华录",
+  "kind": "primary",
+  "quote": "市井经纪之家，往往只于市店旋买饮食，不置家蔬。……夜市直至三更尽，才五更又复开张。如要闹去处，通晓不绝"
+ },
+ {
+  "book": "book02",
+  "pdfPage": 67,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-02-l13",
+  "citation": "元史·地理志",
+  "kind": "primary",
+  "quote": "元有天下，薄海内外，人迹所及，皆置驿传，使驿往来，如行国中"
+ },
+ {
+  "book": "book02",
+  "pdfPage": 73,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-02-l14",
+  "citation": "明太祖实录",
+  "kind": "primary",
+  "quote": "以后子孙做皇帝时，“并不许立丞相。臣下敢有奏请设立者，文武群臣即时劾奏，处以重刑”"
+ },
+ {
+  "book": "book02",
+  "pdfPage": 78,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-02-l15",
+  "citation": "止止堂集",
+  "kind": "primary",
+  "quote": "万人一心兮泰山可撼，惟忠与义兮气冲斗牛。主将亲我兮胜如父母，干犯军法兮身不自由。号令明兮赏罚信，赴水火兮敢迟留？上报天子兮下救黔首，杀尽倭奴兮觅个封侯"
+ },
+ {
+  "book": "book02",
+  "pdfPage": 92,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-02-l17",
+  "citation": "陕西通志",
+  "kind": "primary",
+  "quote": "下面是史书记载的1628年陕西北部遭受旱灾后的情形：民争采山间蓬草而食……至十月以后而蓬尽矣，则剥树皮而食……殆年终而树皮又尽矣，则又掘山中石块而食"
+ },
+ {
+  "book": "book02",
+  "pdfPage": 100,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-02-l18",
+  "citation": "台湾通史",
+  "kind": "secondary",
+  "quote": "1．郑成功在致荷兰总督的招降书中说：台湾者，中国之土地也，久为贵国所踞，今余既来索，则地当归我……"
+ },
+ {
+  "book": "book02",
+  "pdfPage": 117,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-02-l21",
+  "citation": "红楼梦序",
+  "kind": "primary",
+  "quote": "1．《红楼梦》问世后，据载：好事者每传抄一部，置庙市中，昂其值得数十金，可谓不胫而走者矣"
+ },
+ {
+  "book": "book03",
+  "pdfPage": 9,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-03-l01",
+  "citation": "请严塞漏卮以培国本折",
+  "kind": "primary",
+  "quote": "臣窃见近来银价递增，每银一两，易制钱一千六百有零，非耗银于内地，实漏银于外夷也。……其初不过纨子弟，习为浮靡，尚知敛戢。嗣后上自官府缙绅，下至工商优吏，以及妇女僧尼道士，随在吸食。……以中国有用之财，填海外无穷之壑。易此害人之物，渐成病国之忧。日复一日，年复一年，臣不知伊于胡底"
+ },
+ {
+  "book": "book03",
+  "pdfPage": 9,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-03-l01",
+  "citation": "鸦片贸易史",
+  "kind": "primary",
+  "quote": "一位英国人也说：“‘奴隶贸易’比起‘鸦片贸易’来，都要算是仁慈的。我们没有毁灭非洲人的肉体……没有败坏他们的品格、腐蚀他们的思想，也没有毁灭他们的灵魂。可是鸦片贩子在腐蚀、败坏和毁灭了不幸的罪人的精神存在以后，还杀害他们的肉体……”"
+ },
+ {
+  "book": "book03",
+  "pdfPage": 15,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-03-l02",
+  "citation": "就英法联军远征中国致巴特勒上尉的信",
+  "kind": "primary",
+  "quote": "在世界的某个角落，有一个世界奇迹。这个奇迹叫圆明园。……一个几乎是超人的民族的想象力所能产生的成就尽在于此。……有一天，两个来自欧洲的强盗闯进了圆明园。一个强盗洗劫财物，另一个强盗放火。……将受到历史制裁的这两个强盗，一个叫法兰西，另一个叫英吉利。……我希望有朝一日，解放了的干干净净的法兰西会把这份战利品归还给被掠夺的中国，那才是真正的物主"
+ },
+ {
+  "book": "book03",
+  "pdfPage": 20,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-03-l03",
+  "citation": "天朝田亩制度",
+  "kind": "primary",
+  "quote": "凡分田照人口，不论男妇。算其家口多寡，人多则分多，人寡则分寡，杂以九等……凡天下田，天下人同耕，此处不足则迁彼处，彼处不足则迁此处。凡天下田，丰荒相通，此处荒，则移彼丰处以赈此荒处，彼处荒，则移此丰处以赈彼荒处"
+ },
+ {
+  "book": "book03",
+  "pdfPage": 28,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-03-l04",
+  "citation": "庚子西狩丛谈",
+  "kind": "primary",
+  "quote": "李鸿章晚年这样评价自己的洋务事业：“我办了一辈子的事，练兵也，海军也，都是纸糊的老虎，何尝能实在放手办理？不过勉强涂饰，虚有其表……”"
+ },
+ {
+  "book": "book03",
+  "pdfPage": 37,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-03-l07",
+  "citation": "只因鬼子闹中原",
+  "kind": "primary",
+  "quote": "神助拳，义和团，只因鬼子闹中原。……天无雨，地焦旱，全是教堂止住天。……兵法艺，都学全，要平鬼子不费难。拆铁道，拔线杆，紧急毁坏火轮船。大法国，心胆寒，英美德俄尽消然。洋鬼子，尽除完，大清一统靖江山"
+ },
+ {
+  "book": "book03",
+  "pdfPage": 41,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-03-l07",
+  "citation": "瓦德西拳乱笔记",
+  "kind": "primary",
+  "quote": "系属于一个种族，并且不以宗教信仰相异而分裂，更有“神明华胄”之自尊思想"
+ },
+ {
+  "book": "book03",
+  "pdfPage": 45,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-03-l08",
+  "citation": "孙逸仙·自序",
+  "kind": "primary",
+  "quote": "孙逸仙者，近今谈革命者之初祖，实行革命者之北辰，此有耳目者所同认……孙逸仙者，非一氏之私号，乃新中国新发现之名词也。有孙逸仙，而中国始可为……"
+ },
+ {
+  "book": "book03",
+  "pdfPage": 48,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-03-l09",
+  "citation": "〈黄花岗烈士事略〉序",
+  "kind": "primary",
+  "quote": "是役也，碧血横飞，浩气四塞，草木为之含悲，风云因而变色，全国久蛰之人心，乃大兴奋，怨愤所积，如怒涛排壑，不可遏抑，不半载而武昌之大革命以成，则斯役之价值，直可惊天地、泣鬼神，与武昌革命之役并寿"
+ },
+ {
+  "book": "book03",
+  "pdfPage": 52,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-03-l10",
+  "citation": "临时大总统宣言书",
+  "kind": "primary",
+  "quote": "临时政府成立以后，当尽文明国应尽之义务，以期享文明国应享之权利。满清时代辱国之举措与排外之心理，务一洗而去之；与我友邦益增睦谊，持和平主义，将使中国见重于国际社会，且将使世界渐趋于大同"
+ },
+ {
+  "book": "book03",
+  "pdfPage": 58,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-03-l11",
+  "citation": "讨袁檄文",
+  "kind": "primary",
+  "quote": "万户涕泪，一人冠冕，其心尚有“共和”二字存耶？既忘共和，即称民贼。……誓死戮此民贼，以拯吾民"
+ },
+ {
+  "book": "book03",
+  "pdfPage": 70,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-03-l14",
+  "citation": "吴玉章回忆录",
+  "kind": "primary",
+  "quote": "以往搞革命的人，眼睛总是看着上层的军官、政客、议员，以为这些人掌握着权力，千方百计运动这些人来赞助革命。如今在五四群众运动的对比下，上层的社会力量显得何"
+ },
+ {
+  "book": "book03",
+  "pdfPage": 73,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-03-l14",
+  "citation": "在庆祝中国共产党成立100周年大会上的讲话",
+  "kind": "primary",
+  "quote": "一百年前，中国共产党的先驱们创建了中国共产党，形成了坚持真理、坚守理想，践行初心、担当使命，不怕牺牲、英勇斗争，对党忠诚、不负人民的伟大建党精神，这是中国共产党的精神之源"
+ },
+ {
+  "book": "book03",
+  "pdfPage": 83,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-03-l16",
+  "citation": "中国的红色政权为什么能够存在？",
+  "kind": "primary",
+  "quote": "虽有很好的工农群众，若没有相当力量的正式武装，便决然不能造成割据局面……"
+ },
+ {
+  "book": "book03",
+  "pdfPage": 89,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-03-l17",
+  "citation": "论反对日本帝国主义的策略",
+  "kind": "primary",
+  "quote": "长征是历史纪录上的第一次，长征是宣言书，长征是宣传队，长征是播种机。……它向全世界宣告，红军是英雄好汉……它向十一个省内大约两万万人民宣布，只有红军的道路，才是解放他们的道路。……它散布了许多种子在十一个省内，发芽、长叶、开花、结果，将来是会有收获的"
+ },
+ {
+  "book": "book03",
+  "pdfPage": 95,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-03-l18",
+  "citation": "张、杨对时局宣言",
+  "kind": "primary",
+  "quote": "激昂。丁此时机，我中枢领袖应如何激励军民发动全国之整个抗战！乃前方之守土将士浴血杀敌，后方之外交当局仍力谋妥协。……蒋委员长介公受群小包围，弃绝"
+ },
+ {
+  "book": "book03",
+  "pdfPage": 97,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-03-l19",
+  "citation": "中共中央为公布国共合作宣言",
+  "kind": "primary",
+  "quote": "取消红军名义及番号，改编为国民革命军，受国民政府军事委员会之统辖，并待命出动，担任抗日前线之职责"
+ },
+ {
+  "book": "book03",
+  "pdfPage": 98,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-03-l19",
+  "citation": "泰晤士报",
+  "kind": "primary",
+  "quote": "此次两军作战，双方伤亡惨重，但十周之英勇抵抗，已造成中国堪称军事国家之荣誉，此前所未闻者。须知若干华军器械，犹未充分，但一般所认为不能保持一日之地，彼等竟守至十周之久。此种奇迹，自属难能可贵。上海一隅之抵抗，对于"
+ },
+ {
+  "book": "book03",
+  "pdfPage": 111,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-03-l22",
+  "citation": "论联合政府",
+  "kind": "primary",
+  "quote": "抗日战争的经验，给了我们和中国人民这样一种信心：没有中国共产党的努力，没有中国共产党人做中国人民的中流砥柱，中国的独立和解放是不可能的，中国的工业化和农业近代化也是不可能的"
+ },
+ {
+  "book": "book03",
+  "pdfPage": 116,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-03-l23",
+  "citation": "大公报",
+  "kind": "primary",
+  "quote": "昨日下午三点多钟，毛泽东先生到了重庆。毛泽东先生来了！中国人听了高兴，世界人听了高兴，无疑问的，大家都认为这是中国的一件大喜事"
+ },
+ {
+  "book": "book03",
+  "pdfPage": 120,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-03-l24",
+  "citation": "中国共产党中央委员会关于公布中国土地法大纲的决议",
+  "kind": "primary",
+  "quote": "中国的土地制度极不合理。就一般情况来说，占乡村人口不到百分之十的地主富农，占有约百分之七十至八十的土地，残酷地剥削农民。而占乡村人口百分之九十以上的雇农、贫农、中农及其他人民，却总共只有约百分之二十至三十的土地，终年劳动，不得温饱"
+ },
+ {
+  "book": "book03",
+  "pdfPage": 122,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-03-l24",
+  "citation": "七律·人民解放军占领南京",
+  "kind": "primary",
+  "quote": "钟山风雨起苍黄，百万雄师过大江。虎踞龙盘今胜昔，天翻地覆慨而慷。宜将剩勇追穷寇，不可沽名学霸王。天若有情天亦老，人间正道是沧桑"
+ },
+ {
+  "book": "book03",
+  "pdfPage": 132,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-03-l26",
+  "citation": "狂人日记",
+  "kind": "primary",
+  "quote": "我翻开历史一查，这历史没有年代，歪歪斜斜的每叶上都写着“仁义道德”几个字。我横竖睡不着，仔细看了半夜，才从字缝里看出字来，满本都写着两个字是“吃人”！"
+ },
+ {
+  "book": "book04",
+  "pdfPage": 14,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-04-l02",
+  "citation": "中国人民志愿军应当和必须入朝参战",
+  "kind": "primary",
+  "quote": "我们不出兵让敌人压至鸭绿江边，国内国际反动气焰增高，则对各方都不利，首先是对东北更不利，整个东北边防军将被吸住，南满电力将被控制。……总之，我们认为应当参战，必须参战。参战利益极大，不参战损害极大"
+ },
+ {
+  "book": "book04",
+  "pdfPage": 19,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-04-l03",
+  "citation": "中华人民共和国土地改革法",
+  "kind": "primary",
+  "quote": "废除地主阶级封建剥削的土地所有制，实行农民的土地所有制，借以解放农村生产力，发展农业生产，为新中国的工业化开辟道路"
+ },
+ {
+  "book": "book04",
+  "pdfPage": 45,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-04-l08",
+  "citation": "中共中央关于经济体制改革的决定",
+  "kind": "primary",
+  "quote": "我国建国三十五年来所发生的深刻变化，已经初步显示出社会主义制度的优越性。但是必须指出，这种优越性还没有得到应有的发挥。其所以如此……一个重要的原因，就是在经济体制上形成了一种同社会生产力发展要求不相适应的僵化的模式。这种模式的主要弊端是：政企职责不分，条块分割，国家对企业统得过多过死，忽视商品生产、价值规律和市场的作用，分配中平均主义严重。这就造成了企业缺乏应有的自主权，企业吃国家“大锅饭”、职工吃企业“大锅饭”的局面，严重压抑了企业和广大职工群众的积极性、主动性、创造性，使本来应该生机盎然的社会主义经济在很大程度上失去了活力"
+ },
+ {
+  "book": "book04",
+  "pdfPage": 57,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-04-l10",
+  "citation": "在邓小平同志追悼大会上的悼词",
+  "kind": "primary",
+  "quote": "邓小平同志这样说过：如果没有毛泽东同志，我们中国人民至少还要在黑暗中摸索更长的时间。我们今天同样应当说，如果没有邓小平同志，中国人民就不可能有今天的新生活，中国就不可能有今天改革开放的新局面和社会主义现代化的光明"
+ },
+ {
+  "book": "book04",
+  "pdfPage": 59,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-04-l11",
+  "citation": "在第十二届全国人民代表大会第一次会议上的讲话",
+  "kind": "primary",
+  "quote": "实现中国梦必须走中国道路。这就是中国特色社会主义道路。这条道路来之不易，它是在改革开放30多年的伟大实践中走出来的，是在中华人民共和国成立60多年的持续探索中走出来的，是在对近代以来170多年中华民族发展历程的深刻总结中走出来的，是在对中华民族5000多年悠久文明的传承中走出来的，具有深厚的历史渊源和广泛的现实基础"
+ },
+ {
+  "book": "book04",
+  "pdfPage": 66,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-04-l12",
+  "citation": "中华人民共和国宪法",
+  "kind": "primary",
+  "quote": "中华人民共和国各民族一律平等。国家保障各少数民族的合法的权利和利益，维护和发展各民族的平等团结互助和谐关系。禁止对任何民族的歧视和压迫，禁止破坏民族团结和制造民族分裂的行为。国家根据各少数民族的特点和需要，帮助各少数民族地区加速经济和文化的发展。各少数民族聚居的地方实行区域自治，设立自治机关，行使自治权。各民族自治地方都是中华人民共和国不可分离的部分"
+ },
+ {
+  "book": "book04",
+  "pdfPage": 77,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-04-l14",
+  "citation": "反分裂国家法",
+  "kind": "primary",
+  "quote": "谈，将“加强两岸经济交流，互补互利”"
+ },
+ {
+  "book": "book04",
+  "pdfPage": 87,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-04-l16",
+  "citation": "中印两国总理联合声明",
+  "kind": "primary",
+  "quote": "两国总理重申这些原则，并且感到在他们与亚洲以及世界其他国家的关系中也应该适用这些原则。如果这些原则不仅适用于各国之间，而且适用于一般国际关系之中，它们将形成和平和安全的坚固基础……"
+ },
+ {
+  "book": "book04",
+  "pdfPage": 97,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-04-l18",
+  "citation": "论十大关系",
+  "kind": "primary",
+  "quote": "我们现在已经比过去强，以后还要比现在强，不但要有更多的飞机和大炮，而且还要有原子弹。在今天的世界上，我们要不受人家欺负，就不能没有这个东西"
+ },
+ {
+  "book": "book04",
+  "pdfPage": 97,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-04-l18",
+  "citation": "中国必须在世界高科技领域占有一席之地",
+  "kind": "primary",
+  "quote": "如果六十年代以来中国没有原子弹、氢弹，没有发射卫星，中国就不能叫有重要影响的大国，就没有现在这样的国际地位。这些东西反映一个民族的能力，也是一个民族、一个国家兴旺发达的标志"
+ },
+ {
+  "book": "book04",
+  "pdfPage": 100,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-04-l18",
+  "citation": "在哲学社会科学工作座谈会上的讲话",
+  "kind": "primary",
+  "quote": "站立在960万平方公里的广袤土地上，吸吮着中华民族漫长奋斗积累的文化养分，拥有13亿中国人民聚合的磅礴之力，我们走自己的路，具有无比广阔的舞台，具有无比深厚的历史底蕴，具有无比强大的前进定力，中国人民应该有这个信心，每一个中国人都应该有这个信心。我们说要坚定中国特色社会主义道路自信、理论自信、制度自信，说到底是要坚定文化自信。文化自信是更基本、更深沉、更持久的力量"
+ },
+ {
+  "book": "book05",
+  "pdfPage": 46,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-05-l08",
+  "citation": "西方文明史",
+  "kind": "secondary",
+  "quote": "即使中世纪农奴的命运确实比罗马的奴隶要强得多……但它仍然是粗陋的、可怜的，为现代人所难理解。住处一般是破陋的茅棚，用糊上泥巴的枝条编成的篱笆搭成……据说，一顿好饭经常只包括两道饭菜：非常像粥的麦糊和非常像麦糊的粥，这不完全是玩笑。水果几乎没听说过，蔬菜限于洋葱、韭菜、萝卜和甘蓝之类，统统煮成一种稀汤。肉食一年难得碰上几遭……"
+ },
+ {
+  "book": "book05",
+  "pdfPage": 51,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-05-l09",
+  "citation": "中世纪中期的西欧",
+  "kind": "secondary",
+  "quote": "第二，本基尔特任何人俱不得在星期日，或任何其他类似星期日之宗教节日将其所制之马刺悬挂于外，而仅许悬挂一能表明其业务之标识。看货及出售货物亦仅许在店内为之，不得携出店外，或将门窗等开启，违者依前述条例处罚。第三，任何从事本行业之人，若非本城之自由人即不得在本城购买、建造或单独租赁房屋，亦不得开设店铺……第四，本行业任何会员所招收之学徒其学习期间俱不得少于七年，而此类学徒亦必须按照本城惯例进行登记。第五，倘有从事本行业之非自由人按照前条所述年代期限招收正式学徒，即应如前述之例予以处罚。第六，任何外国人或本城以外之本国人，除非获得市长、长老及管理员许可，列入本城市民名籍，而且有本行业正直会员证明并担保其为人忠实，品行端方者"
+ },
+ {
+  "book": "book05",
+  "pdfPage": 69,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-05-l13",
+  "citation": "工业中资本主义发展的三个阶段",
+  "kind": "primary",
+  "quote": "受它支配的；许多小作坊形式上是独立的，实际上却是工场手工业的分支机构"
+ },
+ {
+  "book": "book05",
+  "pdfPage": 91,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-05-l18",
+  "citation": "独立宣言",
+  "kind": "primary",
+  "quote": "人人生而平等，他们都从他们的“造物主”那边被赋予了某些不可转让的权利，其中包括生命权、自由权和追求幸福的权利。为了保障这些权利，所以才在人们中间成立政府。而政府的正当权力，系得自被统治者的同意。如果遇有任何一种形式的政府变成是损害这些目的的，那么，人民就有权利来改变它或废除它，以建立新的政府"
+ },
+ {
+  "book": "book05",
+  "pdfPage": 95,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-05-l19",
+  "citation": "人权宣言",
+  "kind": "primary",
+  "quote": "了《人权宣言》，宣告了人权、法治、自由、分权、平等"
+ },
+ {
+  "book": "book05",
+  "pdfPage": 100,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-05-l20",
+  "citation": "世界通史资料选辑·近代部分",
+  "kind": "secondary",
+  "quote": "棉织工厂都是大建筑，不过这样建造是为了容纳最大量的人。为要尽量利用一切地方，工厂建成几层，各层尽可能不高。机器占了最多的面积……空气中经常弥漫着混杂机油的棉尘……"
+ },
+ {
+  "book": "book05",
+  "pdfPage": 100,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-05-l20",
+  "citation": "受雇于曼彻斯特棉纺工厂的操作人员的精神和身体状况",
+  "kind": "primary",
+  "quote": "发动机一开始，人们就必须工作—男人、女人和孩子们都一起被套在钢铁和蒸汽的轭具下。动物机器……被紧紧地拴在不知痛苦和不知疲劳的钢铁机器上"
+ },
+ {
+  "book": "book05",
+  "pdfPage": 105,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-05-l21",
+  "citation": "共产党宣言",
+  "kind": "primary",
+  "quote": "…………4.没收一切流亡分子和叛乱分子的财产。5.通过拥有国家资本和独享垄断权的国家银行，把信贷集中在国家手里。………….把农业和工业结合起来，促使城乡对立逐步消灭。10.对所有儿童实行公共的和免费的教育……"
+ },
+ {
+  "book": "book06",
+  "pdfPage": 46,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-06-l09",
+  "citation": "论人民民主专政",
+  "kind": "primary",
+  "quote": "十月革命一声炮响，给我们送来了马克思列宁主义。十月革命帮助了全世界的也帮助了中国的先进分子，用无产阶级的宇宙观作为观察国家命运的工具，重新考虑自己的问题"
+ },
+ {
+  "book": "book06",
+  "pdfPage": 50,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-06-l10",
+  "citation": "论反对日本帝国主义的策略",
+  "kind": "primary",
+  "quote": "国在中国山东的一切权益。但是，列强无视中国的正当要求，将德国在中国山东的权益全"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 12,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-07-l01",
+  "citation": "韩非子·五蠹",
+  "kind": "primary",
+  "quote": "到了考古发掘的验证。据载，商朝的都城多次迁移，后来"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 14,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l01",
+  "citation": "孟子·滕文公上",
+  "kind": "primary",
+  "quote": "方里而井，井九百亩，其中为公田。八家皆私百亩，同养公田"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 17,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l02",
+  "citation": "〈战国策〉书录",
+  "kind": "primary",
+  "quote": "）无耻，竞进无厌，国异政教，各自制断。上无天子，下无方伯，力功争强，胜者为右"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 18,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l02",
+  "citation": "史记·苏秦列传",
+  "kind": "primary",
+  "quote": "人肩摩，连衽成帷，举袂成幕，挥汗成雨，家殷人足，志高气扬"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 19,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l02",
+  "citation": "史记·商君列传",
+  "kind": "primary",
+  "quote": "治世不一道，便国不法古。故汤武不循古而王，夏殷不易礼而亡。反古者不可非，而循礼者不足多"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 22,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-07-l03",
+  "citation": "史记·李斯列传",
+  "kind": "primary",
+  "quote": "了天下英才。其理由是：臣闻地广者粟多，国大者人众，兵强则士勇。是以太山不让土壤，故能成其大；河海不择细流，故能就其深；王者不却众庶，故能明其德……夫物不产于秦，可宝者多；士不产于秦，而愿忠者众。一准备了客观条件。秦“据殽函之固，拥雍州之地”，地理位置优越，物"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 23,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-07-l03",
+  "citation": "史记·李斯列传",
+  "kind": "primary",
+  "quote": "历代对秦始皇统一和秦制给予高度评价：明法度，定律令，皆以始皇起"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 23,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-07-l03",
+  "citation": "汉书·主父偃传",
+  "kind": "primary",
+  "quote": "释文为：“东成户人士五夫"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 23,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-07-l03",
+  "citation": "古风·其三",
+  "kind": "primary",
+  "quote": "女子伤。”东成，为里名。户人"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 23,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-07-l03",
+  "citation": "封建论",
+  "kind": "primary",
+  "quote": "秦之所以革之者，其为制，公之大者也；其情，私也，私其一己之威也，私其尽臣畜于我也。然而公天下之端自秦始。的君主定名为皇帝，并通过许多具体规定和礼仪突出皇"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 28,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l04",
+  "citation": "汉书·景帝纪",
+  "kind": "primary",
+  "quote": "汉兴，扫除烦苛，与民休息。至于孝文，加之以恭俭，孝景遵业，五六十载之间，至于移风易俗，黎民醇厚。周云成康，汉言文景，美矣！"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 32,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-07-l04",
+  "citation": "上林赋",
+  "kind": "primary",
+  "quote": "府库之财，而无德厚之恩，务在独乐，不顾众庶，忘国家之政，贪雉兔之获，则仁者不繇也"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 32,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-07-l04",
+  "citation": "行行重行行",
+  "kind": "primary",
+  "quote": "行行重行行，与君生别离。相去万余里，各在天一涯"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 33,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-07-l04",
+  "citation": "后汉书·仲长统列传",
+  "kind": "primary",
+  "quote": "传统文化的组成部分。查阅相关资料，进一步了解这些历史人物的事迹，感悟他们的家国情怀。虑。此皆公侯之广乐，君长之厚实也"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 39,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-07-l05",
+  "citation": "魏书·高祖纪",
+  "kind": "primary",
+  "quote": "钦明稽古，协御天人，帝王制作，朝野轨度，斟酌用舍，焕乎其有文章，海内生民咸受耳目之赐"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 41,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l06",
+  "citation": "汴河怀古二首",
+  "kind": "primary",
+  "quote": "大运河今貌万艘龙舸绿丝间，载到扬州尽不还。应是天教开汴水，一千余里地无山。尽道隋亡为此河，至今千里赖通波。若无水殿龙舟事，共禹论功不较多"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 48,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-07-l07",
+  "citation": "唐摭言·散序进士",
+  "kind": "primary",
+  "quote": "隋文帝时，中央正式确立了三省六部制。隋唐时期，三省的职权分工明确，又彼此制约。中书省负责草拟皇帝的诏令；门下省负责审核诏令，有不妥者驳回；尚书省负帝真长策，赚得英雄尽白头！”"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 50,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-07-l07",
+  "citation": "资治通鉴",
+  "kind": "primary",
+  "quote": "使与居者均，无侥利。居人之税，秋、夏两征之。其租庸调、杂徭悉省"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 50,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l07",
+  "citation": "翰苑集",
+  "kind": "primary",
+  "quote": "两税法推行后，有人批评说：每州各取大历中一年科率钱谷数最多者，便为两税定额，此乃采非法之权令以为经制，总无名之暴赋以立恒规"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 51,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-07-l07",
+  "citation": "白居易集",
+  "kind": "primary",
+  "quote": "唐朝注重法律的制定。流传到今天的《唐律疏议》，在中国和世界法制史上都具有重要影响。查阅相关研究成果，初步了解《唐律疏议》的主要特点及其在法制史上的地位。身上暖，买尔眼前恩。进入琼林库，岁久化为尘"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 55,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l08",
+  "citation": "齐民要术·序",
+  "kind": "primary",
+  "quote": "舍本逐末，贤哲所非，日富岁贫，饥寒之渐，故商贾之事，阙而不录"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 57,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l08",
+  "citation": "唐代长安与西域文明",
+  "kind": "secondary",
+  "quote": "李唐起自西陲，历事周隋，不唯政制多袭前代之旧，一切文物亦复不闻华夷，兼收并蓄。第七世纪以降之长安，几乎为一国际的都会，各种人民，各种宗教，无不可于长安得之……异族入居长安者多，于是长安胡化盛极一时，此种胡化大率为西域风之好尚：服饰、饮食、宫室、乐舞、绘画，竞事纷泊；其极社会各方面，隐约皆有所化，好之者盖不仅帝王及一二贵戚达官已也"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 60,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-07-l09",
+  "citation": "范太史集·转对条上四事状",
+  "kind": "primary",
+  "quote": "唯本朝之法，上下相维，轻重相制，如身之使臂，臂之使指……藩方守臣，统制列城，付以数千里之地，十万之师，单车之使，尺纸之诏，朝召而夕至，则为匹夫！"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 62,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l09",
+  "citation": "传家集",
+  "kind": "primary",
+  "quote": "而不得息。使上自朝廷，下及田野，内起京师，外周四海，士、吏、兵、农、工、商、僧、道无一人得袭故而守常者，纷纷扰扰，莫安其居"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 62,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l09",
+  "citation": "忠肃集",
+  "kind": "primary",
+  "quote": "二三年间，开阖动摇，举天地之内，无一民一物得安其所者……数十百事交举并作，欲以岁月变化天下"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 64,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l09",
+  "citation": "水心别集",
+  "kind": "primary",
+  "quote": "），风俗日坏，贫民愈无告，奸人愈得志"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 64,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l09",
+  "citation": "水心别集",
+  "kind": "primary",
+  "quote": "唐失其道，化内地为藩镇，内外皆坚，而人至不能自安；本朝反其弊，使内外皆柔，虽能自安，而有大不可安者"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 65,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-07-l10",
+  "citation": "辽史·百官志一",
+  "kind": "primary",
+  "quote": "契丹……官分南北，以国制治契丹，以汉制待汉人……北面治宫帐、部族、属国之政，南面治汉人州县、租赋、军马之事。因俗而治，得其宜矣"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 65,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-07-l10",
+  "citation": "武溪集·契丹官仪",
+  "kind": "primary",
+  "quote": "者，虽胡人亦汉服，谓之汉官，执政者则曰南宰相、南枢密"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 70,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-07-l10",
+  "citation": "许文正公遗书",
+  "kind": "primary",
+  "quote": "言，则天下之心庶几可得，而致治之功庶几可成也！"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 72,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-07-l11",
+  "citation": "苏轼诗集",
+  "kind": "primary",
+  "quote": "何劳锻？为君铸作百炼刀，要斩长鲸为万段！"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 75,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l11",
+  "citation": "容斋随笔·四笔",
+  "kind": "primary",
+  "quote": "唐世科举之柄，专付之主司，仍不糊名。又有交朋之厚者为之助，谓之“通榜”。故其取人也，畏于讥议，多公而审。亦或胁于权势，或挠于亲故，或累于子弟，皆常情所不能免者"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 76,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l11",
+  "citation": "欧阳文忠公文集",
+  "kind": "primary",
+  "quote": "窃以国家取士之制，比于前世，最号至公。盖累圣留心，讲求曲尽，以谓王者无外，天下一家，故不问东西南北之人，尽聚诸路贡士，混合为一，而惟材是择。各糊名、誊录而考之，使主司莫知为何方之人、谁氏之子，不得有所憎爱薄厚于其间。故议者谓国家科场之制，虽未复古法，而便于今世。其无情如造化，至公如权衡，祖宗以来不可易之制也！"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 79,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l12",
+  "citation": "紫山大全集·朱氏诗卷序",
+  "kind": "primary",
+  "quote": "婷……九流百伎，众美群英，外则曲尽其态，内则详悉其情。心得三昧，天然老成。见一时之教养，乐百年之升平！"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 81,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l12",
+  "citation": "河南程氏遗书",
+  "kind": "primary",
+  "quote": "二程、朱熹对于他们思想的核心概念“理”（有时也称为“道”）作过如下阐释：问：天道如何？曰：只是理。理便是天道也。且如说“皇天震怒”，终不是有人在上震怒，只是理如此"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 81,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l12",
+  "citation": "河南程氏遗书",
+  "kind": "primary",
+  "quote": "物物皆有理。如火之所以热，水之所以寒，至于君臣、父子间皆是理"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 81,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l12",
+  "citation": "河南程氏遗书",
+  "kind": "primary",
+  "quote": "父子、君臣，天下之定理，无所逃于天地之间"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 81,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l12",
+  "citation": "四书或问·大学或问",
+  "kind": "primary",
+  "quote": "天下之物，则必各有所以然之故，与其所当然之则，所谓理也"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 82,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l12",
+  "citation": "朱子语类",
+  "kind": "primary",
+  "quote": "一理之实，而万物分之以为体……如月在天，只一而已，及散在江湖，则随处而见，不可谓月已分也"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 82,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l12",
+  "citation": "晦庵先生朱文公文集",
+  "kind": "primary",
+  "quote": "宇宙之间，一理而已。天得之而为天，地得之而为地，而凡生于天地之间者，又各得之以为性。其张之为三纲，其纪之为五常，盖皆此理之流行，无所适而不在！"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 87,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-07-l13",
+  "citation": "天聪朝臣工奏议·宁完我请变通〈大明会典〉设六部通事奏",
+  "kind": "primary",
+  "quote": "数，况《会典》一书自洪武到今，不知增减改易了几番。何我今日，不敢把《会典》打动他一字？"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 88,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l13",
+  "citation": "皇明祖训·祖训首章",
+  "kind": "primary",
+  "quote": "xiRhWng），不敢相压。事皆朝廷总之，所以稳当"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 89,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-07-l14",
+  "citation": "清高宗实录",
+  "kind": "primary",
+  "quote": "乾隆帝曾就康雍乾三朝君主乾纲独断的政治传统作出总结：乾纲独断，乃本朝家法。自皇祖、皇考以来，一切用人听言大权从无旁假。即左右亲信大臣，亦未有能荣辱人、能生死人者"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 89,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-07-l14",
+  "citation": "名山藏副本·唐孙镐讨诸葛际盛檄",
+  "kind": "primary",
+  "quote": "臣亦曰可；皇上曰否，臣亦曰否。上有忧勤之圣，下无翼赞之贤，此其所以逊于唐、虞也"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 93,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-07-l14",
+  "citation": "清仁宗实录",
+  "kind": "primary",
+  "quote": "大弊，在“因循怠玩”四字，实中外之所同。朕虽再三告诫，舌敝唇焦，奈诸臣未能领会，悠忽"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 97,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l15",
+  "citation": "肇域志·江南十一·徽州府",
+  "kind": "primary",
+  "quote": "）贩折，宁终身漂泊死，羞归乡对人也。男子冠婚后，积岁家食者，则亲友笑之。妇女亦安其俗，而无陌头柳色之悔"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 99,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-07-l15",
+  "citation": "徐光启集",
+  "kind": "primary",
+  "quote": "西方科学书籍，在一定范围内传播了西方科技知识。清朝"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 105,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-07-l16",
+  "citation": "中国近代史",
+  "kind": "secondary",
+  "quote": "当时英国人马尔丁说：“鸦片贩卖者腐化了、降低了和毁坏了不幸福的人底精神生活，而且还毒杀了他们的身体。鸦片贩卖者时时刻刻向贪欲无厌的吃人神贡献新的牺牲品，而充当凶手的英人和服毒自杀的华人，就彼此竞争，向吃人神的祭台上贡献牺牲品。”"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 111,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-07-l17",
+  "citation": "天朝田亩制度",
+  "kind": "primary",
+  "quote": "了欧美国家的船坚炮利。为了挽救国家的颓势，他们推行"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 115,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l17",
+  "citation": "中国革命和中国共产党",
+  "kind": "primary",
+  "quote": "上述这些情形，就是帝国主义侵入中国以后的新的变化的又一个方面，就是把一个封建的中国变为一个半封建、半殖民地和殖民地的中国的血迹斑斑的图画"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 117,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l18",
+  "citation": "清德宗实录",
+  "kind": "primary",
+  "quote": "嗣后中外大小诸臣，自王公以及士庶，各宜努力向上，发愤为雄，以圣贤义理之学，植其根本，又须博采西学之切于时务者，实力讲求，以救空疏迂谬之弊"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 120,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l18",
+  "citation": "上谕",
+  "kind": "primary",
+  "quote": "纲，业已照允。仍电饬该全权大臣将详细节目悉心酌核，量中华之物力，结与国之欢心"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 127,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l19",
+  "citation": "中国问题的真解决——向美国人民的呼吁",
+  "kind": "primary",
+  "quote": "满清王朝可以比作一座即将倒塌的房屋，整个结构已从根本上彻底地腐朽了，难道有人只要用几根小柱子斜撑住外墙就能够使那座房屋免于倾倒吗？我们恐怕这种支撑行为的本身反要加速其颠覆……显而易见，要想解决这个紧急的问题，清除妨害世界和平的根源，必须以一个新的、开明的、进步的政府来代替旧政府"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 132,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l20",
+  "citation": "吾人最后之觉悟",
+  "kind": "primary",
+  "quote": "三年以来，吾人于共和国体之下，备受专制政治之痛苦。自经此次之实验，国中贤者，宝爱共和之心，因以勃发，厌弃专制之心，因以明确。吾人拜赐于执政，可谓没齿不忘者矣。然自今以往，共和国体，果能巩固无虞乎！立宪政治，果能施行无阻乎？以予观之，此等政治根本解决问题，犹待吾人最后之觉悟"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 133,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l20",
+  "citation": "异哉所谓国体问题者",
+  "kind": "primary",
+  "quote": "今之标立宪主义以为国体论之护符者，除非其于立宪二字别有解释，则吾不敢言。夫前清之末叶，则固自谓立宪矣，试问论者能承认否？且吾欲问论者，挟何券约，敢保证国体一变之后，而宪政即可实行而无障？如其不然，则仍是单纯之君主论，非君主立宪论也。既非君主立宪，则其为君主专制，自无待言。不忍于共和之敝，而欲以君主专制代之，谓为良图，实所未解。今在共和国体之下而暂行专制，其中有种种不得已之理由，犯众谤以行之，尚能为天下所共谅。今如论者所规划，欲以立宪政体与君主国体为交换条件，使其说果行，则当国体改定伊始，势必且以实行立宪宣示国民。宣示以后，万一现今种种不得已之理由者依然存在，为应彼时时势之要求起见，又不得不仍行专制，吾恐天下人遂不复能为元首谅矣"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 138,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l21",
+  "citation": "中国共产党第一个纲领·中共中央文件选集",
+  "kind": "primary",
+  "quote": "（1）革命军队必须与无产阶级一起推翻资本家阶级的政权，必须支援工人阶级，直到社会的阶级区分消除为止；（2）承认无产阶级专政，直到阶级斗争结束，即直到消灭社会的阶级区分；（3）消灭资本家私有制，没收机器、土地、厂房和半成品等生产资料，归社会公有；（4）联合第三国际"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 138,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l21",
+  "citation": "共产党宣言",
+  "kind": "primary",
+  "quote": "经济的改造自然占人类改造之主要地位。吾人生产方法除资本主义及社会主义外，别无他途。资本主义在欧美已经由发达而倾于崩坏了，在中国才开始发达，而他的性质上必然的罪恶也照例扮演出来了。代他而起的自然是社会主义的生产方法，俄罗斯正是这种方法最大的最新的试验场"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 139,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l21",
+  "citation": "关于国民运动及国民党问题的议决案",
+  "kind": "primary",
+  "quote": "（五）工人阶级尚未强大起来，自然不能发生一个强大的共产党——一个大群众的党，以应目前革命之需要，因此，共产国际执行委员会议决中国共产党须与中国国民党合作，共产党党员应加入国民党，中国共产党中央执行委员会曾感此必要，遵行此议决，此次全国大会亦通过此议决"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 140,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l21",
+  "citation": "马克思学说与中国无产阶级",
+  "kind": "primary",
+  "quote": "对于初期的社会主义，乌托邦的共产主义，不识时务穿着理想的绣花衣裳的无政府主义，专主经济行动的工团主义，调和劳资以延长资本政治的吉尔特社会主义，以及修正派的社会主义，一律排斥批评，不留余地。以为这些东西都是阻碍世界革命的障碍物……窃以为马克思主义的骨髓在综合革命说与进化说。专恃革命说则必流为感情的革命主义，专恃进化说则必流为经济的或地域的投机派主义。马克思主义所以立于不败之地者，全在综合此两点耳。马克思的学理由三点出发：在历史上发明他的唯物史观；在经济上发明他的资本论；在政治上发明他的阶级战争说。三者一以贯之，遂成为革命的马克思主义。社会革命完全为无产阶级的革命"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 146,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l22",
+  "citation": "在纪念红军长征胜利80周年大会上的讲话",
+  "kind": "primary",
+  "quote": "长征这一人类历史上的伟大壮举，留给我们最可宝贵的精神财富，就是中国共产党人和红军将士用生命和热血铸就的伟大长征精神。伟大长征精神，就是把全国人民和中华民族的根本利益看得高于一切，坚定革命的理想和信念，坚信正义事业必然胜利的精神；就是为了救国救民，不怕任何艰难险阻，不惜付出一切牺牲的精神；就是坚持独立自主、实事求是，一切从实际出发的精神；就是顾全大局、严守纪律、紧密团结的精神；就是紧紧依靠人民群众，同人民群众生死相依、患难与共、艰苦奋斗的精神。伟大长征精神，是中国共产党人及其领导的人民军队革命风范的生动反映，是中华民族自强不息的民族品格的集中展示，是以爱国主义为核心的民族精神的最高体现"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 150,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l23",
+  "citation": "张学良、杨虎城通电",
+  "kind": "primary",
+  "quote": "日晨，扣留蒋介石，以武力逼蒋抗日，这就是“西安事变”。西北军民一致主张如下：（一）改组南京政府，容纳各党各派共同负责救国；（二）停止一切内战；（三）立即释放上海被捕之爱国领袖；（四）释放全国一切政治犯；（五）开放民众爱国运动；（六）保障人民集会结社一切政治自由；（七）确实遵行总理遗嘱；（八）立即召开救国会议"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 151,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l23",
+  "citation": "中华民族解放行动委员会在卢沟桥事变爆发时对国民党提出的八大政治主张",
+  "kind": "primary",
+  "quote": "七、对广大战区中之劳苦人民，自由职业者，中小手工业者，失业公务人员等须有妥善之救济方法。八、除汉奸外，宜从速开释全国政治犯，并取消以前有碍民众运动之各项特殊条例"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 152,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l23",
+  "citation": "拉贝日记",
+  "kind": "primary",
+  "quote": "开车经过市区，我们才晓得破坏的巨大程度。车子每经一二百米就会压过尸首，那些都是平民的尸首。我检查过，子弹是从背后射进去的，很可能是老百姓在逃跑时从后面被打死的"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 152,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l23",
+  "citation": "南京大屠杀重要文证选录",
+  "kind": "primary",
+  "quote": "一个日本记者目击了日军在南京的暴行。他写道：“码头上到处是焦黑的死尸，一个摞一个，堆成了尸山，在尸山间有五十到一百个左右的人影在缓缓地移动，把那些尸体拖到江边，投入江中。呻吟声、殷红的血、痉挛的手脚，还有哑剧般的寂静，给我们留下极深刻的印象。”"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 154,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l23",
+  "citation": "中共中央为公布国共合作宣言",
+  "kind": "primary",
+  "quote": "消，红军改编等，立即实行，以便用统一团结的全国力量，抵抗外敌的侵略"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 154,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l23",
+  "citation": "对于卢沟桥事件之严正表示",
+  "kind": "primary",
+  "quote": "日），《周恩来选集》我们既是一个弱国，如果临到最后关头，便只有拼全民族的生命，以求国家生存。那时节再不容许我们中途妥协，须知中途妥协的条件，便是整个投降，整个灭亡的条件。全国国民最要认清，所谓最后关头的意义，最后关头一到，我们只有牺牲到底，抗战到底。唯有“牺牲到底”的决心，才能搏得最后的胜利。若是彷徨不定，妄想苟安，便会陷民族于万劫不复之地！……如果战端一开，那就是地无分南北，年无分老幼，无论何人，皆有守土抗战之责任，皆应抱定牺牲一切之决心"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 155,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l24",
+  "citation": "平型关战役文献资料汇编",
+  "kind": "primary",
+  "quote": "平型关战斗胜利后，蒋介石致电八路军参谋处表示祝贺：贵路军一战攻克平型关，毙敌遍野，俘虏甚多。忠勇之气，益寒敌胆。特电驰贺，续候捷音"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 156,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l24",
+  "citation": "论持久战",
+  "kind": "primary",
+  "quote": "我们说抗日战争是持久战，是从全部敌我因素的相互关系产生的结论。敌强我弱，我有灭亡的危险。但敌尚有其他缺点，我尚有其他优点。敌之优点可因我之努力而使之削弱，其缺点亦可因我之努力而使之扩大。我方反是，我之优点可因我之努力而加强，缺点则因我之努力而克服。所以我能最后胜利，避免灭亡，敌则将最后失败，而不能避免整个帝国主义制度的崩溃"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 158,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l24",
+  "citation": "延安颂",
+  "kind": "primary",
+  "quote": "月，国民党顽固派突袭“围剿”新四军，制造了震惊中外的“皖南事变”，引发了中共和民主人士宋庆龄、何香凝、柳亚子等的抗议。共产党坚持抗战、团结、进步的方夕阳辉耀着山头的塔影，月色映照着河边的流萤，春风吹遍了坦平的原野，群山结成了坚固的围屏。啊！延安！你这庄严雄伟的古城，到处传遍了抗战的歌声。啊！延安！你这庄严雄伟的古城，热血在你胸中奔腾。千万颗青年的心，埋藏着对敌人的仇恨，在山野田间长长的行列，结成了坚固的阵线。看！群众已抬起了头，看！群众已扬起了手，无数的人和无数的心，发出了对敌人的怒吼，士兵瞄准了枪口，准备和敌人搏斗。啊！延安！你这庄严雄伟的城墙，筑成了坚固的抗日的阵线，你的名字将万古流芳，在历史上灿烂辉煌"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 161,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l24",
+  "citation": "炉边谈话",
+  "kind": "primary",
+  "quote": "勇敢的中国人民抗击日本的侵略，歼灭了无数日军，摧毁了大量的日本军用物资。援助中国进行的英勇抗战并最终发起反击是非常必要的，因为中国的抗战是最终战胜日本的重要因素"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 162,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l24",
+  "citation": "中国共产党的九十年·新民主主义革命时期",
+  "kind": "secondary",
+  "quote": "统一战线性质的政权，是一切赞成抗日又赞成民主的人们的政权，是几个革命阶级联合起来对于汉奸和反动派的民主专政。边区（省）、县参议会既是民意机关，也是立法机关……抗日民主政府在工作人员分配上实行“三三制”原则。这样做，可以容纳各方面的代表，团结一切赞成抗日又赞成民主的各阶级、阶层。抗日民主政权普遍采取民主集中制，各级抗日民主政权机构的领导人都经过人民选举产生"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 164,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l25",
+  "citation": "中国民主促进会对于时局的宣言",
+  "kind": "primary",
+  "quote": "自由自主的人民才能创造自由自主的国家。中国人民已经觉悟，保障中国前途的唯一途径，是消灭国外国内一切束缚他们自由自主的势力，亦唯有顺着中国人民自己的愿望，中国方可由衰败转为兴盛，软弱变为强有力。二十世纪的政治真理，只有自由自主的人民，才能创造自由自主的国家；只有人民有力量，国家才有力量。……非先实行民主决无从实现统一"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 169,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-07-l25",
+  "citation": "中共中央发布纪念“五一”劳动节口号",
+  "kind": "primary",
+  "quote": "统一战线，为着打倒蒋介石，建立新中国而共同奋斗！（五）各民主党派、各人民团体、各社会贤达迅速召开政治协商会议，讨论并实现召集人民代表大会，成立民主联合政府！"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 175,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l26",
+  "citation": "关于中国人民志愿军抗美援朝工作的报告",
+  "kind": "primary",
+  "quote": "（抗美援朝战争的胜利）雄辩地证明：西方侵略者几百年来只要在东方一个海岸上架起几尊大炮就可霸占一个国家的时代是一去不复返了"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 177,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l26",
+  "citation": "周恩来年谱（1949—1976）",
+  "kind": "secondary",
+  "quote": "周恩来在亚非会议的补充发言中说：中国代表团参加会议的目的“是来求团结而不是来吵架的”，“是来求同而不是来立异的”，“我们的会议应该求同而存异”"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 177,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l26",
+  "citation": "弘扬和平共处五项原则建设合作共赢美好世界——在和平共处五项原则发表60周年纪念大会上的讲话",
+  "kind": "primary",
+  "quote": "和平共处五项原则生动反映了联合国宪章宗旨和原则，并赋予这些宗旨和原则以可见、可行、可依循的内涵。和平共处五项原则中包含四个“互”字、一个“共”字，既代表了亚洲国家对国际关系的新期待，也体现了各国权利、义务、责任相统一的国际法治精神"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 181,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l27",
+  "citation": "论十大关系",
+  "kind": "primary",
+  "quote": "中外历史纲要上我们一定要努力把党内党外、国内国外的一切积极的因素，直接的、间接的积极因素，全部调动起来，把我国建设成为一个强大的社会主义国家"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 181,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l27",
+  "citation": "关于正确处理人民内部矛盾的问题",
+  "kind": "primary",
+  "quote": "国家的统一，人民的团结，国内各民族的团结，这是我们的事业必定要胜利的基本保证"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 181,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l27",
+  "citation": "毛泽东年谱（1949—1976）",
+  "kind": "secondary",
+  "quote": "这十二年，恐怕还是做对了的是主要的，占第一位，错误占第二位。我们十二年，已经有了两方面的经验，这就更强了，而不是更弱了"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 183,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l27",
+  "citation": "答意大利记者奥琳埃娜·法拉奇问",
+  "kind": "primary",
+  "quote": "尽管毛主席过去有段时间也犯了错误，但他终究是中国共产党、中华人民共和国的主要缔造者。拿他的功和过来说，错误毕竟是第二位的。他为中国人民做的事情是不能抹杀的。从我们中国人民的感情来说，我们永远把他作为我们党和国家的缔造者来纪念"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 185,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l27",
+  "citation": "在纪念毛泽东同志诞辰120周年座谈会上的讲话",
+  "kind": "primary",
+  "quote": "毛泽东思想以独创性理论丰富和发展了马克思列宁主义。毛泽东思想教育了几代中国共产党人，它培养的大批骨干，不仅在新民主主义革命、社会主义革命、社会主义建设时期发挥了重要作用，也为新的历史时期开创和建设中国特色社会主义发挥了重要作用"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 189,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l28",
+  "citation": "解放思想，实事求是，团结一致向前看",
+  "kind": "primary",
+  "quote": "实现四个现代化是一场深刻的伟大的革命。在这场伟大的革命中，我们是在不断地解决新的矛盾中前进的。因此，全党同志一定要善于学习，善于重新学习"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 191,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l28",
+  "citation": "中共中央关于坚持和完善中国特色社会主义制度推进国家治理体系和治理能力现代化若干重大问题的决定",
+  "kind": "primary",
+  "quote": "“一国两制”是党领导人民实现祖国和平统一的一项重要制度，是中国特色社会主义的一个伟大创举。必须坚持“一国”是实行“两制”的前提和基础，“两制”从属和派生于“一国”并统一于“一国”之内"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 194,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l28",
+  "citation": "中国共产党第十一届中央委员会第三次全体会议公报",
+  "kind": "primary",
+  "quote": "发展缓慢甚至停滞倒退。现在，我们实现了安定团结的政治局面，恢复和坚持了长时期行之有效的各项经济政策，又根据新的历史条件和实践经验，采取一系列新的重大的经济措施，对经济管理体制和经营管理方法着手认真的改革，在自力更生的基础上积极发展同世界各国平等互利的经济合作，努力采用世界先进技术和先进设备，并大力加强实现现代化所必需的科学和教育工作。因此，我国经济建设必将重新高速度地、稳定地向前发展，这是毫无疑义的"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 198,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l29",
+  "citation": "在庆祝中国共产党成立100周年大会上的讲话",
+  "kind": "primary",
+  "quote": "党的十八大以来，中国特色社会主义进入新时代，我们……战胜一系列重大风险挑战，实现第一个百年奋斗目标，明确实现第二个百年奋斗目标的战略安排，党和国家事业取得历史性成就、发生历史性变革，为实现中华民族伟大复兴提供了更为完善的制度保证、更为坚实的物质基础、更为主动的精神力量。中国共产党和中国人民以英勇顽强的奋斗向世界庄严宣告，中华民族迎来了从站起来、富起来到强起来的伟大飞跃，实现中华民族伟大复兴进入了不可逆转的历史进程！"
+ },
+ {
+  "book": "book07",
+  "pdfPage": 198,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-07-l29",
+  "citation": "决胜全面建成小康社会 夺取新时代中国特色社会主义伟大胜利——在中国共产党第十九次全国代表大会上的报告",
+  "kind": "primary",
+  "quote": "三五年到本世纪中叶，在基本实现现代化的基础上，再奋斗十五年，把我国建成富强民主文明和谐美丽的社会主义现代化强国"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 12,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l01",
+  "citation": "古印度吠陀时代和列国时代史料选辑",
+  "kind": "primary",
+  "quote": "其口为婆罗门，由其双臂造成罗惹尼耶（刹帝利），其双腿变成吠舍，从其双脚生出首陀罗"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 16,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l02",
+  "citation": "古代伊朗史料选辑",
+  "kind": "primary",
+  "quote": "凡忠信之士，我赐予恩典；凡不义之人，我严惩不贷……凡我给他们的一切命令，他们都遵行不误。……靠阿胡拉马兹达之佑，我统治了这个王国"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 18,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-08-l02",
+  "citation": "致罗马",
+  "kind": "primary",
+  "quote": "2世纪的演说家阿利斯提德对罗马城作为商品汇聚地的描绘是：所有的货物，所有现存的和曾经存在的东西，贸易、航海、农业、金属加工，任何曾经创造出来或者生长出来的东西，都在这里汇合。这里看不到的东西，肯定不存在于这个世界上"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 25,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-08-l03",
+  "citation": "法学总论——法学阶梯",
+  "kind": "primary",
+  "quote": "做万民法，因为一切民族都适用它"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 28,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l03",
+  "citation": "世界通史资料选辑·中古部分",
+  "kind": "secondary",
+  "quote": "英王亨利二世给予林肯城之特许状任何人在林肯城城内按土地保有权购买土地，保有之达一年零一日，无人反对，而购买土地之人又能证明在此期间内，有声请权之人确在英格兰境内，但未提出异议，则予将准许此人在将来安然保有此项土地，一如其过去，不受任何干扰与迫害"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 39,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l05",
+  "citation": "全球通史——1500年以前的世界",
+  "kind": "secondary",
+  "quote": "年时，大约还有四分之一大陆未被开发"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 43,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l06",
+  "citation": "世界通史资料选辑·中古部分",
+  "kind": "secondary",
+  "quote": "朕愿下令赐给，从你们发现的岛屿和大陆获得的一切利润和收入，以及捐税和替朕征收的其他进款中，除去你们负担的开支后，给你们留下二十分之一。朕也把朕在上述地方和岛屿的钦差和总督官衔赐给你们……为了给你们以最大恩惠，朕愿意，如果在你们发现的岛屿已超过六个的情形下，你们六中取二，而且此后获得当地应交给朕的全部收入、租税的十五分之一"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 45,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l06",
+  "citation": "祖国大航海家郑和传",
+  "kind": "primary",
+  "quote": "何以哥氏、维氏之绩，能使全世界划然开一新纪元。而郑君之烈，随郑君之没以俱逝。我国民虽稍食其赐，亦几希焉。则哥伦布以后，有无量数之哥伦布，维哥达嘉马以后，有无量数之维哥达嘉马。而我则郑和以后，竟无第二之郑和，噫嘻，是岂郑君之罪也"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 45,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l06",
+  "citation": "马克思恩格斯文集",
+  "kind": "primary",
+  "quote": "形态》中指出：各民族的原始封闭状态由于日益完善的生产方式、交往以及因交往而自然形成的不同民族之间的分工消灭得越是彻底，历史也就越是成为世界历史"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 45,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l06",
+  "citation": "马克思恩格斯文集",
+  "kind": "primary",
+  "quote": "世界史不是过去一直存在的；作为世界史的历史是结果"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 49,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l07",
+  "citation": "共产党宣言",
+  "kind": "primary",
+  "quote": "美洲的发现、绕过非洲的航行，给新兴的资产阶级开辟了新天地。东印度和中国的市场、美洲的殖民化、对殖民地的贸易、交换手段和一般商品的增加，使商业、航海业和工业空前高涨，因而使正在崩溃的封建社会内部的革命因素迅速发展"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 50,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l07",
+  "citation": "资本论·马克思恩格斯文集",
+  "kind": "primary",
+  "quote": "美洲金银产地的发现，土著居民的被剿灭、被奴役和被埋葬于矿井，对东印度开始进行的征服和掠夺，非洲变成商业性地猎获黑人的场所——这一切标志着资本主义生产时代的曙光。这些田园诗式的过程是原始积累的主要因素"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 50,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l07",
+  "citation": "资本论·马克思恩格斯文集",
+  "kind": "primary",
+  "quote": "殖民制度大大地促进了贸易和航运的发展。“垄断公司”是资本积聚的强有力的手段。殖民地为迅速产生的工场手工业保证了销售市场以及由市场垄断所引起的成倍积累。在欧洲以外直接靠掠夺、奴役和杀人越货而夺得的财宝，源源流入宗主国，在这里转化为资本"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 56,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l08",
+  "citation": "反杜林论",
+  "kind": "primary",
+  "quote": "先驱者一样，没有能够超出他们自己的时代使他们受到的限制"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 56,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-08-l08",
+  "citation": "历史理性批判文集",
+  "kind": "primary",
+  "quote": "状态就是自己所加之于自己的了。……要有勇气运用你自己的理智!这就是启蒙运动的口号"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 60,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l09",
+  "citation": "解放黑人奴隶宣言",
+  "kind": "primary",
+  "quote": "区，其境内所有奴隶都应永远获得自由"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 61,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l09",
+  "citation": "德意志帝国宪法",
+  "kind": "primary",
+  "quote": "情况下，命令他们退职……"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 62,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-08-l09",
+  "citation": "近代英国史",
+  "kind": "secondary",
+  "quote": "扩张政策，把亚非拉广大地区变成殖民地或半殖民地，进"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 66,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l10",
+  "citation": "剑桥欧洲经济史",
+  "kind": "secondary",
+  "quote": "先进工业企业不再满足于接受技术创新并利用它们，而是通过精心的有计划的试验来追寻这种技术创新……科学盈利的真正神秘性在工业中的成长孕育已经达到了这样一种程度，以至于企业都开始资助基础研究和应用研究"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 68,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l10",
+  "citation": "共产党宣言",
+  "kind": "primary",
+  "quote": "资产阶级，由于一切生产工具的迅速改进，由于交通的极其便利，把一切民族甚至最野蛮的民族都卷到文明中来了。它的商品的低廉价格，是它用来摧毁一切万里长城、征服野蛮人最顽强的仇外心理的重炮。它迫使一切民族——如果它们不想灭亡的话——采用资产阶级的生产方式……它按照自己的面貌为自己创造出一个世界"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 68,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l10",
+  "citation": "不列颠在印度的统治",
+  "kind": "primary",
+  "quote": "《马克思恩格斯文集》第二卷不列颠入侵者打碎了印度的手织机，毁掉了它的手纺车。英国起先是把印度的棉织品挤出了欧洲市场，然后是向印度斯坦输入棉纱，最后就使英国棉织品泛滥于这个棉织品的故乡……不列颠的蒸汽机和科学在印度斯坦全境彻底摧毁了农业和制造业的结合"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 74,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l11",
+  "citation": "在马克思墓前的讲话",
+  "kind": "primary",
+  "quote": "正像达尔文发现有机界的发展规律一样，马克思发现了人类历史的发展规律，即历来为繁芜丛杂的意识形态所掩盖着的一个简单事实：人们首先必须吃、喝、住、穿，然后才能从事政治、科学、艺术、宗教等等；所以，直接的物质的生活资料的生产，从而一个民族或一个时代的一定的经济发展阶段，便构成基础，人们的国家设施、法的观点、艺术以至宗教观念，就是从这个基础上发展起来的，因而，也必须由这个基础来解释……"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 79,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l12",
+  "citation": "柏林会议关于非洲的总议定书",
+  "kind": "primary",
+  "quote": "本议定书签字国承认有义务在他们占领的非洲大陆沿岸地区的领土上确保建立一个足以保护他们的既得权利，又在必要时根据为贸易和过境运输的自由而订立的条件保护贸易和过境运输自由的政权"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 82,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l12",
+  "citation": "不列颠在印度的统治",
+  "kind": "primary",
+  "quote": "的确，英国在印度斯坦造成社会革命完全是受极卑鄙的利益所驱使，而且谋取这些利益的方式也很愚蠢。但是问题不在这里。问题在于，如果亚洲的社会状态没有一个根本的革命，人类能不能实现自己的使命？如果不能，那么，英国不管犯下多少罪行，它造成这个革命毕竟是充当了历史的不自觉的工具"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 82,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l12",
+  "citation": "不列颠在印度统治的未来结果",
+  "kind": "primary",
+  "quote": "恩格斯文集》第二卷英国在印度要完成双重的使命：一个是破坏的使命，即消灭旧的亚洲式的社会；另一个是重建的使命，即在亚洲为西方式的社会奠定物质基础"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 82,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l12",
+  "citation": "帝国的年代：1875—1914",
+  "kind": "secondary",
+  "quote": "年代，欧洲不仅是支配和改变世界的资本主义发展核心，同时也是世界经济和资本主义社会最重要的组成部分"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 85,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-08-l13",
+  "citation": "亚洲的觉醒·列宁选集",
+  "kind": "primary",
+  "quote": "亚洲的觉醒和欧洲先进无产阶级夺取政权斗争的开始，标志着20世纪初所开创的全世界历史的一个新阶段"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 87,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l13",
+  "citation": "提拉克，他的著作与讲演",
+  "kind": "primary",
+  "quote": "年，提拉克在对印度民众的一次演讲中说：你们的工业被彻底摧毁了，而且是被外国的统治摧毁的；你们的财富正流向国外，你们已经沦落到任何人类都不可能沦落到的最低水平。在这样的情况下，还有任何其他补救办法可以自救吗？要自救，不能靠请愿，唯有抵制。我们宣布，准备好你们的武器，组织起你们的力量，然后就开始干吧，这样，他们就无法拒绝你们的要求了"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 90,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l14",
+  "citation": "世界通史资料选辑·近代部分",
+  "kind": "secondary",
+  "quote": "年，英国杂志《星期六评论》谈到英德矛盾的尖锐化时说：德国的商贩和英国的行商……在地球上每个角落里都彼此竞争。无数小冲突会成为大战的借口，总有一天世界上会发生这种大战。假使德国明天从地面上被消灭掉，那么，后天在世界上就找不到一个不因此而更富的英国人。过去，各国为争夺某一城市或某种遗产而厮杀若干年，难道现在它们不应该为每年五十亿英镑的商业收入而从事战争吗？"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 94,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l14",
+  "citation": "国际法资料选编",
+  "kind": "primary",
+  "quote": "（一）凡殖民地及领土于此次战争之后不复属于从前统治该地之各国，而其居民尚不克自立于今世特别困难状况之中，则应适用下列之原则，即此等人民之福利及发展成为文明之神圣任务，此项任务之履行应载入本盟约。（二）实行此项原则之最妥善方法莫如以此种人民之保佐委诸资源上、经验上或地理上足以承担此项责任而亦乐于接受之各先进国，该国即以受任统治之资格为联盟施行此项保佐。（三）委任统治之性质应依该地人民发展之程度、领土之地势、经济之状况及其他类似之情形而区别之"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 99,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l15",
+  "citation": "论粮食税·列宁全集",
+  "kind": "primary",
+  "quote": "应当说我们实行“战时共产主义”是一种功劳。但同样必须知道这个功劳的真正限度。“战时共产主义”是战争和经济破坏迫使我们实行的"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 99,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l15",
+  "citation": "十月革命四周年·列宁全集",
+  "kind": "primary",
+  "quote": "我们计划（说我们计划欠周地设想也许较确切）用无产阶级国家直接下命令的办法在一个小农国家里按共产主义原则来调整国家的产品生产和分配。现实生活说明我们错了……三四年来我们稍稍学会了实行急剧的转变……学习实行“新经济政策”"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 99,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l15",
+  "citation": "关于共和国的对内和对外政策",
+  "kind": "primary",
+  "quote": "在农业和工业之间，除了交换，除了商业，就不可能有别的经济联系……我们新经济政策的基础和实质全在于此"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 101,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l15",
+  "citation": "论十大关系·毛泽东文集",
+  "kind": "primary",
+  "quote": "苏联的粮食产量长期达不到革命前最高水平……他们片面地注重重工业，忽视农业和轻工业……"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 103,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l16",
+  "citation": "世界通史资料选辑·现代部分",
+  "kind": "secondary",
+  "quote": "年，国大党通过甘地起草的新党章，其中第一条规定“印度国大党的目标是印度人民用一切合法的、和平的手段，以争取实现自治”。甘地对“自治”的含义作了新的解释：如有可能，在英帝国内自治；如有必要，就脱离英帝国独立"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 104,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l16",
+  "citation": "甘地在法庭上的书面声明",
+  "kind": "primary",
+  "quote": "愚见认为，与邪恶不合作正如与善良合作一样，都是一种责任……我尽力向我的同胞表明：暴力不合作只能增加邪恶，既然邪恶只能靠暴力来维持，那么对邪恶不予支持，就需要完全戒除暴力。非暴力的含义，就是指为了不与邪恶合作而自愿服刑受罚"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 108,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l17",
+  "citation": "全球通史—1500年以后的世界",
+  "kind": "secondary",
+  "quote": "墨索里尼在官方的《意大利百科全书》中写道：“只有战争能使人类的能力达到最高水平，能在敢于从事战争的人身上打上高贵的印记……法西斯主义认为获取最高统治权的趋向……是生命力的表现。”"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 109,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l17",
+  "citation": "绥靖政策研究",
+  "kind": "secondary",
+  "quote": "绥靖政策是“衰落的英、法帝国主义，面临德、意、日法西斯国家的挑战，为了保存自己的既得利益，采取了一种以牺牲其他国家利益为手段换取与对手妥协的政策”"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 116,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l18",
+  "citation": "罗斯福在美国外交政策协会发表关于美国外交政策的演说",
+  "kind": "primary",
+  "quote": "吾国因拥有道义、政治、经济及军事各方面之力量，故自然负有领导国际社会之责任，且随之亦有领导国际社会之机会。吾国为本身之最大利益以及为和平与人道计，对于此种责任，不能畏缩，不应畏缩，且在事实上亦未畏缩"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 119,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l18",
+  "citation": "尼克松在堪萨斯城的讲话",
+  "kind": "primary",
+  "quote": "这意味着，与我们在第二次世界大战结束后所处的地位相比，美国面临着我们甚至连做梦也没有想到的挑战。在即将到来的世界中，美国将不再处于十分突出的地位，或者完全占支配地位了"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 124,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l19",
+  "citation": "尼克松总统关于扩大福利改革建议的声明",
+  "kind": "primary",
+  "quote": "年里我们在社会福利改革方面所做出的最广泛、最深远的努力。……家庭援助计划是以四个基本原则为基础的：鼓励工作和训练的强烈动机；公平地对有工作的贫困家庭提供援助；尊重个人的选择与家庭的责任；并且提高行政效率以博得纳税人的信任"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 125,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l19",
+  "citation": "当代世界史资料选辑",
+  "kind": "secondary",
+  "quote": "年选举权法规定：为保证合众国公民的选举权不因种族和肤色而被否认和剥夺，在任何联邦、州或地方选举中，任何公民的选举权都不得由于未能符合州内的测试或其他要求而被否认"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 128,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l20",
+  "citation": "赫鲁晓夫代表苏联共产党中央委员会向党的第二十次代表大会所作的总结报告",
+  "kind": "primary",
+  "quote": "为了认真改进对农业的领导，必须使我们的干部注意经济问题，注意减少生产中所花费的劳动……现有的材料表明，我国生产一公担牛奶和肉类所花的劳动要比美国多得多……"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 131,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l20",
+  "citation": "在武昌、深圳、珠海、上海等地的谈话要点",
+  "kind": "primary",
+  "quote": "封建社会代替奴隶社会，资本主义代替封建主义，社会主义经历一个长过程发展后必然代替资本主义。这是社会历史发展不可逆转的总趋势，但道路是曲折的。资本主义代替封建主义的几百年间，发生过多少次王朝复辟？所以，从一定意义上说，某种暂时复辟也是难以完全避免的规律性现象。一些国家出现严重曲折，社会主义好像被削弱了，但人民经受锻炼，从中吸收教训，将促使社会主义向着更加健康的方向发展"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 132,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l20",
+  "citation": "人民对美好生活的向往，就是我们的奋斗目标",
+  "kind": "primary",
+  "quote": "人民对美好生活的向往，就是我们的奋斗目标"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 142,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l22",
+  "citation": "国际形势和经济问题",
+  "kind": "primary",
+  "quote": "美苏垄断一切的情况正在变化。世界格局将来是三极也好，四极也好，五极也好，苏联总还是多极中的一个，不管它怎么削弱，甚至有几个加盟共和国退出去。所谓多极，中国算一极。中国不要贬低自己，怎么样也算一极"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 144,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-08-l22",
+  "citation": "保护和促进文化表现形式多样性公约",
+  "kind": "primary",
+  "quote": "（一）确认文化多样性是人类的一项基本特性；（二）认识到文化多样性是人类的共同遗产，应当为了全人类的利益对其加以珍爱和维护；（三）意识到文化多样性创造了一个多姿多彩的世界，它使人类有了更多的选择，得以提高自己的能力和形成价值观，并"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 145,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l23",
+  "citation": "和平和发展是当代世界的两大问题",
+  "kind": "primary",
+  "quote": "年，邓小平在会见日本访华团时说：现在世界上真正大的问题，带全球性的战略问题，一个是和平问题，一个是经济问题或者说发展问题。和平问题是东西问题，发展问题是南北问题。概括起来，就是东西南北四个字"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 145,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l23",
+  "citation": "决胜全面建成小康社会 夺取新时代中国特色社会主义伟大胜利——在中国共产党第十九次全国代表大会上的报告",
+  "kind": "primary",
+  "quote": "世界正处于大发展大变革大调整时期，和平与发展仍然是时代主题……和平发展大势不可逆转"
+ },
+ {
+  "book": "book08",
+  "pdfPage": 148,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-08-l23",
+  "citation": "决胜全面建成小康社会夺取新时代中国特色社会主义伟大胜利—在中国共产党第十九次全国代表大会上的报告",
+  "kind": "primary",
+  "quote": "我们呼吁，各国人民同心协力，构建人类命运共同体，建设持久和平、普遍安全、共同繁荣、开放包容、清洁美丽的世界。要相互尊重、平等协商，坚决摒弃冷战思维和强权政治，走对话而不对抗、结伴而不结盟的国与国交往新路。要坚持以对话解决争端、以协商化解分歧，统筹应对传统和非传统安全威胁，反对一切形式的恐怖主义。要同舟共济，促进贸易和投资自由化便利化，推动经济全球化朝着更加开放、包容、普惠、平衡、共赢的方向发展。要尊重世界文明多样性，以文明交流超越文明隔阂、文明互鉴超越文明冲突、文明共存超越文明优越。要坚持环境友好，合作应对气候变化，保护好人类赖以生存的地球家园"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 10,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-09-l01",
+  "citation": "后汉书·仲长统列传",
+  "kind": "primary",
+  "quote": "光武皇帝愠数世之失权，忿强臣之窃命，矫枉过直，政不任下，虽置三公，事归台阁。自此以来，三公之职，备员而已"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 14,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-09-l02",
+  "citation": "编年史",
+  "kind": "primary",
+  "quote": "的一种奖励），平民则安于"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 15,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-09-l02",
+  "citation": "世界通史资料选辑·中古部分",
+  "kind": "secondary",
+  "quote": "《大宪章》规定：（39）任何自由人，如未经其同级贵族之依法裁判，或经国法判决，皆不得被逮捕、监禁、没收财产、剥夺法律保护权、流放，或加以任何其他损害。（41）除战时与予敌对之国家之人民外，一切商人，倘能遵照旧时之公正习惯，皆可免除苛捐杂税，安全经由水路与陆路，出入英格兰……"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 22,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-09-l03",
+  "citation": "陕甘宁边区施政纲领",
+  "kind": "primary",
+  "quote": "本党愿与各党各派及一切群众团体进行选举联盟，并在候选名单中确定共产党员只占三分之一，以便各党各派及无党无派人士均能参加边区民意机关之活动与边区行政之管理。在共产党员被选为某一行政机关之主管人员时，应保证该机关之职员有三分之二为党外人士充任，共产党员应与这些党外人士实行民主合作，不得一意孤行，把持包办"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 22,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-09-l03",
+  "citation": "论人民民主专政·毛泽东选集",
+  "kind": "primary",
+  "quote": "就是这样，西方资产阶级的文明，资产阶级的民主主义，资产阶级共和国的方案，在中国人民的心目中，一齐破了产。资产阶级的民主主义让位给工人阶级领导的人民民主主义，资产阶级等行政区先后建立起来。行政区设军政委员会或人民政府，共和国让位给人民共和国。这样就造成了一种可能性：经过人民共和国到达社会主义和共产主义"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 23,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-09-l03",
+  "citation": "中华人民共和国宪法",
+  "kind": "primary",
+  "quote": "第二条中华人民共和国的一切权力属于人民。人民行使权力的机关是全国人民代表大会和地方各级人民代表大会。全国人民代表大会、地方各级人民代表大会和其他国家机关，一律实行民主集中制"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 25,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-09-l03",
+  "citation": "在全国脱贫攻坚总结表彰大会上的讲话",
+  "kind": "primary",
+  "quote": "事实充分证明，中国共产党领导和我国社会主义制度是抵御风险挑战、聚力攻坚克难的根本保证。只要我们坚持党的领导、坚定走中国特色社会主义道路，就一定能够办成更多像脱贫攻坚这样的大事难事，不断从胜利走向新的胜利！"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 26,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-09-l03",
+  "citation": "中共中央关于进一步加强中国共产党领导的多党合作和政治协商制度建设的意见",
+  "kind": "primary",
+  "quote": "是人民代表大会制度，同这种国体相适应的政党制度是中"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 30,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-09-l04",
+  "citation": "在庆祝改革开放40周年大会上的讲话",
+  "kind": "primary",
+  "quote": "我们党作出实行改革开放的历史性决策，是基于对党和国家前途命运的深刻把握，是基于对社会主义革命和建设实践的深刻总结，是基于对时代潮流的深刻洞察，是基于对人民群众期盼和需要的深刻体悟"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 35,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-09-l05",
+  "citation": "晋书·段灼传",
+  "kind": "primary",
+  "quote": "今台阁选举，涂塞耳目，九品访人，唯问中正。故据上品者，非公侯之子孙，则当涂之昆弟也"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 39,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-09-l05",
+  "citation": "张文忠公全集",
+  "kind": "primary",
+  "quote": "考核是中国古代官员管理的一项重要制度，历代十分重视考核制度的建立与完善。明朝张居正曾说：盖天下之事，不难于立法，而难于法之必行；不难于听言，而难于言之必效。若询事而不考其终，兴事而不加屡省，上无综核之明，人怀苟且之念，虽使尧舜为君，禹皋为佐，恐亦难以底绩而有成也"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 41,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-09-l06",
+  "citation": "关于建立常任文官制度的报告",
+  "kind": "primary",
+  "quote": "保证政府工作不受政党更替的影响，英国的一些政府部门"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 42,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-09-l06",
+  "citation": "美国文官法",
+  "kind": "primary",
+  "quote": "5.任何公务人员不因此而承担向政治基金会捐款的义务，也不因此承担提供政治服务的义务。他们不因拒绝上述捐献和服务而受到歧视。6.任何公务人员都没有权利利用职权或个人影响去强迫别人或别的团体采取政治行动"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 43,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-09-l06",
+  "citation": "革命的一个根本问题",
+  "kind": "primary",
+  "quote": "资产阶级议会制的国家的全部历史表明，资产阶级立宪国家的历史也在相当大的程度上表明，更换部长意义极小，因为实际的管理工作掌握在一支庞大的官吏队伍手中。这支官吏队伍浸透了反民主的意识，同地主和资产阶级有千丝万缕的联系，在各方面都依附他们。这支队伍被资产阶级关系的气氛所笼罩，他们呼吸的就是这种空气，他们凝固了，变硬了，僵化了，摆脱不了这种空气，他们的思想、感情、行为不能不是老样子的。对上司毕恭毕敬的习气和某些“公”务特权把他们拴住了，通过股票和银行，这支队伍的上层分子完全成了金融资本的奴才，在某种程度上也是它的代理人，它的利益的代表者和影响的传播者"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 45,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-09-l07",
+  "citation": "立停科举推广学校折",
+  "kind": "primary",
+  "quote": "陆续设农工商部、巡警部、学部等部门，瓦解了传统的六"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 48,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-09-l07",
+  "citation": "中华人民共和国公务员法",
+  "kind": "primary",
+  "quote": "国家公务的人员。除行政机关外，中国共产党机关、人大机关、政协机关、监察机关、审判机关、检察机关、民主党派机关的"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 51,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-09-l08",
+  "citation": "韩非子·有度",
+  "kind": "primary",
+  "quote": "法家认为君主应该用法和刑来管理国家：故明主使其群臣不游意于法之外，不为惠于法之内，动无非法。……故以法治国，举措而已矣。法不阿贵，绳不挠曲"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 53,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-09-l08",
+  "citation": "吕氏乡约",
+  "kind": "primary",
+  "quote": "一、德业相劝；二、过失相规；三、礼俗相交；四、患难相恤"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 54,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-09-l08",
+  "citation": "大诰·民不知报第三十一",
+  "kind": "primary",
+  "quote": "君之养民，五教五刑焉。去五教五刑而民生者，未之有也。所以五教育民之安，曰父子有亲，君臣有义，夫妇有别，长幼有序，朋友有信。五教既兴，无有不安者也。民有不循斯教者……五刑以加焉。五刑既示，奸顽敛迹，鳏寡孤独、笃废残疾、力弱富豪安其安，有其有，无有敢犯者。养民之道，斯矣"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 54,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-09-l08",
+  "citation": "颜钧集",
+  "kind": "primary",
+  "quote": "《大明律例》，一部礼经。礼法立教，出礼入刑。人知守礼，自不非为。非为不作，刑法何拘？"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 58,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-09-l09",
+  "citation": "德国农民战争",
+  "kind": "secondary",
+  "quote": "中世纪完全是从野蛮状态发展而来的。……在僧侣手中，政治和法学同其他一切科学一样，不过是神学的分支，一切都按照神学中适用的原则来处理。教会的教条同时就是政治信条，圣经词句在各个法庭都具有法律效力"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 59,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-09-l09",
+  "citation": "〈黑格尔法哲学批判〉导言·马克思恩格斯文集",
+  "kind": "primary",
+  "quote": "路德战胜了虔信造成的奴役制，是因为他用信念造成的奴役制代替了它。他破除了对权威的信仰，是因为他恢复了信仰的权威。他把僧侣变成了世俗人，是因为他把世俗人变成了僧侣。他把人从外在的宗教笃诚解放出来，是因为他把宗教笃诚变成了人的内在世界。他把肉体从锁链中解放出来，是因为他给人的心灵套上了锁链"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 63,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-09-l10",
+  "citation": "爱国主义教育实施纲要",
+  "kind": "primary",
+  "quote": "2.开展爱国主义教育的目的，是要振奋民族精神，增强民族凝聚力，树立民族自尊心和自豪感，巩固和发展最广泛的爱国统一战线，把人民群众的爱国热情引导和凝聚到建设有中国特色的社会主义伟大事业上来，引导和凝聚到为祖国的统一、繁荣和富强作贡献上来，做有理想、有道"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 65,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-09-l10",
+  "citation": "中共中央关于加强社会主义精神文明建设若干重要问题的决议",
+  "kind": "primary",
+  "quote": "也会反映到精神生活中来。建立和完善社会主义市场经济体制，必须紧密结合改革和发展的实践，健全社会主义法制，加强精神文明建设，引导人们正确处理竞争和协作、自主和监督、效率和公平、先富和共富、经济效益和社会效益等关系，反对见利忘义、唯利是图，形成把国家和人民利益放在首位而又充分尊重公民个人合法利益的社会主义义利观，形成健康有序的经济和社会生活规范"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 68,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-09-l11",
+  "citation": "五代会要",
+  "kind": "primary",
+  "quote": "蕃客朝贡使至，鸿胪寺勘风俗衣服、贡献物色、道里远近，并具本国王名录报"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 73,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-09-l11",
+  "citation": "东西洋考·饷税考",
+  "kind": "primary",
+  "quote": "（明）隆庆改元，福建巡抚都御史涂泽民请开海禁，准贩东西二洋……隆庆六年，郡守罗青霄……议征商税，以及贾舶……万历三年，中丞刘尧诲请税舶以充兵饷，岁额六千……于时商引俱海防官管给，每引征税有差，名曰引税。（东西洋每引税银三两……其后加增东西洋税银六"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 75,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-09-l12",
+  "citation": "战争与和平法",
+  "kind": "primary",
+  "quote": "根据一般规则：本人是处理自己事务的最佳裁断者，因而拥有发动战争之权力的人，乃是唯一拥有缔结和约之权力的人。由此推导，公战能够由各方主权者单独发动，在王权政制下这种权力理所当然属于君主"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 76,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-09-l12",
+  "citation": "威斯特伐利亚和约",
+  "kind": "primary",
+  "quote": "……参加协议的所有各方应有义务保卫和保护本和约的每一项条款不受任何人的侵犯，不论其信奉何宗教……"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 78,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-09-l12",
+  "citation": "红十字公约",
+  "kind": "primary",
+  "quote": "野战医院和军医院应被承认为是中立的。只要这类医院内有任何病员或伤员，它们就应受到交战各方的保护和尊重"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 78,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-09-l12",
+  "citation": "联合国海洋法公约",
+  "kind": "primary",
+  "quote": "认识到有需要通过本公约，在妥为顾及所有国家主权的情形下，为海洋建立一种法律秩序，以便利国际交通和促进海洋的和平用途，海洋资源的公平而有效的利用，海洋生物资源的养护以及研究、保护和保全海洋环境。考虑到达成这些目标将有助于实现公正公平的国际经济秩序，这种秩序将照顾到全人类的利益和需要，特别是发展中国家的特殊利益和需要，不论其为沿海国或内陆国"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 79,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-09-l12",
+  "citation": "联合国宪章",
+  "kind": "primary",
+  "quote": "赛条约》第一部）联合国之宗旨为：一、维持国际和平及安全；并为此目的：采取有效集体办法，以防止且消除对于和平之威胁，制止侵略行为或其他和平之破坏；并以和平方法且依正义及国际法之原则，调整或解决足以破坏和平之国际争端或情势。…………"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 82,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-09-l13",
+  "citation": "中华人民共和国民族区域自治法",
+  "kind": "primary",
+  "quote": "自治县的人民代表大会和人民政府。民族自治地方的人民政府对本级人民代表大会和上一级国家行政机关负责并报告工作，在本级人民代表大会闭会期间，对本级人民代表大会常务委员会负责并报告工作。各民族自治地方的人民政府都是国务院统一领导下的国家行政机关，都服从国务院"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 83,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-09-l13",
+  "citation": "中国的民族区域自治",
+  "kind": "primary",
+  "quote": "13年10月31日，墨脱公路全线通车。西藏自治区墨脱县告别了“高原孤岛”和“全国唯一不通公路县”的历史，迎来了新的发展阶段。结合材料，阐述国家大力支持和帮扶民族自治地方的原因和相关举措。州以及120个自治县（旗）中的83个自治县（旗）被纳入西部大开发的范围，还有3个自治州参照享受国家西部大开发优惠政策"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 87,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-09-l14",
+  "citation": "目前的形势和任务",
+  "kind": "primary",
+  "quote": "一切决定于我们自己的事情干得好不好。我们在国际事务中起的作用的大小，要看我们自己经济建设成就的大小。如果我们国家发展了，更加兴旺发达了，我们在国际事务中的作用就会大。现在我们在国际事务中起的作用并不小，但是，如果我们的物质基础、物质力量强大起来，起的作用就会更大"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 95,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-09-l15",
+  "citation": "中华人民共和国人民币管理条例",
+  "kind": "primary",
+  "quote": "任何单位和个人都应当爱护人民币。禁止损害人民币和妨碍人民币流通"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 96,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-09-l15",
+  "citation": "国际货币基金协定",
+  "kind": "primary",
+  "quote": "（2）推进国际贸易之平衡发展借以提倡并维持高度之就业与实际收益，并发展全体会员国之生产富源作为经济政策之首要目标。（3）提倡汇兑之稳定，在会员国间维持有秩序之汇兑方法，并避免竞争性之汇兑贬值"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 102,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-09-l16",
+  "citation": "中华人民共和国个人所得税法",
+  "kind": "primary",
+  "quote": "下列各项个人所得，应当缴纳个人所得税：（一）工资、薪金所得；（二）劳务报酬所得；（三）稿酬所得；（四）特许权使用费所得；（五）经营所得；（六）利息、股息、红利所得；（七）财产租赁所得；（八）财产转让所得；（九）偶然所得"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 104,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-09-l17",
+  "citation": "史记·萧相国世家",
+  "kind": "primary",
+  "quote": "塞，户口多少，强弱之处，民所疾苦者，以何具得秦图书也"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 106,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-09-l17",
+  "citation": "清朝文献通考·户口一",
+  "kind": "primary",
+  "quote": "（乾隆）二十二年更定保甲之法：一、顺天府五城所属村庄暨直省各州县乡村，每户岁给门牌。十户为牌（奇零散处，通融编列），立牌长；十牌为甲，立甲长；三年更代。十甲为保，立保长，一年更代。士民公举诚实识字及有身家之人报官点充。……凡甲内有盗窃、邪教、赌博……聚会等事，及面生可疑、形迹诡秘之徒，责令专司查报。户口迁移登耗，责令随时报明，于门牌内改换填给"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 108,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-09-l17",
+  "citation": "义田记",
+  "kind": "primary",
+  "quote": "咸施之。方贵显时，于其里中买负郭常稔之田千亩，号曰义田，以养济群族。族之人日有食，岁有衣，嫁娶凶葬，皆有赡。择浪人员的专门机构，如唐朝的养病坊、宋朝的福田院、元"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 111,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-09-l18",
+  "citation": "竞争求质量",
+  "kind": "secondary",
+  "quote": "地方政府的任务在于明确要求和设定优先项目、制定服务标准和运用最佳方式来达到这些标民和社区组织共同参与社准，并将提供服务和战略责任加以区分。地方政府不再采用直接提供公共服务的传统模式"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 113,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-09-l18",
+  "citation": "中共中央关于坚持和完善中国特色社会主义制度、推进国家治理体系和治理能力现代化若干重大问题的决定",
+  "kind": "primary",
+  "quote": "完善覆盖全民的社会保障体系。坚持应保尽保原则，健全统筹城乡、可持续的基本养老保险制度、基本医疗保险制度，稳步提高保障水平。加快建立基本养老保险全国统筹制度。加快落实社保转移接续、异地就医结算制度，规范社保基金管理，发展商业保险。统筹完善社会救助、社会福利、慈善事业、优抚安置等制度。健全退役军人工作体系和保障制度。坚持和完善促进男女平等、妇女全面发展的制度机制。完善农村留守儿童和妇女、老年人关爱服务体系，健全残疾人帮扶制度。坚决打赢脱贫攻坚战，巩固脱贫攻坚成果，建立解决相对贫困的长效机制。加快建立多主体供给、多渠道保障、租购并举的住房制度"
+ },
+ {
+  "book": "book09",
+  "pdfPage": 113,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-09-l18",
+  "citation": "在全国脱贫攻坚总结表彰大会上的讲话",
+  "kind": "primary",
+  "quote": "经过全党全国各族人民共同努力，在迎来中国共产党成立一百周年的重要时刻，我国脱贫攻坚战取得了全面胜利，现行标准下9899万农村贫困人口全部脱贫，832个贫困县全部摘帽，12.8万个贫困村全部出列，区域性整体贫困得到解决，完成了消除绝对贫困的艰巨任务，创造了又一个彪炳史册的人间奇迹！这是中国人民的伟大光荣，是中国共产党的伟大光荣，是中华民族的伟大光荣！"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 9,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-10-l01",
+  "citation": "政论",
+  "kind": "primary",
+  "quote": "今辽东耕犁辕长四尺，回转相妨，既用两牛，两人牵之，一人将耕，一人下种……"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 11,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-10-l01",
+  "citation": "家庭、私有制和国家的起源",
+  "kind": "secondary",
+  "quote": "除了自由民和奴隶的差别以外，又出现了富人和穷人的差别—随着新的分工，社会又有了新的阶级划分。各个家庭家长之间的财产差别，炸毁了各地迄今一直保存着的旧的共产制家庭公社；同时也炸毁了为这种公社而实行的土地的共同耕作。耕地起初是暂时地，后来便永久地分配给各个家庭使用，它向完全的私有财产的过渡，是逐渐进行的……"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 12,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-10-l01",
+  "citation": "白虎通义·号",
+  "kind": "primary",
+  "quote": "古之人民，皆食禽兽肉。至于神农，人民众多，禽兽不足。于是神农因天之时，分地之利，制耒耜，教民农作"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 14,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-10-l02",
+  "citation": "金薯传习录",
+  "kind": "primary",
+  "quote": "番薯种出海外吕宋。明万历间，闽人陈振龙贸易其地，得藤苗及栽种之法入中国。值闽中旱饥，振龙子经纶白于巡抚金学曾令试为种时，大有收获，可充谷食之半。自是硗确之地遍行栽播"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 14,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-10-l02",
+  "citation": "凤冈陈氏族谱",
+  "kind": "primary",
+  "quote": "万历庚辰，客有泛舟之安南者，公偕往。比至，酋长延礼宾馆，每宴会，辄飨土产曰薯者，味甘美。公觊其种，贿于酋奴，获之。……未几伺间遁归。……壬午夏，乃抵家焉。……初，公至自安南也，以薯非等闲物，栽植花坞，冤白日，实已蕃滋，掘啖益美，念来自酋，因名“番薯”云"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 14,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-10-l02",
+  "citation": "二如亭群芳谱",
+  "kind": "primary",
+  "quote": "蕃柿：一名六月柿，茎似蒿，高四五尺，叶似艾，花似榴，一枝结五实或三四实，一树二三十实，缚作架，最堪观。火伞火珠，未足为喻。草本也，来自西蕃，故名"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 15,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-10-l02",
+  "citation": "遵生八笺",
+  "kind": "primary",
+  "quote": "番椒：丛生，白花。子俨秃笔头，味辣，色红，甚可观。子种"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 17,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-10-l02",
+  "citation": "建始县志",
+  "kind": "primary",
+  "quote": "邑境山多田少，居民倍增，稻谷不足以给，则于山上种包谷、洋芋、荞麦、燕麦或蕨蒿之类。深林剪伐殆尽，巨阜危峰，一望皆包谷也"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 17,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-10-l02",
+  "citation": "植物名实图考",
+  "kind": "primary",
+  "quote": "的破坏。中国明清时期引进推广耐旱高产的玉米、甘薯等"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 21,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-10-l03",
+  "citation": "世界粮食安全首脑会议宣言",
+  "kind": "primary",
+  "quote": "保障粮食安全的法律法规。由于政策支持、制度创新和农"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 22,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-10-l03",
+  "citation": "中华人民共和国食品安全法",
+  "kind": "primary",
+  "quote": "第三十四条禁止生产经营下列食品、食品添加剂、食品相关产品：（一）用非食品原料生产的食品或者添加食品添加剂以外的化学物质和其他可能危害人体健康物质的食品，或者用回收食品作为原料生产的食品；（二）致病性微生物，农药残留、兽药残留、生物毒素、重金属等污染物质以及其他危害人体健康的物质含量超过食品安全标准限量的食品、食品添加剂、食品相关产品；……（九）被包装材料、容器、运输工具等污染的食品、食品添加剂；（十）标注虚假生产日期、保质期或者超过保质期的食品、食品添加剂；（十一）无标签的预包装食品、食品添加剂；……"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 25,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-10-l04",
+  "citation": "水轮赋",
+  "kind": "primary",
+  "quote": "水能利物，轮乃曲成。升降满农夫之用，低徊随匠氏之程。始崩腾以电散，俄宛转以风生"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 26,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-10-l04",
+  "citation": "机妇赋",
+  "kind": "primary",
+  "quote": "纤纤静女，经之络之。尔乃窈窕淑媛，美色贞怡。解鸣佩，释罗衣，披华幕，登神机，乘轻杼，揽床帷。动摇多容，俯仰生姿"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 27,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-10-l04",
+  "citation": "史记·商君列传",
+  "kind": "primary",
+  "quote": "民有二男以上不分异者，倍其赋"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 32,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-10-l05",
+  "citation": "英国工人阶级状况",
+  "kind": "primary",
+  "quote": "—这样的城市是一个非常特别的东西。这种大规模的集中，250万人这样聚集在一个地方，使这250万人的力量增加了100倍；他们把伦敦变成了全世界的商业首都，建造了巨大的船坞，并聚集了经常布满太（泰）晤士河的成千的船只"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 32,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-10-l05",
+  "citation": "共产党宣言·马克思恩格斯文集",
+  "kind": "primary",
+  "quote": "成了水陆运输网，促进了城际间、国际间的人口交流与贸易往来，大大增加了社会的流动性。工业革命也促进了乡村的改变。以英国为代表的西方国家农业机械日益普及，普遍建立了大农场，农业现代化水平大大提高。大量人口从闭塞、宁静的乡村田园生活中走出，人们的眼界开阔了。自然力的征服，机器的采用，化学在工业和农业中的应用，轮船的行驶，铁路的通行，电报的使用，整个整个大陆的开垦，河川的通航，仿佛用法术从地下呼唤出来的大量人口—过去哪一个世纪料想到在社会劳动里蕴藏有这样的生产力呢？"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 33,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-10-l05",
+  "citation": "双城记",
+  "kind": "primary",
+  "quote": "英国作家狄更斯对工业革命时期的社会进行了如下描述：这是最好的时候，这是最坏的时候；这是智慧的年代，这是愚蠢的年代；这是信仰的时期，这是怀疑的时期；这是光明的季节，这是黑暗的季节；这是希望之春，这是失望之冬；人们前面有着各样事物，人们前面一无所有；人们正在直登天堂，人们正在直下地狱……"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 37,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-10-l06",
+  "citation": "全球通史——1500年以后的世界",
+  "kind": "secondary",
+  "quote": "第二次世界大战期间，（美国）新墨西哥沙漠地带的一声爆炸标志了人类对原子动力的利用。将原子弹投在广岛和长崎是这一动力首次用于军事目的。今天，原子动力已用于其他许多目的，如核动力船、生物医学研究、医学诊断和治疗以及核动力厂"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 38,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-10-l06",
+  "citation": "在第二届世界互联网大会开幕式上的讲话",
+  "kind": "primary",
+  "quote": "纵观世界文明史，人类先后经历了农业革命、工业革命、信息革命。每一次产业技术革命，都给人类生产生活带来巨大而深刻的影响。现在，以互联网为代表的信息技术日新月异，引领了社会生产新变革，创造了人类生活新空间，拓展了国家治理新领域，极大提高了人类认识世界、改造世界的能力。互联网让世界变成了“鸡犬之声相闻”的地球村，相隔万里的人们不再“老死不相往来”。可以说，世界因互联网而更多彩，生活因互联网而更丰富"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 39,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-10-l06",
+  "citation": "在中国科学院第十九次院士大会、中国工程院第十四次院士大会上的讲话",
+  "kind": "primary",
+  "quote": "信息、生命、制造、能源、空间、海洋等的原创突破为前沿技术、颠覆性技术提供了更多创新源泉，学科之间、科学和技术之间、技术之间、自然科学和人文社会科学之间日益呈现交叉融合趋势，科学技术从来没有像今天这样深刻影响着国家前途命运，从来没有像今天这样深刻影响着人民生活福祉"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 46,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-10-l07",
+  "citation": "凡尔库特混杂文件",
+  "kind": "primary",
+  "quote": "（对价格的详细说明）一块四肘尺宽十肘尺长的布料：三沙图一张床：四沙图一块二肘尺宽十肘尺长的布料：三沙图（对房屋的描述）按墨线精确地建造无花果木的屋顶尚未完成（卖者的宣言）他说：以国王的生命起誓！我将使法律手续完成，将使你对此事满意，并对属于这房屋的任何东西的情况满意，因为现在你已经实施了这种交换的付款"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 49,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-10-l08",
+  "citation": "伊丽莎白女王授予东印度公司的特许证",
+  "kind": "primary",
+  "quote": "东印度公司及其后继者有权在15年的任期内，享有完全独占东印度贸易的自由和特权，可以自由在东印度的所有岛屿、港口、城市、城镇进行贸易。（东印度公司）总督及其临时代理人有权制定合理的法律"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 52,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-10-l08",
+  "citation": "共产党宣言",
+  "kind": "primary",
+  "quote": "资产阶级，由于开拓了世界市场，使一切国家的生产和消费都成为世界性的了。……新的工业的建立已经成为一切文明民族的生命攸关的问题；这些工业所加工的，已经不是本地的原料，而是来自极其遥远的地区的原料；它们的产品不仅供本国消费，而且同时供世界各地消费"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 54,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-10-l09",
+  "citation": "帕尔格雷夫世界历史统计",
+  "kind": "secondary",
+  "quote": "资料资本主义私人占有之间的矛盾。随着全球化的发展"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 55,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-10-l09",
+  "citation": "中共中央关于建立社会主义市场经济体制若干问题的决定",
+  "kind": "primary",
+  "quote": "社会主义市场经济体制是同社会主义基本制度结合在一起的。建立社会主义市场经济体制，就是要使市场在国家宏观调控下对资源配置起基础性作用。为实现这个目标，必须坚持以公有制为主体、多种经济成份共同发展的方针，进一步转换国有企业经营机制，建立适应市场经济要求，产权清晰、权责明确、政企分开、管理科学的现代企业制度；建立全国统一开放的市场体系，实现城乡市场紧密结合，国内市场与国际市场相互衔接，促进资源的优化配置；转变政府管理经济的职能，建立以间接手段为主的完善的宏观调控体系，保证国民经济的健康运行……"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 56,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-10-l09",
+  "citation": "关税与贸易总协定",
+  "kind": "primary",
+  "quote": "缔约各国政府：认为在处理它们的贸易和经济事业的关系方面，应以提高生活水平，保证充分就业、保证实际收入和有效需求的巨大持续增长、扩大世界资源的充分利用以及发展商品的生产与交换为目的。切望达成互惠互利协议，导致大幅度地削减关税和其他贸易障碍，取消国际贸易中的歧视待遇，以对上述目的作出贡献……"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 58,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-10-l09",
+  "citation": "亚洲基础设施投资银行协定",
+  "kind": "primary",
+  "quote": "确信作为旨在支持基础设施发展的多边金融机构，银行的成立将有助于从亚洲域内及域外动员更多的亟需资金，缓解亚洲经济体面临的融资瓶颈，与现有多边开发银行形成互补，推进亚洲实现持续稳定增长；同意成立银行……"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 59,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-10-l09",
+  "citation": "中华人民共和国电子商务法",
+  "kind": "primary",
+  "quote": "持续公示营业执照信息、与其经营业务有关的行政许可信息、属于依照本法第十条规定的不需要办理市场主体登记情形等信息，或者上述信息的链接标识"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 61,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-10-l10",
+  "citation": "周易·系辞下",
+  "kind": "primary",
+  "quote": "上古穴居而野处。后世圣人，易之以宫室。上栋下宇，以待风雨……"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 61,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-10-l10",
+  "citation": "墨子·辞过",
+  "kind": "primary",
+  "quote": "古之民，未知为宫室时，就陵阜而居，穴而处。下润湿伤民，故圣王作为宫室……"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 63,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-10-l10",
+  "citation": "周礼·考工记",
+  "kind": "primary",
+  "quote": "匠人营国，方九里，旁三门。国中九经九纬，经涂九轨。左祖右社，面朝后市，市朝一夫"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 65,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-10-l10",
+  "citation": "孟子·滕文公下",
+  "kind": "primary",
+  "quote": "当尧之时，水逆行，泛滥于中国，蛇龙居之，民无所定，下者为巢，上者为营窟"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 66,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-10-l10",
+  "citation": "拉丁铭文集",
+  "kind": "primary",
+  "quote": "安徽黄山南屏村的徽派建筑群阿里阿纳·波利阿纳住宅，属于格纳埃乌斯·阿雷乌斯·尼基迪乌斯·梅乌斯所有。从7月1日起，店铺及其附带的前廊、楼上的公寓和宽敞的居室将被出租。打算承租的人可与格纳埃乌斯·阿雷乌斯·尼基迪乌斯·梅乌斯的奴隶普里姆斯商约"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 71,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-10-l11",
+  "citation": "1793年医师关于曼彻斯特城工人住宅的调查报告",
+  "kind": "primary",
+  "quote": "在该城的某些部分……地下室的潮湿程度根本不宜于给人居住……据我所知，有许多工人家庭在这种墙上滴水的地下室住上一段时期后就与世长辞了……使穷人最受苦的是通风不足。最常见的后果是寒热病，我还屡次见到由此而起的肺痨病例……这些寄宿舍的恐怖景象是很难描述的：一个新从乡间来的房客往往睡在前一住客留下的、尚布满传染病菌的床上，或者几个钟点以前才从这个床上抬走一具患伤寒而死的尸体"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 74,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-10-l12",
+  "citation": "汉书·贾山传",
+  "kind": "primary",
+  "quote": "（秦）为驰道于天下，东穷燕齐，南极吴楚，江湖之上，濒海之观毕至。道广五十步，三丈而树，厚筑其外，隐以金椎，树以青松"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 76,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-10-l12",
+  "citation": "梦粱录",
+  "kind": "primary",
+  "quote": "盘。磁罗盘采用24字分向"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 78,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-10-l12",
+  "citation": "世界运河名录（英汉对照简明版）",
+  "kind": "secondary",
+  "quote": "这些国际运河均降低了东西方物资交流的成本，大大改变了世界航运格局，不仅分别成为埃及、巴拿马两国经济生命线，更是东西方互联互通的要道，成为大国角力场、兵家必争地。往来，具有深远的影响"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 83,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-10-l13",
+  "citation": "当代中国的民航事业",
+  "kind": "secondary",
+  "quote": "动上由空军司令部指挥，业务上归中央财政经济委员会领导；一九五二年四月，建制改属空军，各项工作均由空军领导；一九五四年十一月，改为国务院直属局，由空军和国务院第六办公室分工领导"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 84,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-10-l13",
+  "citation": "华北国际五大问题",
+  "kind": "primary",
+  "quote": "20世纪20年代，人们这样概括交通的影响：盖天津市发展之趋势，其初围绕旧城，继则沿河流，复次则沿铁道线，自有电气事业，则沿电车道而发展"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 87,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-10-l14",
+  "citation": "十日谈",
+  "kind": "primary",
+  "quote": "意大利作家薄伽丘描述了14世纪中期意大利佛罗伦萨瘟疫的大流行：宏伟的宫室，华丽的大厦，高大的宅第，从前达官贵妇出入如云，现在却十室九空，连一个最低微的仆从都找不到了！有多少显赫的姓氏、巨大的家产、富裕的产业遗下来没有人继承！有多少英俊的男子、美丽的姑娘、活泼的小伙子，在早晨还同亲友们一起吃点心，十分高兴，到了夜里，已到另一个世界去陪他们的祖先吃晚饭了"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 94,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-10-l15",
+  "citation": "中华人民共和国传染病防治法",
+  "kind": "primary",
+  "quote": "医疗机构承担与医疗救治有关的传染病防治工作和责任区域内的传染病预防工作。城市社区和农村基层医疗机构在疾病预防控制机构的指导下，承担城市社区、农村基层相应的传染病防治工作"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 94,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-10-l15",
+  "citation": "中华人民共和国药品管理法",
+  "kind": "primary",
+  "quote": "药品生产企业应当对药品进行质量检验。不符合国家药品标准的，不得出厂。药品生产企业应当建立药品出厂放行规程，明确出厂放行的标准、条件。符合标准、条件的，经质量受权人签字后方可放行"
+ },
+ {
+  "book": "book10",
+  "pdfPage": 95,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-10-l15",
+  "citation": "决胜全面建成小康社会夺取新时代中国特色社会主义伟大胜利——在中国共产党第十九次全国代表大会上的报告",
+  "kind": "primary",
+  "quote": "实施健康中国战略。人民健康是民族昌盛和国家富强的重要标志。要完善国民健康政策，为人民群众提供全方位全周期健康服务。深化医药卫生体制改革，全面建立中国特色基本医疗卫生制度、医疗保障制度和优质高效的医疗卫生服务体系，健全现代医院管理制度"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 8,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-11-l01",
+  "citation": "礼记·乐记",
+  "kind": "primary",
+  "quote": "乐者，天地之和也。礼者，天地之序也。和，故百物皆化；序，故群物皆别"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 9,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-11-l01",
+  "citation": "管子·牧民",
+  "kind": "primary",
+  "quote": "恪守孔子的人本思想，从人与社会的关系入手，建立起儒"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 9,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-11-l01",
+  "citation": "贞观政要·君道",
+  "kind": "primary",
+  "quote": "为君之道，必须先存百姓。若损百姓以奉其身，犹割胫以啖腹，腹饱而身毙"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 9,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-11-l01",
+  "citation": "论人民民主专政",
+  "kind": "primary",
+  "quote": "十月革命一声炮响，给我们送来了马克思列宁主义。十月革命帮助了全世界的也帮助了中国的先进分子，用无产阶级的宇宙观作为观察国家命运的工具，重新考虑自己的问题"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 11,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-11-l01",
+  "citation": "关于实施中华优秀传统文化传承发展工程的意见",
+  "kind": "primary",
+  "quote": "核心思想理念。中华民族和中国人民在修齐治平、尊时守位、知常达变、开物成务、建功立业过程中培育和形成的基本思想理念，如革故鼎新、与时俱进的思想，脚踏实地、实事求是的思想，惠民利民、安民富民的思想，道法自然、天人合一的思想等……中华传统美德。中华优秀传统文化蕴含着丰富的道德理念和规范，如天下兴亡、匹夫有责的担当意识，精忠报国、振兴中华的爱国情怀，崇德向善、见贤思齐的社会风尚，孝悌忠信、礼义廉耻的荣辱观念……中华人文精神。中华优秀传统文化积淀着多样、珍贵的精神财富，如求同存异、和而不同的处世方法，文以载道、以文化人的教化思想，形神兼备、情景交融的美学追求，俭约自守、中和泰和的生活理念等……"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 12,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-11-l01",
+  "citation": "在纪念孔子诞辰2565周年国际学术研讨会暨国际儒学联合会第五届会员大会开幕会上的讲话",
+  "kind": "primary",
+  "quote": "传统文化在其形成和发展过程中，不可避免会受到当时人们的认识水平、时代条件、社会制度的局限性的制约和影响，因而也不可避免会存在陈旧过时或已成为糟粕性的东西。这就要求人们在学习、研究、应用传统文化时坚持古为今用、推陈出新，结合新的实践和时代要求进行正确取舍，而不能一股脑儿都拿到今天来照套照用"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 14,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-11-l02",
+  "citation": "清史稿·汤若望传",
+  "kind": "primary",
+  "quote": "顺治帝十分钦佩汤若望的学识，他说：尔汤若望来自西洋，精于象纬，闳通历法。徐光启特荐于朝，一时专家治历如魏文魁等，实不及尔。但以远人，多忌成功，终不见用。朕承天眷，定鼎之初，尔为朕修《大清时宪历》，迄于有何原本》《泰西水法》等西方科学著作相继被译介到中国。19世纪中叶，随着中国国门被迫打开，西学进一步传入，中华传统文化受到前所未有的冲击。一些较为开明的官员，如林则徐和魏源，主张学习西方，提出“师夷成。又能洁身持行，尽心乃事……俾知天生贤人，佐佑定历，补数千年之阙略，非偶然也"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 16,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-11-l02",
+  "citation": "长安旅舍与于慎微长官接邻",
+  "kind": "primary",
+  "quote": "在古代朝鲜和日本有许多使用汉字的诗人，他们留下了脍炙人口的诗句。如：上国羁栖久，多惭万里人。那堪颜氏巷，得接孟家邻。守道惟稽古，交情岂惮贫。他乡少知己，莫厌访君频"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 16,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-11-l02",
+  "citation": "读汉高帝纪",
+  "kind": "primary",
+  "quote": "肉，史册虚传带砺盟。久见中原争逐鹿，谁教四海始休兵。腐儒未解英雄志，却恨鸿沟不用诚"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 17,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-11-l02",
+  "citation": "机器、自然力和科学的应用",
+  "kind": "primary",
+  "quote": "火药、指南针、印刷术——这是预告资产阶级社会到来的三大发明。火药把骑士阶层炸得粉碎，指南针打开了世界市场并建立了殖民地，而印刷术则变成新教的工具，总的来说变成科学复兴的手段，变成对精神发展创造必要前提的最强大的杠杆"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 18,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-11-l02",
+  "citation": "论十大关系·毛泽东文集",
+  "kind": "primary",
+  "quote": "我们的方针是，一切民族、一切国家的长处都要学，政治、经济、科学、技术、文学、艺术的一切真正好的东西都要学"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 18,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-11-l02",
+  "citation": "同英国记者斯坦因的谈话",
+  "kind": "primary",
+  "quote": "接受外来思想，并不意味着无条件地照搬，而必须根据具体条件加以采用，使之适合中国的实际……我们中国人必须用我们自己的头脑进行思考，并决定什么东西能在我们自己的土壤里生长起来"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 23,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-11-l03",
+  "citation": "东方的遗产",
+  "kind": "secondary",
+  "quote": "古代埃及人重视家庭。一位父亲教孩子要孝敬母亲：绝不可忘记你母亲的大恩……十月怀胎，备极辛苦，哺养怀抱，不辞劳瘁。为你揩屎揩尿，从无一丝厌烦。为你上学，为你备膳，一天到晚忙个不停。另一位父亲告诫儿子要善待妻子：专注你的事业，美化你的房屋，爱护你的妻子。别使她饿着，别使她冻着……和睦相处，让她高兴，她会使你受益……假定你们相处不善，那你的家庭便会破败"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 24,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-11-l03",
+  "citation": "传承与交融：阿拉伯文化",
+  "kind": "secondary",
+  "quote": "一首阿拉伯诗歌中，作者凭吊青年时代的爱情生活：二位稍停步，共吊情人处。里瓦沙丘上，当年度朝暮。人去故土在，历历旧景物。黄沙卷狂风，庭迹一如故"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 27,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-11-l04",
+  "citation": "诗学",
+  "kind": "primary",
+  "quote": "悲剧是对于一个严肃、完整、有一定长度的行动的摹仿；它的媒介是语言，具有各种悦耳之音，分别在剧的各部分使用；摹仿方式是借人物的动作来表达，而不是采用叙述法；借引起怜悯与恐惧来使这种情感得到陶冶"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 27,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-11-l04",
+  "citation": "论封建制度的瓦解和民族国家的产生",
+  "kind": "primary",
+  "quote": "罗马法是纯粹私有制占统治的社会的生活条件和冲突的十分经典性的法律表现……在罗马法中，凡是中世纪后期的市民阶级还在不自觉地追求的东西，都已经有了现成的了"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 33,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-11-l05",
+  "citation": "大唐西域记",
+  "kind": "primary",
+  "quote": "详其文字，梵天所制，原始垂则，四十七言。遇物合成，随事转用，流演枝派，其源浸广。因地随人，微有改变，语其大较，未异本源"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 37,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-11-l05",
+  "citation": "全球通史：从史前史到21世纪",
+  "kind": "secondary",
+  "quote": "人类学家博厄斯认为：“人类的历史证明，一个社会群体，其文化的进步往往取决于它是否有机会吸取邻近社会群体的经验。一个社会群体所获得的种种发现可以传给其他社会群体；彼此之间的交流愈多样化，相互学习的机会也就愈多。大体上，文化最原始的部落也就是那些长期与世隔绝的部落，因而，它们不能从邻近部落所取得的文化成就中获得好处。”"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 41,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-11-l06",
+  "citation": "日耳曼尼亚志",
+  "kind": "primary",
+  "quote": "特的力量来恢复、增强罗马之荣光。在无法改变帝国形式的情况下，我希望能作为复兴罗马的发"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 42,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-11-l06",
+  "citation": "世界历史上的游牧世界与农耕世界",
+  "kind": "secondary",
+  "quote": "游牧世界对农耕世界的冲击，为历史之发展为世界史带来了不少有积极意义的影响。首先是两者之间扩大了通道，彼此都向对方学得自己所缺少的某些技术"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 44,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-11-l07",
+  "citation": "现代拉丁美洲",
+  "kind": "secondary",
+  "quote": "西班牙人和葡萄牙人的征服带来了伊比利亚的文化概念，他们认为比土著文化优越。同样，他们也认为非洲宗教和文化比自己的低劣……印第安社会生存下来，并且在与西班牙人和葡萄牙人互动的同时，维持着相对的自治性。同样，奴隶们在学习应付他们的主人和适应新环境的同时，保持了非洲的宗教传统、信仰、习惯和语言"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 45,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-11-l07",
+  "citation": "续富国策",
+  "kind": "primary",
+  "quote": "（苦力）数百人闭置一舱，昏闷而死者已三之一，抵埠以后饥饿疾病鞭棰而死者又三之一，仅延残喘者不及一成"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 47,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-11-l07",
+  "citation": "美国华侨史",
+  "kind": "secondary",
+  "quote": "中国工人于建造了中央太平洋铁路后，又接受低工资担任开垦三角洲地区的工作。他们推着单轮车筑起堤防，逐渐全部四十二万五千英亩水草丛生的沼泽地被开拓了"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 59,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-11-l09",
+  "citation": "白居易集笺校",
+  "kind": "primary",
+  "quote": "唐朝诗人白居易写有《胡旋女》一诗，题注：“天宝末，康居国献之。”诗云：胡旋女，胡旋女，心应弦，手应鼓。弦鼓一声双袖举，回雪飘飖转蓬舞。左旋右转不知疲，千匝万周无已时"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 64,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-11-l10",
+  "citation": "檐曝杂记",
+  "kind": "primary",
+  "quote": "自鸣钟、时辰表，皆来自西洋。钟能按时自鸣，表则有针随晷刻指十二时，皆绝技也……西洋远在十万里外，乃其法更胜，可知天地之大，到处有开创之圣人，固不仅"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 68,
+  "intact": true,
+  "strict": false,
+  "lesson": "book-11-l11",
+  "citation": "恩泰克塞伊斯莎草纸文献",
+  "kind": "primary",
+  "quote": "女人这样无理地侮辱我，我是一个希腊人，一个外地人"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 74,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-11-l12",
+  "citation": "纪念赫尔岑",
+  "kind": "primary",
+  "quote": "列宁曾评价十二月党人：这些革命者的圈子是狭小的。他们同人民的距离非常远。但是，他们的事业没有落空"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 75,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-11-l12",
+  "citation": "世界通史资料选辑近代部分",
+  "kind": "secondary",
+  "quote": "10.从本令之日起不得以家庭出身或婚姻，或以承担农奴地位，抑或以契约创设新的农奴制关系。11.因本令之公布，那些由继承，或由其自身权利，或由永佃、或由公簿持有而占有其农地的农奴及其妻儿的各种现有农奴制关系和一切相互的权利义务，均应完全停止"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 80,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-11-l13",
+  "citation": "大西洋宪章",
+  "kind": "primary",
+  "quote": "世纪第一次民族民主运动的高潮。经过第一次世界大战，欧洲所代表的殖民主义势力不断遭到冲击，世界殖民体系开始解体。尊重各民族自由选择其所赖以生存的政府形式的权利。各民族中的主权和自治权有横遭剥夺者，两国俱欲设法予以恢复"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 81,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-11-l13",
+  "citation": "联合国宪章",
+  "kind": "primary",
+  "quote": "世界秩序，致力于全人类的和平、安全、自由与普遍的福利。—1945年2月美、英、苏三国首脑在雅尔塔会议上通过的《关于被解放的欧洲的宣言》发展国际间以尊重人民平等权利及自决原则为根据之友好关系，并采取其他适当办法，以增强普遍和平。促成国际合作，以解决国际间属于经济、社会、文化及人类福利性质之国际问题，且不分种族、性别、语言或宗教，增进并激励对于全体人类之人权及基本自由之尊重"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 86,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-11-l14",
+  "citation": "就任北京大学校长之演说",
+  "kind": "primary",
+  "quote": "组建为国立清华大学。清华大学延聘国内外著名学者执教，迅速发展成为全国高水平的大学。清华学校招收的第一批学生合影清华学校于1925年设立大学部，第一批招收学生95人，称为“一级”。大学者，研究高深学问者也……果欲达其做官发财之目的，则北京不少专门学校，入法科者尽可肄业法律学堂，入商科者亦可投考商业学校，又何必来此大学？所以诸君须抱定宗旨，为求学而来。入法科者，非为做官；入商科者，非为致富"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 89,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-11-l14",
+  "citation": "史记·太史公自序",
+  "kind": "primary",
+  "quote": "周道废，秦拨去古文，焚灭诗书，故明堂石室金匮玉版图籍散乱。于是汉兴，萧何次律令，韩信申军法，张苍为章程，叔孙通定礼仪，则文学彬彬稍进，诗书往往间出矣。自曹参荐盖公言黄老，而贾生、晁错明申、商，公孙弘以儒显，百年之间，天下遗文古事靡不毕集太史公。太史公仍父子相续纂其职"
+ },
+ {
+  "book": "book11",
+  "pdfPage": 93,
+  "intact": true,
+  "strict": true,
+  "lesson": "book-11-l15",
+  "citation": "大清新法令（1901—1911）",
+  "kind": "primary",
+  "quote": "在《保存古物推广办法》基础上，清政府于1909年拟定的《保存古迹推广办法章程》提出针对古迹的六条调查事项，以及五条保存事项，重点说明：周秦以来碑碣、石幢、石磬、造像及石刻、古画、摩崖字迹之类，现存何县、何地，及某县某种物共有若干，某物字迹现存若干，有无断折残缺情形，拟令督抚饬属详查咨部存案备核"
+ }
+]

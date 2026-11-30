@@ -2,7 +2,7 @@
   "description": "历史刻度 · 从时间线读懂历史事件的背景、变化与影响，探索中国与世界历史",
   "miniprogramRoot": "miniprogram/",
   "compileType": "miniprogram",
-  "appid": "touristappid",
+  "appid": "wx1cd306bbdc7a40be",
   "projectname": "history-miniapp",
   "setting": {
     "urlCheck": false,
@@ -31,7 +31,40 @@
   "condition": {},
   "simulatorPluginLibVersion": {},
   "packOptions": {
-    "ignore": [],
+    "ignore": [
+      {
+        "type": "file",
+        "value": "data/timeline-expansion-round2.js"
+      },
+      {
+        "type": "file",
+        "value": "data/timeline-additions.js"
+      },
+      {
+        "type": "file",
+        "value": "data/timeline-expansion.js"
+      },
+      {
+        "type": "file",
+        "value": "data/catalog-additions.js"
+      },
+      {
+        "type": "file",
+        "value": "data/timeline-expansion-round4.js"
+      },
+      {
+        "type": "file",
+        "value": "data/history-bridges.js"
+      },
+      {
+        "type": "file",
+        "value": "data/timeline-expansion-round3.js"
+      },
+      {
+        "type": "file",
+        "value": "data/timeline-source-curation.js"
+      }
+    ],
     "include": []
   },
   "editorSetting": {}

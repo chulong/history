@@ -1,6 +1,7 @@
 const history = require('../../data/history');
 const entityDepth = require('../../data/entity-depth');
 const verificationPath = require('../../data/verification-path');
+const contentLayers = require('../../data/content-layers');
 const recentReading = require('../../utils/recent-reading');
 
 const PERIOD_ALIASES = {
@@ -40,7 +41,7 @@ function parseSourceEntries(source) {
 }
 
 Page({
-  data: { item: null, itemType: 'events', typeLabel: '历史事件', mainSectionTitle: '事件经过', isFavorite: false },
+  data: { item: null, itemType: 'events', typeLabel: '历史事件', mainSectionTitle: '事件经过', isFavorite: false, layerInfo: null },
 
   onLoad(options) {
     const type = options.type || 'events';
@@ -73,9 +74,20 @@ Page({
       !verificationLessons.length || entry.kind !== '教材参照'
     );
 
+    // 这一条是教材里的，还是项目扩充的？由 content-layers 索引决定，可回溯
+    const layerMeta = isEvent ? contentLayers.EVENTS[normalized.id] : null;
+    const layerInfo = layerMeta
+      ? {
+        code: layerMeta.l,
+        name: (contentLayers.LAYERS[layerMeta.l] || {}).name || '内容',
+        anchor: layerMeta.a || null
+      }
+      : null;
+
     this.setData({
       item: normalized,
       itemType: type,
+      layerInfo,
       typeLabel,
       readingChain,
       relatedEvents,

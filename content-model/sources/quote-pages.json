@@ -1,0 +1,582 @@
+{
+ "q-lunyu-xue-si": {
+  "book": 1,
+  "page": 47
+ },
+ "q-mengzi-dazhangfu": {
+  "book": 1,
+  "page": 46
+ },
+ "q-shiji-36jun": {
+  "book": 1,
+  "page": 53
+ },
+ "q-shiji-sujin-linzi": {
+  "book": 7,
+  "page": 18
+ },
+ "q-shiji-shangjun-bianfa": {
+  "book": 7,
+  "page": 19
+ },
+ "q-hanshu-jingdi-wenjing": {
+  "book": 7,
+  "page": 28
+ },
+ "q-liaoshi-nanbeimian": {
+  "book": 7,
+  "page": 65
+ },
+ "q-sishu-huoowen-li": {
+  "book": 7,
+  "page": 81
+ },
+ "q-houhanshu-tongzhongshu": {
+  "book": 9,
+  "page": 10
+ },
+ "q-jinshu-duanzhuo-jiupin": {
+  "book": 9,
+  "page": 35
+ },
+ "q-baihutong-shennong": {
+  "book": 10,
+  "page": 12
+ },
+ "q-zhouyi-xueju": {
+  "book": 10,
+  "page": 61
+ },
+ "q-mengzi-hongshui": {
+  "book": 10,
+  "page": 65
+ },
+ "q-hanshu-jiashan-chidao": {
+  "book": 10,
+  "page": 74
+ },
+ "q-liji-yueji": {
+  "book": 11,
+  "page": 8
+ },
+ "q-shiji-taishigong-tushu": {
+  "book": 11,
+  "page": 89
+ },
+ "q-mengzi-jingtian": {
+  "book": 7,
+  "page": 14
+ },
+ "q-shiji-lisi-jianzhu": {
+  "book": 7,
+  "page": 22
+ },
+ "q-fengjianlun-qinzhi": {
+  "book": 7,
+  "page": 23
+ },
+ "q-weishu-gaozu-xiaowen": {
+  "book": 7,
+  "page": 39
+ },
+ "q-bianhe-huaigu": {
+  "book": 7,
+  "page": 41
+ },
+ "q-hanyuanji-liangshuifa": {
+  "book": 7,
+  "page": 50
+ },
+ "q-qiminyaoshu-xu": {
+  "book": 7,
+  "page": 55
+ },
+ "q-fantaishi-jizhi": {
+  "book": 7,
+  "page": 60
+ },
+ "q-huangmingzuxun-feixiang": {
+  "book": 7,
+  "page": 88
+ },
+ "q-qinggaozong-zhuanduan": {
+  "book": 7,
+  "page": 89
+ },
+ "q-zhaoyuzhi-huizhou": {
+  "book": 7,
+  "page": 97
+ },
+ "q-maozedong-banzhimin": {
+  "book": 7,
+  "page": 115
+ },
+ "q-qingdezong-mingdingguoshi": {
+  "book": 7,
+  "page": 117
+ },
+ "q-shangyu-liangzhonghua": {
+  "book": 7,
+  "page": 120
+ },
+ "q-sunzhongshan-zhenjiejue": {
+  "book": 7,
+  "page": 127
+ },
+ "q-chenduxiu-zuihoujuewu": {
+  "book": 7,
+  "page": 132
+ },
+ "q-zhonggong-diyigangling": {
+  "book": 7,
+  "page": 138
+ },
+ "q-changzheng-jingshen": {
+  "book": 7,
+  "page": 146
+ },
+ "q-labei-riji": {
+  "book": 7,
+  "page": 152
+ },
+ "q-lunchijiuzhan": {
+  "book": 7,
+  "page": 156
+ },
+ "q-minjin-shiju-xuanyan": {
+  "book": 7,
+  "page": 164
+ },
+ "q-pengdehuai-chaoxian": {
+  "book": 7,
+  "page": 175
+ },
+ "q-lunshidaguanxi": {
+  "book": 7,
+  "page": 181
+ },
+ "q-deng-jiefangsixiang": {
+  "book": 7,
+  "page": 189
+ },
+ "q-100zhoungnian-jianghua": {
+  "book": 7,
+  "page": 198
+ },
+ "q-rongzhai-tongbang": {
+  "book": 7,
+  "page": 75
+ },
+ "q-yuanren-ge": {
+  "book": 8,
+  "page": 12
+ },
+ "q-daliushi-mingwen": {
+  "book": 8,
+  "page": 16
+ },
+ "q-wanminfa-dingyi": {
+  "book": 8,
+  "page": 25
+ },
+ "q-zhenghe-zhuan-liangqichao": {
+  "book": 8,
+  "page": 45
+ },
+ "q-zibenlun-yuanshijilei": {
+  "book": 8,
+  "page": 50
+ },
+ "q-kangde-qimeng": {
+  "book": 8,
+  "page": 56
+ },
+ "q-jiefangheiren-xuanyan": {
+  "book": 8,
+  "page": 60
+ },
+ "q-gongchandangxuanyan-shijieshichang": {
+  "book": 8,
+  "page": 68
+ },
+ "q-makesi-muqian-jianghua": {
+  "book": 8,
+  "page": 74
+ },
+ "q-buliedian-shuangzhong-shiming": {
+  "book": 8,
+  "page": 82
+ },
+ "q-tilake-yanjiang": {
+  "book": 8,
+  "page": 87
+ },
+ "q-guolian-mengyue-22": {
+  "book": 8,
+  "page": 94
+ },
+ "q-liening-xinjingjizhengce": {
+  "book": 8,
+  "page": 99
+ },
+ "q-gandi-fating-shengming": {
+  "book": 8,
+  "page": 104
+ },
+ "q-nikesong-kansas": {
+  "book": 8,
+  "page": 119
+ },
+ "q-nikesong-fuli-gaige": {
+  "book": 8,
+  "page": 124
+ },
+ "q-deng-nanfangtanhua": {
+  "book": 8,
+  "page": 131
+ },
+ "q-deng-duoji": {
+  "book": 8,
+  "page": 142
+ },
+ "q-deng-hepingfazhan": {
+  "book": 8,
+  "page": 145
+ },
+ "q-shaanganbianqu-shizhenggangling": {
+  "book": 9,
+  "page": 22
+ },
+ "q-gaige40nian-jianghua": {
+  "book": 9,
+  "page": 30
+ },
+ "q-meiguo-wenguanfa": {
+  "book": 9,
+  "page": 42
+ },
+ "q-liting-keju": {
+  "book": 9,
+  "page": 45
+ },
+ "q-hanfeizi-youdu-fabugui": {
+  "book": 9,
+  "page": 51
+ },
+ "q-jingshenwenming-jueyi": {
+  "book": 9,
+  "page": 65
+ },
+ "q-dongxiyangkao-yinshui": {
+  "book": 9,
+  "page": 73
+ },
+ "q-zhanzhengyuhepingfa": {
+  "book": 9,
+  "page": 75
+ },
+ "q-minzuquyuzizhifa": {
+  "book": 9,
+  "page": 82
+ },
+ "q-muqiandexingshi-renwu": {
+  "book": 9,
+  "page": 87
+ },
+ "q-guojihuobijijin-xieding": {
+  "book": 9,
+  "page": 96
+ },
+ "q-gerensuodeshuifa": {
+  "book": 9,
+  "page": 102
+ },
+ "q-qingchao-wenxiantongkao-baojia": {
+  "book": 9,
+  "page": 106
+ },
+ "q-tuopin-gongjian-jianghua": {
+  "book": 9,
+  "page": 113
+ },
+ "q-sandafaming-makesi": {
+  "book": 11,
+  "page": 17
+ },
+ "q-luomafa-engelsi": {
+  "book": 11,
+  "page": 27
+ },
+ "q-datangxiyuji-fanwen": {
+  "book": 11,
+  "page": 33
+ },
+ "q-taxituo-rimanren": {
+  "book": 11,
+  "page": 41
+ },
+ "q-xufuguoce-kuli": {
+  "book": 11,
+  "page": 45
+ },
+ "q-baijuyi-huxuannv": {
+  "book": 11,
+  "page": 59
+ },
+ "q-zhaoyi-zimingzhong": {
+  "book": 11,
+  "page": 64
+ },
+ "q-entaikesaiyisi-suscrit": {
+  "book": 11,
+  "page": 68
+ },
+ "q-liening-herzen": {
+  "book": 11,
+  "page": 74
+ },
+ "q-daxiyang-xianzhang": {
+  "book": 11,
+  "page": 80
+ },
+ "q-jinshu-chuanxilu-fanshu": {
+  "book": 10,
+  "page": 14
+ },
+ "q-shipinanquanfa": {
+  "book": 10,
+  "page": 22
+ },
+ "q-shuilunfu": {
+  "book": 10,
+  "page": 25
+ },
+ "q-shuangchengji-gongye": {
+  "book": 10,
+  "page": 33
+ },
+ "q-hulianwang-dahui-jianghua": {
+  "book": 10,
+  "page": 38
+ },
+ "q-fanerkute-hunzawenjian": {
+  "book": 10,
+  "page": 46
+ },
+ "q-yingguo-dongyindugongsi-texuzheng": {
+  "book": 10,
+  "page": 49
+ },
+ "q-guanmaozongxieding": {
+  "book": 10,
+  "page": 56
+ },
+ "q-manchesite-zhuzhai-baogao": {
+  "book": 10,
+  "page": 71
+ },
+ "q-huabei-jiaotong-wenti": {
+  "book": 10,
+  "page": 84
+ },
+ "q-shirifan-wenyi": {
+  "book": 10,
+  "page": 87
+ },
+ "q-chuanranbing-fangzhifa": {
+  "book": 10,
+  "page": 94
+ },
+ "q-liji-liyun-datong": {
+  "book": 1,
+  "page": 25
+ },
+ "q-zhanguoce-shangjun": {
+  "book": 1,
+  "page": 40
+ },
+ "q-baorenshaooqing-shu": {
+  "book": 1,
+  "page": 81
+ },
+ "q-haolixing-baigu": {
+  "book": 1,
+  "page": 89
+ },
+ "q-shiji-huozhiliezhuan-jiangnan": {
+  "book": 1,
+  "page": 97
+ },
+ "q-jiutangshu-cuirong-tianxiazhujin": {
+  "book": 2,
+  "page": 22
+ },
+ "q-liangzhouxing-huyue": {
+  "book": 2,
+  "page": 22
+ },
+ "q-dongjingmenghualu-yeshi": {
+  "book": 2,
+  "page": 49
+ },
+ "q-yuanshi-dilizhi-yichuan": {
+  "book": 2,
+  "page": 67
+ },
+ "q-mingtaizu-shilu-buXuchengxiang": {
+  "book": 2,
+  "page": 73
+ },
+ "q-zhizhitang-kaige": {
+  "book": 2,
+  "page": 78
+ },
+ "q-shaanxitongzhi-hanzai": {
+  "book": 2,
+  "page": 92
+ },
+ "q-chengweiyuan-hongloumeng-xu": {
+  "book": 2,
+  "page": 117
+ },
+ "q-yuguo-yuanmingyuan": {
+  "book": 3,
+  "page": 15
+ },
+ "q-tianchao-tianmu-zhidu": {
+  "book": 3,
+  "page": 20
+ },
+ "q-gengzi-xishou-congtan-zhihu": {
+  "book": 3,
+  "page": 28
+ },
+ "q-yihetuan-geyao": {
+  "book": 3,
+  "page": 37
+ },
+ "q-zhangshizhao-sunyixian-xu": {
+  "book": 3,
+  "page": 45
+ },
+ "q-linshi-dazongtong-xuanyanshu": {
+  "book": 3,
+  "page": 52
+ },
+ "q-taoyuan-xiwen": {
+  "book": 3,
+  "page": 58
+ },
+ "q-wuyuzhang-huiyilu-wusi": {
+  "book": 3,
+  "page": 70
+ },
+ "q-jiandang-jingshen": {
+  "book": 3,
+  "page": 73
+ },
+ "q-hongse-zhengquan-cunzai": {
+  "book": 3,
+  "page": 83
+ },
+ "q-lunfandui-riben-changzheng": {
+  "book": 3,
+  "page": 89
+ },
+ "q-zhangyang-xianyan": {
+  "book": 3,
+  "page": 95
+ },
+ "q-guogong-hezuo-xuanyan": {
+  "book": 3,
+  "page": 97
+ },
+ "q-taishibao-songhu-huiZhan": {
+  "book": 3,
+  "page": 98
+ },
+ "q-lunlianhe-zhengfu": {
+  "book": 3,
+  "page": 111
+ },
+ "q-dagongbao-maozedong-laile": {
+  "book": 3,
+  "page": 116
+ },
+ "q-tudifa-dagang-jueyi": {
+  "book": 3,
+  "page": 120
+ },
+ "q-qilv-zhanshen-nanjing": {
+  "book": 3,
+  "page": 122
+ },
+ "q-luxun-kuangren-riji": {
+  "book": 3,
+  "page": 132
+ },
+ "q-maozedong-yuanchao": {
+  "book": 4,
+  "page": 14
+ },
+ "q-tudigaifa-1950": {
+  "book": 4,
+  "page": 19
+ },
+ "q-jingjitizhigaige-jueding": {
+  "book": 4,
+  "page": 45
+ },
+ "q-jiangzemin-daoci-dengxiaoping": {
+  "book": 4,
+  "page": 57
+ },
+ "q-zhongguomeng-jianghua": {
+  "book": 4,
+  "page": 59
+ },
+ "q-xianfa-minzu-pingdeng": {
+  "book": 4,
+  "page": 66
+ },
+ "q-fanfenlieguojiafa": {
+  "book": 4,
+  "page": 77
+ },
+ "q-zhongyin-lianhe-shengming": {
+  "book": 4,
+  "page": 87
+ },
+ "q-lunshidaguanxi-yuanzidan": {
+  "book": 4,
+  "page": 97
+ },
+ "q-deng-guoji-danwei": {
+  "book": 4,
+  "page": 97
+ },
+ "q-wudange-gongchangshougongye": {
+  "book": 5,
+  "page": 69
+ },
+ "q-duli-xuanyan": {
+  "book": 5,
+  "page": 91
+ },
+ "q-manchengshi-gongren-zhuangkuang": {
+  "book": 5,
+  "page": 100
+ },
+ "q-gongchandangxuanyan-shitiao": {
+  "book": 5,
+  "page": 105
+ },
+ "q-lunrenminminzhuzhuanzheng-shiyue": {
+  "book": 6,
+  "page": 46
+ },
+ "q-lunfandui-riben-jiuguo-gongyue": {
+  "book": 6,
+  "page": 50
+ }
+}

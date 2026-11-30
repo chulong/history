@@ -46,4 +46,28 @@
     <view class="matrix-copy"><view class="matrix-title">继续探索历史时间线</view><view class="matrix-desc">中国历史、世界历史、人物与典籍</view></view>
     <view class="arrow">›</view>
   </view>
+
+  <view class="section-head"><view class="section-title">使用说明</view></view>
+  <view class="card matrix-card" data-type="about" bindtap="openDoc">
+    <view class="matrix-mark">介</view>
+    <view class="matrix-copy"><view class="matrix-title">关于本产品</view><view class="matrix-desc">内容怎么来的、两层标注、我们不做什么</view></view>
+    <view class="arrow">›</view>
+  </view>
+  <view class="card matrix-card" data-type="privacy" bindtap="openDoc">
+    <view class="matrix-mark">隐</view>
+    <view class="matrix-copy"><view class="matrix-title">隐私保护指引</view><view class="matrix-desc">不收集个人信息，收藏只存在本机</view></view>
+    <view class="arrow">›</view>
+  </view>
+  <view class="card matrix-card" data-type="terms" bindtap="openDoc">
+    <view class="matrix-mark">约</view>
+    <view class="matrix-copy"><view class="matrix-title">用户协议</view><view class="matrix-desc">内容来源、使用边界、责任说明</view></view>
+    <view class="arrow">›</view>
+  </view>
+  <view class="card feedback-card">
+    <view class="matrix-copy">
+      <view class="matrix-title">发现错误？</view>
+      <view class="matrix-desc">告诉我们哪一册、哪一课、哪一句。能核实的会改，核不实的会撤下。</view>
+    </view>
+    <button class="feedback-card__btn" open-type="feedback">意见反馈</button>
+  </view>
 </view>
