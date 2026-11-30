@@ -1,0 +1,50 @@
+<view class="page catalog-page">
+  <view class="eyebrow">TEXTBOOK LEARNING</view>
+  <view class="page-title">从教材开始，读懂历史</view>
+  <view class="page-subtitle">按册次和单元整理统编版初高中历史教材，沿着知识脉络逐课学习。</view>
+
+  <view class="catalog-stats"><text class="catalog-stat">{{books.length}} 册教材</text><text class="catalog-stat">{{totalLessons}} 个课次与活动</text><text class="catalog-stat">含原书页码</text></view>
+
+  <view class="catalog-levels">
+    <view wx:for="{{levels}}" wx:key="id" class="catalog-level {{level === item.id ? 'active' : ''}}" data-level="{{item.id}}" bindtap="selectLevel">{{item.label}}</view>
+  </view>
+
+  <scroll-view wx:if="{{!query}}" class="book-tabs" scroll-x="true" show-scrollbar="false">
+    <view wx:for="{{visibleBooks}}" wx:key="id" class="book-tab {{currentBook.id === item.id ? 'active' : ''}}" data-id="{{item.id}}" bindtap="chooseBook">
+      <text class="book-tab__grade">{{item.grade}}</text><text class="book-tab__track">{{item.track}}</text>
+    </view>
+  </scroll-view>
+
+  <view wx:if="{{currentBook && !query}}" class="book-intro card">
+    <view class="book-intro__meta"><text>{{currentBook.level}}历史教材</text><text class="book-intro__count">{{currentBook.lessons.length}} 个课次</text></view>
+    <view class="book-intro__title">{{currentBook.title}}</view>
+    <view class="book-intro__source">{{currentBook.source}} · {{currentBook.pageType}}</view>
+    <scroll-view class="unit-chips" scroll-x="true" show-scrollbar="false"><text class="unit-chip" wx:for="{{currentBook.units}}" wx:key="*this">{{item}}</text></scroll-view>
+  </view>
+
+  <view class="catalog-search"><text class="catalog-search__icon">⌕</text><input value="{{query}}" placeholder="跨册搜索课名、单元或主题" confirm-type="search" bindinput="searchLessons" /><text wx:if="{{query}}" class="catalog-search__clear" bindtap="clearSearch">清除</text></view>
+
+  <view wx:if="{{query}}" class="search-summary"><text>{{searchScopeLabel}}</text><text>{{searchResults.length}} 条匹配课次</text></view>
+  <view wx:if="{{query && searchResults.length}}" class="search-results">
+    <view wx:for="{{searchResults}}" wx:for-item="result" wx:key="id" class="lesson-card search-result" data-id="{{result.id}}" data-package-root="{{result.packageRoot}}" bindtap="openLesson">
+      <view class="lesson-card__number">{{result.label}}</view>
+      <view class="lesson-card__copy"><text class="lesson-card__title">{{result.title}}</text><text class="search-result__book">{{result.bookTitle}}</text><text class="lesson-card__page">{{result.unit}} · {{result.pageLabel}}</text><text wx:if="{{result.topicsLabel}}" class="search-result__topics">相关主题：{{result.topicsLabel}}</text></view>
+      <text class="lesson-card__arrow">›</text>
+    </view>
+  </view>
+  <view wx:elif="{{query}}" class="catalog-empty">没有找到匹配课次，试试更短的关键词。</view>
+
+  <view wx:elif="{{groups.length}}" class="lesson-groups">
+    <view wx:for="{{groups}}" wx:key="unit" class="lesson-group">
+      <view class="lesson-group__heading"><text>{{item.unit}}</text><text class="lesson-group__count">{{item.lessons.length}} 项</text></view>
+      <view wx:for="{{item.lessons}}" wx:for-item="lesson" wx:key="id" class="lesson-card" data-id="{{lesson.id}}" bindtap="openLesson">
+        <view class="lesson-card__number">{{lesson.label || lesson.kind}}</view>
+        <view class="lesson-card__copy"><text class="lesson-card__title">{{lesson.title}}</text><text class="lesson-card__page">{{lesson.pageLabel}}</text></view>
+        <text class="lesson-card__arrow">›</text>
+      </view>
+    </view>
+  </view>
+  <view wx:elif="{{!query}}" class="catalog-empty">这册教材暂时没有课次。</view>
+
+  <view class="catalog-footer">学习卡依据教材内容整理；原书页码用于回到教材定位。</view>
+</view>

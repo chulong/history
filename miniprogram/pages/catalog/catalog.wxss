@@ -1,0 +1,44 @@
+.catalog-page { padding-top: 34rpx; }
+.catalog-page .eyebrow { font-size: 22rpx; }
+.catalog-page .page-subtitle { font-size: 28rpx; line-height: 1.7; }
+.catalog-stats { display: flex; flex-wrap: wrap; gap: 8rpx; margin-top: 21rpx; }
+.catalog-stat { padding: 10rpx 14rpx; border: 1rpx solid #30413f; border-radius: 999rpx; color: #c1d0c4; background: #121e25; font-size: 23rpx; }
+.catalog-levels { display: flex; gap: 7rpx; padding: 6rpx; margin-top: 26rpx; border: 1rpx solid #273640; border-radius: 999rpx; background: #101922; }
+.catalog-level { display: flex; min-height: 84rpx; flex: 1; align-items: center; justify-content: center; padding: 0 10rpx; border-radius: 999rpx; color: #aebbb6; font-size: 26rpx; text-align: center; }
+.catalog-level.active { color: #10201d; background: #86d5cc; font-weight: 700; box-shadow: 0 5rpx 15rpx rgba(94,196,183,.17); }
+.book-tabs { width: 100%; margin-top: 16rpx; white-space: nowrap; }
+.book-tab { display: inline-flex; min-width: 164rpx; min-height: 94rpx; flex-direction: column; justify-content: center; gap: 7rpx; padding: 13rpx 14rpx; margin-right: 8rpx; border: 1rpx solid #273741; border-radius: 12rpx; color: #a1afaa; background: #121c24; }
+.book-tab__grade { color: #e0e9df; font-size: 26rpx; font-weight: 700; }
+.book-tab__track { color: #aebbb6; font-size: 22rpx; }
+.book-tab.active { border-color: #668d78; background: linear-gradient(145deg,#23382f,#1a2c29); box-shadow: 0 8rpx 18rpx rgba(0,0,0,.2),inset 0 1rpx rgba(255,255,255,.08); }
+.book-tab.active .book-tab__grade { color: #d9eddc; }
+.book-intro { padding: 21rpx; margin-top: 15rpx; border-color: #2f4644; background: linear-gradient(145deg,#15242a,#121e25); }
+.book-intro__meta { display: flex; justify-content: space-between; gap: 12rpx; color: #bfd0c3; font-size: 23rpx; }
+.book-intro__count { flex: none; }
+.book-intro__title { margin-top: 10rpx; color: #e9eee4; font-family: Georgia,"Songti SC",serif; font-size: 32rpx; font-weight: 700; line-height: 1.45; }
+.book-intro__source { margin-top: 8rpx; color: #a6b7b4; font-size: 22rpx; line-height: 1.55; }
+.unit-chips { width: 100%; margin-top: 13rpx; white-space: nowrap; }
+.unit-chip { display: inline-block; padding: 9rpx 12rpx; margin-right: 7rpx; border: 1rpx solid #334846; border-radius: 999rpx; color: #c0d0c5; background: #1b2d2c; font-size: 21rpx; }
+.catalog-search { display: flex; min-height: 88rpx; align-items: center; gap: 10rpx; padding: 0 15rpx; margin-top: 17rpx; border: 1rpx solid #2c3d45; border-radius: 13rpx; background: #111a23; }
+.catalog-search__icon { color: #8fa99f; font-size: 31rpx; }
+.catalog-search input { flex: 1; min-width: 0; color: #e8eee8; font-size: 28rpx; }
+.catalog-search__clear { color: #91d1c5; font-size: 24rpx; }
+.search-summary { display: flex; justify-content: space-between; gap: 12rpx; padding: 19rpx 3rpx 0; color: #aebdb5; font-size: 22rpx; }
+.search-results { margin-top: 8rpx; }
+.search-result { align-items: flex-start; }
+.search-result .lesson-card__number { margin-top: 2rpx; }
+.search-result__book { color: #9bcfc3; font-size: 23rpx; line-height: 1.5; }
+.search-result__topics { color: #d4b77f; font-size: 22rpx; line-height: 1.5; }
+.lesson-groups { margin-top: 23rpx; }
+.lesson-group { margin-top: 22rpx; }
+.lesson-group__heading { display: flex; align-items: center; justify-content: space-between; gap: 12rpx; padding: 0 2rpx 13rpx; border-bottom: 1rpx solid #25363b; color: #d8e2d9; font-family: Georgia,"Songti SC",serif; font-size: 34rpx; font-weight: 700; }
+.lesson-group__count { flex: none; color: #aebdb5; font-family: -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif; font-size: 23rpx; font-weight: 400; }
+.lesson-card { display: flex; min-height: 108rpx; align-items: center; gap: 15rpx; padding: 17rpx 16rpx; margin-top: 10rpx; border: 1rpx solid #253740; border-radius: 12rpx; background: linear-gradient(140deg,#141f28,#111a22); box-shadow: 0 8rpx 17rpx rgba(0,0,0,.12); }
+.lesson-card:active { opacity: .82; }
+.lesson-card__number { display: grid; flex: none; width: 82rpx; min-height: 78rpx; place-items: center; padding: 6rpx; border: 1rpx solid #36514a; border-radius: 9rpx; color: #d5e3d6; background: #1b302b; font-size: 23rpx; text-align: center; }
+.lesson-card__copy { display: flex; flex: 1; min-width: 0; flex-direction: column; gap: 5rpx; }
+.lesson-card__title { color: #e1e9df; font-size: 32rpx; font-weight: 600; line-height: 1.5; }
+.lesson-card__page { color: #a7b8ae; font-size: 23rpx; line-height: 1.45; }
+.lesson-card__arrow { color: #9bc9b5; font-size: 34rpx; }
+.catalog-empty { padding: 38rpx 12rpx; color: #b0beb6; font-size: 27rpx; text-align: center; }
+.catalog-footer { padding: 18rpx 5rpx 30rpx; color: #a0b0a9; font-size: 22rpx; line-height: 1.7; }

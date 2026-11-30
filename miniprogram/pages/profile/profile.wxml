@@ -1,0 +1,49 @@
+<view class="page profile-page">
+  <view class="eyebrow">YOUR HISTORY</view>
+  <view class="page-title">我的历史足迹</view>
+  <view class="page-subtitle">收藏事件、人物与典籍线索，回来接着探索它们的时代关系。</view>
+
+  <view class="card profile-card">
+    <view class="profile-name">探索足迹</view>
+    <view class="page-subtitle">最近浏览和收藏保存在当前设备，回来就能接着探索。</view>
+    <view class="stat-row">
+      <view class="stat"><view class="stat-value">{{favoriteCount}}</view><view class="stat-label">收藏条目</view></view>
+      <view class="stat"><view class="stat-value">{{recentReads.length}}</view><view class="stat-label">最近阅读</view></view>
+      <view class="stat"><view class="stat-value">{{timelineCount}}</view><view class="stat-label">历史节点</view></view>
+    </view>
+  </view>
+
+  <view wx:if="{{recentReads.length}}" class="section-head"><view class="section-title">接着上次读</view><view class="section-note">{{recentReads.length}} 条足迹</view></view>
+  <view wx:if="{{recentReads.length}}" class="recent-reading card">
+    <view wx:for="{{recentReads}}" wx:key="path" class="recent-reading__item" data-path="{{item.path}}" bindtap="openRecent">
+      <view class="recent-reading__marker">{{item.type === 'lesson' ? '课' : (item.type === 'people' ? '人' : (item.type === 'books' ? '书' : '时'))}}</view>
+      <view class="recent-reading__copy"><view class="recent-reading__title">{{item.title}}</view><view class="recent-reading__period">{{item.period}}</view></view>
+      <view class="recent-reading__arrow">›</view>
+    </view>
+  </view>
+
+  <view class="section-head"><view class="section-title">个人内容</view></view>
+  <view class="card matrix-card" bindtap="showFavorites">
+    <view class="matrix-mark">藏</view>
+    <view class="matrix-copy"><view class="matrix-title">我的收藏</view><view class="matrix-desc">{{favoriteCount}} 条 · 可查看、打开或移除</view></view>
+    <view class="arrow">{{favoritesExpanded ? '⌃' : '›'}}</view>
+  </view>
+  <view wx:if="{{favoritesExpanded}}" class="favorite-list card">
+    <block wx:if="{{favoriteItems.length}}">
+      <view wx:for="{{favoriteItems}}" wx:key="id" class="favorite-item">
+        <view class="favorite-item__open" data-path="{{item.path}}" bindtap="openFavorite">
+          <view class="favorite-item__tag">{{item.typeLabel}}</view>
+          <view class="favorite-item__title">{{item.title}}</view>
+          <view class="favorite-item__subtitle">{{item.subtitle}}</view>
+        </view>
+        <view class="favorite-item__remove" data-id="{{item.id}}" catchtap="removeFavorite">移除</view>
+      </view>
+    </block>
+    <view wx:else class="favorite-empty">还没有收藏。打开事件、人物、典籍或其他历史线索后，可以从内容页收藏。</view>
+  </view>
+  <view class="card matrix-card" bindtap="openMatrix">
+    <view class="matrix-mark">时</view>
+    <view class="matrix-copy"><view class="matrix-title">继续探索历史时间线</view><view class="matrix-desc">中国历史、世界历史、人物与典籍</view></view>
+    <view class="arrow">›</view>
+  </view>
+</view>

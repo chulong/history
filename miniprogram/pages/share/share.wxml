@@ -1,0 +1,25 @@
+<view class="page share-page" wx:if="{{item}}">
+  <view class="eyebrow">HISTORY SNAPSHOT</view>
+  <view class="page-title">让一段历史，值得转发</view>
+  <view class="page-subtitle">保存一张年代卡，或把它分享给朋友一起读。</view>
+
+  <view class="poster-card">
+    <view class="poster-card__topline"><text>历史刻度 · HISTORY, MEASURED</text><text class="poster-card__label">历史快照</text></view>
+    <view class="poster-card__period">{{item.period || '历史线索'}}</view>
+    <view class="poster-card__year">{{item.year || item.period}}</view>
+    <view class="poster-card__axis"><view class="poster-card__axis-line"></view><view class="poster-card__axis-dot"></view><text>{{item.dates || item.year || item.period}}</text></view>
+    <view class="poster-card__title">{{item.title}}</view>
+    <view class="poster-card__summary">{{cardSummary}}</view>
+    <view class="poster-card__sequence"><text>背景</text><text class="poster-card__sequence-arrow">›</text><text>变化</text><text class="poster-card__sequence-arrow">›</text><text>影响</text></view>
+    <view class="poster-card__footer"><text class="poster-card__footer-brand">用一把刻度，量两千年</text><text>历史刻度 · 中国史世界史</text></view>
+    <view class="poster-card__orb"></view>
+  </view>
+
+  <view class="share-actions">
+    <button class="share-action-primary" open-type="share">分享这张卡片</button>
+    <view class="share-action-secondary {{saving ? 'is-loading' : ''}}" bindtap="savePoster">{{saving ? '正在生成…' : '保存图片'}}</view>
+  </view>
+  <view class="share-note">图片会保存到系统相册；分享时会带上这条历史内容。</view>
+
+  <canvas canvas-id="historyPoster" width="{{posterWidth}}" height="{{posterHeight}}" class="share-canvas" style="width:{{posterWidth}}px;height:{{posterHeight}}px;"></canvas>
+</view>

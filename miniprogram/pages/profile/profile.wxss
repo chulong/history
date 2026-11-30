@@ -1,0 +1,21 @@
+.profile-page { padding-top: 34rpx; }
+.recent-reading { overflow:hidden; padding:0 20rpx; }
+.recent-reading__item { display:flex; min-height:98rpx; align-items:center; gap:15rpx; border-bottom:1rpx solid rgba(160,193,190,.12); }
+.recent-reading__item:last-child { border-bottom:0; }
+.recent-reading__item:active { opacity:.8; }
+.recent-reading__marker { display:flex; width:46rpx; height:46rpx; flex:none; align-items:center; justify-content:center; border:1rpx solid #3c6667; border-radius:50%; color:#9edbd7; background:#172a30; font-size:22rpx; }
+.recent-reading__copy { min-width:0; flex:1; }
+.recent-reading__title { overflow:hidden; color:#e6eeee; font-size:27rpx; font-weight:600; text-overflow:ellipsis; white-space:nowrap; }
+.recent-reading__period { margin-top:3rpx; color:#99aeb3; font-size:22rpx; }
+.recent-reading__arrow { color:#d9b875; font-size:34rpx; }
+.favorite-list { overflow:hidden; padding:0 20rpx; }
+.favorite-item { display:flex; min-height:112rpx; align-items:center; gap:12rpx; border-bottom:1rpx solid rgba(160,193,190,.12); }
+.favorite-item:last-child { border-bottom:0; }
+.favorite-item__open { min-width:0; flex:1; padding:14rpx 0; }
+.favorite-item__tag { display:inline-flex; padding:3rpx 10rpx; border:1rpx solid #355754; border-radius:999rpx; color:#9edbd7; background:#172a30; font-size:19rpx; }
+.favorite-item__title { overflow:hidden; margin-top:5rpx; color:#e6eeee; font-size:26rpx; font-weight:600; text-overflow:ellipsis; white-space:nowrap; }
+.favorite-item__subtitle { overflow:hidden; margin-top:3rpx; color:#99aeb3; font-size:21rpx; text-overflow:ellipsis; white-space:nowrap; }
+.favorite-item__remove { display:flex; min-width:76rpx; min-height:64rpx; flex:none; align-items:center; justify-content:center; border:1rpx solid #70544e; border-radius:12rpx; color:#d6a9a0; background:#28201f; font-size:21rpx; }
+.favorite-item__remove:active { opacity:.75; }
+.favorite-empty { padding:24rpx 4rpx; color:#9aaeb1; font-size:24rpx; line-height:1.65; }
+.completed-item { padding-right: 4rpx; }

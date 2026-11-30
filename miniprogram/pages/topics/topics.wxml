@@ -1,0 +1,132 @@
+<view class="page topics-page">
+  <view class="eyebrow">HISTORY EXPLORER · 历史探索</view>
+
+  <view wx:if="{{!selectedTopic && !selectedRoute && collectionId !== 'routes'}}">
+    <view class="page-title">{{collectionTitle}}</view>
+    <view class="page-subtitle">{{collectionSubtitle}}</view>
+
+    <view class="explore-tabs">
+      <view wx:for="{{collections}}" wx:key="id" class="explore-tab {{collectionId === item.id ? 'active' : ''}}" data-collection="{{item.id}}" bindtap="selectCollection">
+        <text>{{item.label}}</text><text class="explore-tab__count">{{item.count}}</text>
+      </view>
+    </view>
+
+    <view class="topic-list">
+      <view wx:for="{{topics}}" wx:key="id" class="topic-card" data-id="{{item.id}}" bindtap="selectTopic">
+        <view class="topic-card__region">{{item.region}}</view>
+        <view class="topic-card__question">{{item.question}}</view>
+        <view class="topic-card__summary">{{item.summary}}</view>
+        <view class="topic-card__action">{{item.actionLabel}}　›</view>
+      </view>
+    </view>
+  </view>
+
+  <view wx:elif="{{!selectedTopic && !selectedRoute && collectionId === 'routes'}}" class="route-list-view">
+    <view class="page-title">{{collectionTitle}}</view>
+    <view class="page-subtitle">{{collectionSubtitle}}</view>
+    <view class="route-list">
+      <view wx:for="{{routes}}" wx:key="id" class="route-card" data-id="{{item.id}}" bindtap="selectRoute">
+        <view class="route-card__top"><text>{{item.audience}}</text><text>{{item.steps.length}} 站 · 约 {{item.minutes}} 分钟</text></view>
+        <view class="route-card__title">{{item.title}}</view>
+        <view class="route-card__subtitle">{{item.subtitle}}</view>
+        <view class="route-card__takeaway">读完你会看到：{{item.takeaway}}</view>
+        <view class="route-card__action">查看分集路线　›</view>
+      </view>
+    </view>
+  </view>
+
+  <view wx:elif="{{!selectedTopic && selectedRoute}}" class="route-detail-view">
+    <view class="route-back" bindtap="backToRoutes">‹　返回专题路线</view>
+    <view class="route-detail__eyebrow">{{selectedRoute.audience}} · {{selectedRoute.steps.length}} 站 · 约 {{selectedRoute.minutes}} 分钟</view>
+    <view class="route-detail__title">{{selectedRoute.title}}</view>
+    <view class="route-detail__subtitle">{{selectedRoute.subtitle}}</view>
+    <view class="route-detail__takeaway">{{selectedRoute.takeaway}}</view>
+    <view class="route-progress">已打开 {{routeOpenedCount}} / {{selectedRoute.steps.length}} 站</view>
+    <view class="route-steps">
+      <view wx:for="{{selectedRoute.steps}}" wx:key="index" class="route-step" data-id="{{item.id}}" data-kind="{{item.kind}}" data-collection="{{item.collection}}" bindtap="openRouteStep">
+        <view class="route-step__number">{{item.index < 10 ? '0' + item.index : item.index}}</view>
+        <view class="route-step__copy">
+          <view class="route-step__meta"><text>{{item.typeLabel}}</text><text>{{item.contentMeta}}</text></view>
+          <view class="route-step__title">{{item.title}}</view>
+          <view class="route-step__note">{{item.note}}</view>
+          <view class="route-step__content">阅读内容：{{item.contentTitle}}</view>
+        </view>
+        <view class="route-step__arrow">›</view>
+      </view>
+    </view>
+    <view class="route-detail__note">每一站都可以继续查看完整条目。返回本页后，可沿路线读下一站。</view>
+  </view>
+
+  <view wx:else id="topic-detail" class="topic-detail">
+    <view class="topic-back" bindtap="closeTopic">‹　返回{{selectedTopic.collectionLabel}}</view>
+    <view class="topic-detail__region">{{selectedTopic.region}}</view>
+    <view class="topic-detail__question">{{selectedTopic.question}}</view>
+    <view class="topic-detail__summary">{{selectedTopic.summary}}</view>
+
+    <view wx:if="{{selectedTopic.collectionId === 'days' && selectedTopic.phases.length}}" class="topic-section day-reading card">
+      <view class="topic-section__title">{{selectedTopic.detailHeading}}</view>
+      <view class="topic-section__note day-reading__note">{{selectedTopic.readingNote}}</view>
+      <view wx:for="{{selectedTopic.phases}}" wx:key="time" class="day-phase">
+        <view class="day-phase__time">{{item.time}}</view>
+        <view class="day-phase__copy">
+          <view class="day-phase__title">{{item.title}}</view>
+          <view class="day-phase__body">{{item.body}}</view>
+          <view class="day-phase__basis">依据边界：{{item.basis}}</view>
+        </view>
+      </view>
+    </view>
+
+    <view wx:else class="topic-section card">
+      <view class="topic-section__title">{{selectedTopic.detailHeading}}</view>
+      <view class="topic-section__body">{{selectedTopic.explanation}}</view>
+    </view>
+
+    <view class="topic-section card">
+      <view class="topic-section__title">{{selectedTopic.evidenceHeading}}</view>
+      <view wx:for="{{selectedTopic.evidence}}" wx:key="title" class="topic-evidence">
+        <view class="topic-evidence__title">{{item.title}}</view>
+        <view class="topic-evidence__body">{{item.body}}</view>
+      </view>
+    </view>
+
+    <view wx:if="{{selectedTopic.events.length || selectedTopic.people.length || selectedTopic.books.length}}" class="topic-section card">
+      <view class="topic-section__title">相关事件、人物与典籍</view>
+      <view wx:for="{{selectedTopic.events}}" wx:for-item="event" wx:key="id" class="topic-related" data-id="{{event.id}}" bindtap="openEvent">
+        <view class="topic-related__meta">{{event.year}} · {{event.period}}</view>
+        <view class="topic-related__title">{{event.title}}</view>
+        <view class="topic-related__arrow">阅读事件　›</view>
+      </view>
+      <view wx:for="{{selectedTopic.people}}" wx:for-item="person" wx:key="id" class="topic-related" data-id="{{person.id}}" bindtap="openPerson">
+        <view class="topic-related__meta">历史人物 · {{person.period}}</view>
+        <view class="topic-related__title">{{person.name}}</view>
+        <view class="topic-related__arrow">阅读人物　›</view>
+      </view>
+      <view wx:for="{{selectedTopic.books}}" wx:for-item="book" wx:key="id" class="topic-related" data-id="{{book.id}}" bindtap="openBook">
+        <view class="topic-related__meta">历史典籍 · {{book.period}}</view>
+        <view class="topic-related__title">{{book.name}}</view>
+        <view class="topic-related__arrow">阅读典籍　›</view>
+      </view>
+    </view>
+
+    <view wx:if="{{selectedTopic.sources.length}}" class="topic-section card">
+      <view class="topic-section__title">{{selectedTopic.sourceHeading}}</view>
+      <view wx:for="{{selectedTopic.sources}}" wx:key="title" class="topic-source">
+        <view class="topic-source__title">{{item.title}}</view>
+        <view wx:if="{{item.note}}" class="topic-source__note">{{item.note}}</view>
+        <view wx:if="{{item.url}}" class="topic-source__copy" data-url="{{item.url}}" bindtap="copySourceUrl">复制资料网址，在浏览器打开　↗</view>
+      </view>
+    </view>
+
+    <view wx:if="{{selectedTopic.lessons.length}}" class="topic-section card">
+      <view class="topic-section__title">教材回查</view>
+      <view class="topic-section__note">从教材知识点回到原书印刷页，继续核对背景和表述。</view>
+      <view wx:for="{{selectedTopic.lessons}}" wx:key="id" class="topic-lesson" data-path="{{item.path}}" bindtap="openLesson">
+        <view class="topic-lesson__book">{{item.bookTitle}} · {{item.pageLabel}}</view>
+        <view class="topic-lesson__title">{{item.title}}</view>
+        <view class="topic-lesson__action">打开对应课次　›</view>
+      </view>
+    </view>
+
+    <view class="topic-editor-note">历史解释会随新材料和研究更新。这里区分教材知识、可查材料与尚有争议的部分。</view>
+  </view>
+</view>

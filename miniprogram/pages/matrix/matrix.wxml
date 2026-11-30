@@ -1,0 +1,213 @@
+<view class="page matrix-page">
+  <view class="chronicle-heading">
+    <view class="eyebrow">CHRONICLE · 历史刻度</view>
+    <view class="page-title">把历史放回时间里</view>
+    <view class="page-subtitle">顺着年代读中国与世界，也可以停下来深入看一个人、一部典籍。</view>
+  </view>
+
+  <view wx:if="{{category === 'events' || category === 'eras'}}" class="line-switcher">
+    <view class="line-option {{line === 'china' ? 'active' : ''}}" data-line="china" bindtap="switchLine">
+      <view class="line-option-title">中国线</view>
+      <view class="line-option-meta">{{lineCounts.china}} 条时间线索</view>
+    </view>
+    <view class="line-option {{line === 'world' ? 'active' : ''}}" data-line="world" bindtap="switchLine">
+      <view class="line-option-title">世界线</view>
+      <view class="line-option-meta">{{lineCounts.world}} 条时间线索</view>
+    </view>
+  </view>
+
+  <view class="chronicle-tabs">
+    <view wx:for="{{categories}}" wx:key="id" class="chronicle-tab {{category === item.id ? 'active' : ''}}" data-category="{{item.id}}" bindtap="selectCategory">
+      <text>{{item.label}}</text>
+      <text wx:if="{{item.count}}" class="chronicle-tab-count">{{item.count}}</text>
+    </view>
+  </view>
+
+  <view wx:if="{{category === 'events'}}" class="chronology-content">
+    <view class="focus-card">
+      <view class="focus-card-glow"></view>
+      <view class="focus-kicker"><view class="focus-live-dot"></view>{{lineLabel}} · 当前线索</view>
+      <view class="focus-date">{{focusYearLabel}}</view>
+      <view class="focus-era">{{focusPeriod}}</view>
+      <view class="focus-title">{{focusEventTitle}}</view>
+      <view class="focus-summary">{{focusEventSummary}}</view>
+      <view class="focus-divider"></view>
+      <view class="scrubber-caption"><text>拖动时间尺，快速定位年代</text><text class="scrubber-hint">{{scrollHint}}</text></view>
+      <slider class="chronology-slider" min="0" max="1000" step="1" value="{{focusPosition}}" activeColor="#e8c67e" backgroundColor="rgba(255,255,255,.2)" block-color="#f4d99b" block-size="24" bindchanging="previewFocus" bindchange="commitFocus" aria-label="拖动浏览历史年代" />
+      <view class="time-shortcuts">
+        <view wx:for="{{shortcutYears}}" wx:key="year" class="time-shortcut" data-year="{{item.year}}" bindtap="jumpToYear">{{item.label}}</view>
+      </view>
+      <view class="focus-share-row"><text>把这段历史做成分享卡</text><view class="focus-share-row__action" data-id="{{focusEventId}}" bindtap="openShareCard">生成卡片　›</view></view>
+    </view>
+
+    <view class="civilization-matrix-card">
+      <view class="civilization-matrix__heading">
+        <view class="civilization-matrix__title">同时期多文明对照</view>
+        <view class="civilization-matrix__note">{{matrixWindowLabel}} · 年份差会单独标出</view>
+      </view>
+      <scroll-view class="civilization-matrix" scroll-x="true" show-scrollbar="false">
+        <view class="civilization-matrix__track">
+          <view wx:for="{{civilizationMatrix}}" wx:key="id" class="civilization-column">
+            <view class="civilization-column__title">{{item.label}}</view>
+            <view class="civilization-column__count">历史事件 {{item.independentCount}} 条 · 教材知识点 {{item.textbookPointCount}} 条</view>
+            <view wx:if="{{item.events.length}}" class="civilization-column__events">
+              <view wx:for="{{item.events}}" wx:for-item="event" wx:key="id" class="civilization-node" data-id="{{event.id}}" bindtap="openParallel">
+                <view class="civilization-node__date">{{event.year}}</view>
+                <view class="civilization-node__title">{{event.title}}</view>
+                <view class="civilization-node__gap">{{event.gapLabel}}</view>
+              </view>
+            </view>
+            <view wx:elif="{{item.nearestEvent}}" class="civilization-column__empty">
+              <text>当前时间带暂无节点</text>
+              <view class="civilization-column__nearest" data-id="{{item.nearestEvent.id}}" bindtap="openParallel">
+                <text>{{item.nearestEvent.gapLabel}} · {{item.nearestEvent.year}}</text>
+                <text>{{item.nearestEvent.title}}</text>
+              </view>
+            </view>
+            <view wx:else class="civilization-column__empty">该区域内容还在整理。空白不代表当时没有文明。</view>
+          </view>
+        </view>
+      </scroll-view>
+      <view class="civilization-matrix__footer">左右滑动查看不同区域。文明与地理区域会有交叠，因此部分节点会出现在多个相关区域；年份差会明确标出。空白表示当前时间带的资料覆盖有限，不代表当地没有人群活动。</view>
+    </view>
+
+    <view class="guided-route card" bindtap="openGuidedRoute">
+      <view class="guided-route__meta"><text>入门路线 · 约5分钟</text><text>从改革走到统一</text></view>
+      <view class="guided-route__steps">
+        <text>商鞅变法</text><text class="guided-route__arrow">›</text>
+        <text>秦完成统一</text><text class="guided-route__arrow">›</text>
+        <text>汉初承接秦制</text>
+      </view>
+      <view class="guided-route__action">从第一站开始　›</view>
+    </view>
+
+    <view class="timeline-heading">
+      <view class="timeline-heading-title">时间长河</view>
+      <view class="timeline-heading-note">{{timelineTotalCount}} 条线索：{{independentEventCount}} 条历史事件 + {{textbookPointCount}} 条教材知识点</view>
+    </view>
+
+    <view class="chronology-list">
+      <view wx:for="{{groups}}" wx:key="id" class="chronology-era">
+        <view class="era-marker">
+          <view class="era-marker-dot"></view>
+          <view class="era-marker-copy">
+            <view class="era-title">{{item.period}}</view>
+            <view class="era-dates">{{item.dates}}</view>
+          </view>
+          <view wx:if="{{item.events.length < item.totalCount}}" class="era-count">已显示 {{item.events.length}}/{{item.totalCount}} 条</view>
+          <view wx:else class="era-count">{{item.totalCount}} 条</view>
+        </view>
+
+        <view class="era-events">
+          <view wx:for="{{item.events}}" wx:for-item="event" wx:key="id" id="timeline-event-{{event.id}}" class="chronology-event" data-id="{{event.id}}" bindtap="openItem">
+            <view class="event-node"></view>
+            <view class="chronology-card">
+              <view class="chronology-card-top">
+                <view class="chronology-date">{{event.year}}</view>
+                <view class="chronology-index">{{event.sequenceLabel}}</view>
+              </view>
+              <view class="chronology-title">{{event.title}}</view>
+              <view class="chronology-summary">{{event.summary}}</view>
+              <view class="chronology-footer">
+              <view class="chronology-tag">{{event.contentKind}}</view>
+              <view class="chronology-read">{{event.contentKind === '教材知识点' ? '阅读知识线索' : '阅读脉络'}} <text class="chronology-read-arrow">›</text></view>
+              </view>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view wx:if="{{hasMoreEvents}}" class="timeline-load-more" bindtap="loadMoreEvents">
+      <text>继续浏览</text>
+      <text class="timeline-load-more__meta">已显示 {{displayedEventCount}} / {{timelineTotalCount}} 条线索</text>
+      <text class="timeline-load-more__arrow">展开下一批　›</text>
+    </view>
+    <view class="source-note chronology-source">年代为通行纪年或考古推定；点击事件卡片，可继续查看背景、影响与史料来源。</view>
+  </view>
+
+  <view wx:elif="{{category === 'eras'}}" class="era-overview-content">
+    <view class="era-overview-intro">
+      <view class="era-overview-intro__title">先看时代轮廓，再挑一条线索深入</view>
+      <view class="era-overview-intro__copy">按中国与世界历史的时代顺序选读代表线索；部分条目依据教材知识点拆分呈现，并非彼此独立的历史事件。教材页码已接入，想核对时可以直接回到原书。</view>
+    </view>
+    <view wx:for="{{eraOverviews}}" wx:key="id" class="period-overview-card">
+      <view class="period-overview-card__top">
+        <view class="period-overview-card__name">{{item.period}}</view>
+        <view class="period-overview-card__count">{{item.totalCount}} 条线索</view>
+      </view>
+      <view class="period-overview-card__dates">{{item.dates}}</view>
+      <view class="period-overview-card__summary">{{item.overview}}</view>
+
+      <view wx:if="{{item.deepReading.length}}" class="period-deep-reading">
+        <view class="period-deep-reading__toggle" data-id="{{item.id}}" bindtap="togglePeriodReading">
+          <view><text class="period-deep-reading__eyebrow">深入理解</text><text class="period-deep-reading__label">时代深读</text></view>
+          <text class="period-deep-reading__action">{{item.deepReadingOpen ? '收起' : '展开'}}　{{item.deepReadingOpen ? '⌃' : '⌄'}}</text>
+        </view>
+        <view wx:if="{{item.deepReadingOpen}}" class="period-deep-reading__body">
+          <view wx:for="{{item.deepReading}}" wx:for-item="reading" wx:key="stage" class="period-deep-reading__section">
+            <view class="period-deep-reading__stage">{{reading.stage}}</view>
+            <view class="period-deep-reading__title">{{reading.title}}</view>
+            <view class="period-deep-reading__copy">{{reading.body}}</view>
+          </view>
+        </view>
+      </view>
+
+      <view class="period-overview-card__section-title">代表节点</view>
+      <view wx:for="{{item.featuredEvents}}" wx:for-item="event" wx:key="id" class="period-featured-event" data-id="{{event.id}}" bindtap="openEraEvent">
+        <view class="period-featured-event__date">{{event.year}}</view>
+        <view class="period-featured-event__copy">
+          <view class="period-featured-event__title">{{event.title}}</view>
+          <view class="period-featured-event__summary">{{event.summary}}</view>
+        </view>
+        <view class="period-featured-event__arrow">›</view>
+      </view>
+
+      <view wx:if="{{item.relatedPeople.length || item.relatedBooks.length}}" class="period-related">
+        <view class="period-overview-card__section-title">继续探索：人物与典籍</view>
+        <view wx:if="{{item.relatedPeople.length}}" class="period-related-group">
+          <text class="period-related-label">人物</text>
+          <view class="period-related-list">
+            <view wx:for="{{item.relatedPeople}}" wx:for-item="person" wx:key="id" class="period-related-chip period-related-chip--person" data-id="{{person.id}}" data-type="people" bindtap="openEraEntity">
+              <text>{{person.name}}</text><text class="period-related-chip__meta">{{person.period}}</text>
+            </view>
+          </view>
+        </view>
+        <view wx:if="{{item.relatedBooks.length}}" class="period-related-group">
+          <text class="period-related-label">典籍</text>
+          <view class="period-related-list">
+            <view wx:for="{{item.relatedBooks}}" wx:for-item="book" wx:key="id" class="period-related-chip period-related-chip--book" data-id="{{book.id}}" data-type="books" bindtap="openEraEntity">
+              <text>{{book.name}}</text><text class="period-related-chip__meta">{{book.period}}</text>
+            </view>
+          </view>
+        </view>
+      </view>
+
+      <view wx:if="{{item.textbookReferences.length}}" class="period-textbook-reference">
+        <view class="period-textbook-reference__heading"><text>教材参照</text><text>统编版 · 原书页码</text></view>
+        <view wx:for="{{item.textbookReferences}}" wx:for-item="lesson" wx:key="id" class="period-textbook-reference__lesson" data-path="{{lesson.path}}" bindtap="openTextbookReference">
+          <view class="period-textbook-reference__copy"><text class="period-textbook-reference__title">{{lesson.title}}</text><text class="period-textbook-reference__book">{{lesson.bookTitle}}</text></view>
+          <view class="period-textbook-reference__page">{{lesson.pageLabel}}　›</view>
+        </view>
+      </view>
+      <view wx:else class="period-textbook-reference__empty">教材参照正在补齐</view>
+    </view>
+    <view class="source-note collection-source">教材参照用于定位原书知识脉络；历史解释仍需结合史料、考古发现与研究线索。</view>
+  </view>
+
+  <view wx:else class="collection-content">
+    <view class="collection-heading">
+      <view class="collection-title">{{category === 'people' ? '把人物放回时代' : '沿着典籍读历史'}}</view>
+      <view class="collection-subtitle">{{category === 'people' ? '结合时代背景理解人物经历与影响。' : '从作品的成书背景，读到它留下的历史线索。'}}</view>
+    </view>
+    <view wx:for="{{items}}" wx:key="id" class="collection-card collection-card--{{category}}" data-id="{{item.id}}" bindtap="openItem">
+      <view class="collection-mark">{{category === 'people' ? '人' : '书'}}</view>
+      <view class="collection-copy">
+        <view class="collection-name">{{item.name}}</view>
+        <view class="collection-period">{{item.period}}</view>
+        <view class="collection-summary">{{item.summary}}</view>
+      </view>
+      <view class="collection-arrow">›</view>
+    </view>
+    <view class="source-note collection-source">每条内容都可以继续查看时代背景、关联事件与阅读线索。</view>
+  </view>
+</view>

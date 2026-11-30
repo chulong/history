@@ -1,0 +1,31 @@
+.share-page { padding-top: 34rpx; }
+.share-page .page-title { font-size: 46rpx; }
+.poster-card { position:relative; overflow:hidden; padding:26rpx 25rpx 22rpx; margin-top:24rpx; border:1rpx solid #36515a; border-radius:24rpx; background:radial-gradient(circle at 92% 4%,rgba(128,211,207,.12),transparent 35%),linear-gradient(148deg,#172833,#111b26 68%,#17231f); box-shadow:0 22rpx 44rpx rgba(0,0,0,.24),inset 0 1rpx rgba(255,255,255,.07); }
+.poster-card__orb { position:absolute; top:-110rpx; right:-100rpx; width:340rpx; height:340rpx; border:1rpx solid rgba(131,216,220,.15); border-radius:50%; box-shadow:0 0 0 28rpx rgba(131,216,220,.025),0 0 0 68rpx rgba(131,216,220,.018); pointer-events:none; }
+.poster-card__topline,.poster-card__period,.poster-card__year,.poster-card__axis,.poster-card__title,.poster-card__summary,.poster-card__sequence,.poster-card__footer { position:relative; z-index:1; }
+.poster-card__topline { display:flex; align-items:center; justify-content:space-between; gap:10rpx; color:#91d4d1; font-size:20rpx; font-weight:700; letter-spacing:1.5rpx; }
+.poster-card__label { color:#d7bb7b; font-size:19rpx; letter-spacing:0; }
+.poster-card__period { margin-top:38rpx; color:#b4c6c6; font-size:24rpx; }
+.poster-card__year { margin-top:7rpx; color:#ecd08c; font-family:Georgia,"Songti SC",serif; font-size:48rpx; font-weight:700; line-height:1.2; }
+.poster-card__axis { display:flex; align-items:center; gap:13rpx; margin-top:16rpx; color:#9fb9b9; font-size:22rpx; }
+.poster-card__axis-line { width:36rpx; height:2rpx; background:#528e8a; }
+.poster-card__axis-dot { position:absolute; left:26rpx; width:10rpx; height:10rpx; border:3rpx solid #15242b; border-radius:50%; background:#e0bb73; box-shadow:0 0 0 2rpx rgba(224,187,115,.3); }
+.poster-card__title { margin-top:25rpx; color:#f2f2eb; font-family:Georgia,"Songti SC",serif; font-size:38rpx; font-weight:700; line-height:1.4; }
+.poster-card__summary { display:-webkit-box; overflow:hidden; margin-top:15rpx; color:#c1cdd0; font-size:26rpx; line-height:1.7; -webkit-box-orient:vertical; -webkit-line-clamp:2; }
+.poster-card__sequence { display:flex; align-items:center; gap:11rpx; padding-top:19rpx; margin-top:21rpx; border-top:1rpx solid rgba(160,193,190,.16); color:#9ec8c3; font-size:22rpx; }
+.poster-card__sequence-arrow { color:#d8b977; font-size:24rpx; }
+.poster-card__footer { display:flex; justify-content:space-between; gap:10rpx; padding-top:20rpx; margin-top:15rpx; border-top:1rpx solid rgba(160,193,190,.12); color:#91a7aa; font-size:20rpx; }
+.poster-card__footer-brand { color:#d9c28a; }
+.share-actions { display:flex; gap:12rpx; margin-top:21rpx; }
+.share-action-primary,.share-action-secondary { display:flex; min-height:88rpx; flex:1; align-items:center; justify-content:center; box-sizing:border-box; padding:12rpx 14rpx; margin:0; border:1rpx solid #3b5b60; border-radius:16rpx; color:#cde8e3; background:#142831; font-size:24rpx; font-weight:600; line-height:1.35; text-align:center; }
+.share-action-primary { border-color:#79cfc9; color:#0d1b1e; background:linear-gradient(135deg,#91ded7,#75c9c4); box-shadow:0 8rpx 20rpx rgba(76,187,181,.16); }
+.share-action-secondary { border-color:#63583d; color:#e0c789; background:#24271f; }
+.share-action-primary:active,.share-action-secondary:active { opacity:.82; }
+.share-action-secondary.is-loading { opacity:.65; }
+.share-note { margin-top:14rpx; color:#9baab0; font-size:22rpx; line-height:1.6; text-align:center; }
+.share-canvas { position:fixed; left:-2000rpx; top:0; z-index:-1; }
+
+@media (min-width: 700px) {
+  .share-page { max-width: 820rpx; margin:0 auto; }
+  .poster-card { padding:34rpx; }
+}

@@ -1,0 +1,109 @@
+{
+  "pages": [
+    "pages/home/home",
+    "pages/search/search",
+    "pages/topics/topics",
+    "pages/catalog/catalog",
+    "pages/matrix/matrix",
+    "pages/detail/detail",
+    "pages/profile/profile",
+    "pages/share/share"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#0b121a",
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "历史刻度",
+    "backgroundColor": "#0a1018",
+    "backgroundTextStyle": "light"
+  },
+  "tabBar": {
+    "color": "#87969c",
+    "selectedColor": "#83d8dc",
+    "backgroundColor": "#0d151d",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/home/home",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/matrix/matrix",
+        "text": "时间轴"
+      },
+      {
+        "pagePath": "pages/profile/profile",
+        "text": "我的"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "subPackages": [
+    {
+      "root": "packages/book01",
+      "pages": [
+        "pages/lesson/lesson"
+      ]
+    },
+    {
+      "root": "packages/book02",
+      "pages": [
+        "pages/lesson/lesson"
+      ]
+    },
+    {
+      "root": "packages/book03",
+      "pages": [
+        "pages/lesson/lesson"
+      ]
+    },
+    {
+      "root": "packages/book04",
+      "pages": [
+        "pages/lesson/lesson"
+      ]
+    },
+    {
+      "root": "packages/book05",
+      "pages": [
+        "pages/lesson/lesson"
+      ]
+    },
+    {
+      "root": "packages/book06",
+      "pages": [
+        "pages/lesson/lesson"
+      ]
+    },
+    {
+      "root": "packages/book07",
+      "pages": [
+        "pages/lesson/lesson"
+      ]
+    },
+    {
+      "root": "packages/book08",
+      "pages": [
+        "pages/lesson/lesson"
+      ]
+    },
+    {
+      "root": "packages/book09",
+      "pages": [
+        "pages/lesson/lesson"
+      ]
+    },
+    {
+      "root": "packages/book10",
+      "pages": [
+        "pages/lesson/lesson"
+      ]
+    },
+    {
+      "root": "packages/book11",
+      "pages": [
+        "pages/lesson/lesson"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+<view class="page detail-page" wx:if="{{item}}">
+  <view class="detail-cover">
+    <view class="detail-cover__meta"><text>{{typeLabel}} · {{item.period}}</text><view class="detail-cover__actions"><view bindtap="toggleFavorite">{{isFavorite ? '已收藏' : '收藏'}}</view><button open-type="share">分享</button></view></view>
+    <view class="detail-cover__title">{{item.title}}</view>
+    <view wx:if="{{itemType === 'events'}}" class="detail-cover__date">{{item.year}}　·　{{item.dates}}</view>
+    <view wx:else class="detail-cover__date">{{item.period}}</view>
+    <view class="detail-cover__summary">{{item.summary}}</view>
+  </view>
+
+  <view class="detail-share-card" bindtap="openShareCard"><view class="detail-share-card__copy"><text class="detail-share-card__eyebrow">HISTORY SNAPSHOT</text><text class="detail-share-card__title">做成一张历史分享卡</text></view><text class="detail-share-card__arrow">›</text></view>
+
+    <view wx:if="{{itemType === 'events' && readingChain.length}}" class="detail-block causal-chain card">
+    <view class="causal-chain__heading"><view class="detail-block-title">{{item.contentKind === '教材知识点' ? '知识脉络' : '事件因果链'}}</view><text class="causal-chain__legend">背景 · 变化 · 影响</text></view>
+    <view wx:for="{{readingChain}}" wx:key="phase" class="causal-step">
+      <view class="causal-step__marker">{{item.phase}}</view>
+      <view class="causal-step__copy"><view class="causal-step__label">{{item.label}}</view><view class="causal-step__body">{{item.body}}</view></view>
+    </view>
+  </view>
+
+  <view wx:if="{{itemType !== 'events'}}" class="detail-block card">
+    <view class="detail-block-title">{{mainSectionTitle}}</view>
+    <view class="detail-text">{{item.detail}}</view>
+  </view>
+
+  <view wx:if="{{itemType !== 'events' && item.context}}" class="detail-block card">
+    <view class="detail-block-title">放回时代背景</view>
+    <view class="detail-text">{{item.context}}</view>
+  </view>
+
+  <view wx:if="{{item.keyTimeline.length}}" class="detail-block card">
+    <view class="detail-block-title">关键时间线</view>
+    <view wx:for="{{item.keyTimeline}}" wx:key="year" class="key-row">
+      <view class="key-year">{{item.year}}</view>
+      <view class="key-copy">{{item.text}}</view>
+    </view>
+  </view>
+
+  <view wx:if="{{itemType !== 'events' && item.takeaway}}" class="detail-block detail-takeaway card">
+    <view class="detail-block-title">为什么值得了解</view>
+    <view class="detail-text">{{item.takeaway}}</view>
+  </view>
+
+  <view wx:if="{{relatedEvents.length}}" class="related-block card">
+    <view class="related-block__heading">
+      <view class="detail-block-title">{{relatedTitle}}</view>
+      <text>{{itemType === 'events' ? '前后节点' : '按时期关联'}}</text>
+    </view>
+    <view wx:for="{{relatedEvents}}" wx:key="id" class="related-event" data-id="{{item.id}}" bindtap="openRelated">
+      <view class="related-event__meta"><text>{{item.year}}</text><text>{{item.period}}</text></view>
+      <view class="related-event__title">{{item.title}}</view>
+      <view class="related-event__summary">{{item.summary}}</view>
+      <view class="related-event__link">阅读这条线索　›</view>
+    </view>
+  </view>
+
+  <view wx:if="{{hasVerificationPath}}" class="source-panel card">
+    <view class="source-panel__heading">
+      <view class="detail-block-title">{{itemType === 'events' ? '查证路径' : '作品与人物来源'}}</view>
+      <text wx:if="{{sourceEntries.length}}">可查线索 {{sourceEntries.length}} 条</text>
+      <text wx:else>教材课次已关联</text>
+    </view>
+    <view wx:if="{{sourceEntries.length}}" class="source-panel__subheading">史料、考古或研究线索</view>
+    <view wx:for="{{sourceEntries}}" wx:key="text" class="source-panel__entry">
+      <view class="source-panel__kind">{{item.kind}}</view>
+      <view class="source-panel__entry-text">{{item.text}}</view>
+      <view class="source-panel__entry-action" data-source="{{item.text}}" catchtap="copySourceEntry">复制这条线索</view>
+    </view>
+    <view class="source-panel__note">{{sourceHint}}</view>
+    <view wx:if="{{sourceEntries.length > 1}}" class="source-panel__copy" bindtap="copySource">复制全部来源线索</view>
+    <view wx:if="{{verificationLessons.length}}" class="verification-route">
+      <view class="verification-route__heading"><text>教材参照课次</text><text>统编版 · 原书印刷页码</text></view>
+      <view wx:for="{{verificationLessons}}" wx:key="id" class="verification-lesson" data-path="{{item.path}}" bindtap="openTextbookLesson">
+        <view class="verification-lesson__book">{{item.bookTitle}} · {{item.pageLabel}}</view>
+        <view class="verification-lesson__title">{{item.title}}</view>
+        <view class="verification-lesson__action">打开相关课次，查看原书内容　›</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="detail-actions">
+    <view class="detail-action" bindtap="back">返回上一页</view>
+    <view class="detail-action detail-action--primary" bindtap="openMatrix">继续探索历史时间线</view>
+  </view>
+</view>

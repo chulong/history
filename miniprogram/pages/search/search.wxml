@@ -1,0 +1,39 @@
+<view class="page search-page">
+  <view class="eyebrow">EXPLORE HISTORY</view>
+  <view class="page-title">你想弄清哪段历史？</view>
+  <view class="page-subtitle">搜事件、人物、典籍、问题专题、考古发现与日常生活，也可以直接输入一个历史问题。</view>
+
+  <view class="search-box">
+    <text class="search-box__icon">⌕</text>
+    <input class="search-box__input" value="{{query}}" focus="{{focus}}" placeholder="例如：秦为什么统一六国" confirm-type="search" bindinput="onInput" bindconfirm="onConfirm" />
+    <text wx:if="{{query}}" class="search-box__clear" bindtap="clearQuery">清除</text>
+  </view>
+
+  <view wx:if="{{!query}}" class="search-suggestions">
+    <view class="section-head"><view class="section-title">从这些问题开始</view></view>
+    <view wx:for="{{suggestions}}" wx:key="label" class="suggestion-card card" data-query="{{item.query}}" bindtap="chooseSuggestion">
+      <view class="suggestion-card__copy"><view class="suggestion-card__label">{{item.label}}</view><view class="suggestion-card__hint">{{item.hint}}</view></view>
+      <text class="suggestion-card__arrow">›</text>
+    </view>
+  </view>
+
+  <view wx:if="{{query}}" class="search-results">
+    <view class="search-summary">{{totalResults ? '找到 ' + totalResults + ' 条相关内容' : '暂时没有找到相关内容'}}</view>
+    <scroll-view class="search-filters" scroll-x="true" show-scrollbar="false">
+      <view class="search-filters__track">
+        <view wx:for="{{filters}}" wx:key="id" class="search-filter {{activeFilter === item.id ? 'active' : ''}}" data-filter="{{item.id}}" bindtap="chooseFilter">
+          <text>{{item.label}}</text><text class="search-filter__count">{{item.count}}</text>
+        </view>
+      </view>
+    </scroll-view>
+    <view wx:for="{{results}}" wx:key="id" class="search-result card" data-path="{{item.path}}" bindtap="openResult">
+      <view class="search-result__type">{{item.typeLabel}}</view>
+      <view class="search-result__title">{{item.title}}</view>
+      <view class="search-result__meta">{{item.meta}}</view>
+      <view class="search-result__summary">{{item.summary}}</view>
+      <view class="search-result__action">继续看这段历史　›</view>
+    </view>
+    <view wx:if="{{totalResults > results.length}}" class="search-more-hint">显示前 {{results.length}} 条，可通过上方类型筛选缩小范围。</view>
+    <view wx:if="{{!results.length}}" class="search-empty card">试试更短的关键词，或从人物、典籍和时间轴继续探索。</view>
+  </view>
+</view>

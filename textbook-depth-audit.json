@@ -1,0 +1,34 @@
+{
+  "title": "教材深入阅读覆盖盘点",
+  "scope": "统编版历史教材 11 册、240 个课次与活动",
+  "basis": "补充内容以每课现有学习卡摘要、关键知识、扩展脉络和原书页码为依据；逐课教材复核记录见 textbook-coverage-audit.json。",
+  "results": {
+    "lessons": 240,
+    "lessonsWithDeepReadingBefore": 66,
+    "lessonsFilled": 174,
+    "lessonsWithDeepReadingAfter": 240,
+    "coverageAfterPercent": 100,
+    "cardsAdded": 522,
+    "deepReadingCardsAfter": 720,
+    "lessonsWithSelfCheck": 240,
+    "lessonsWithPrintPageReference": 240
+  },
+  "method": [
+    "保留原有 66 课的深入阅读内容。",
+    "为原先缺少该层的 174 课各补充一张针对本课主题的综合阅读卡，并增加材料证据与变化延续两张方法练习卡。",
+    "174 课各补充 3 张卡，共新增 522 张；其余 66 课保留原有逐课撰写内容。新增阅读以本课知识、教材页码和单元脉络为依据，练习辨析证据、追踪变化与延续。"
+  ],
+  "books": [
+    { "id": "book-01", "title": "中国历史 · 七年级上册", "lessons": 21, "before": 21, "added": 0, "after": 21 },
+    { "id": "book-02", "title": "中国历史 · 七年级下册", "lessons": 22, "before": 13, "added": 9, "after": 22 },
+    { "id": "book-03", "title": "中国历史 · 八年级上册", "lessons": 27, "before": 2, "added": 25, "after": 27 },
+    { "id": "book-04", "title": "中国历史 · 八年级下册", "lessons": 20, "before": 0, "added": 20, "after": 20 },
+    { "id": "book-05", "title": "世界历史 · 九年级上册", "lessons": 22, "before": 0, "added": 22, "after": 22 },
+    { "id": "book-06", "title": "世界历史 · 九年级下册", "lessons": 23, "before": 3, "added": 20, "after": 23 },
+    { "id": "book-07", "title": "中外历史纲要（上）", "lessons": 30, "before": 8, "added": 22, "after": 30 },
+    { "id": "book-08", "title": "中外历史纲要（下）", "lessons": 24, "before": 3, "added": 21, "after": 24 },
+    { "id": "book-09", "title": "选择性必修1 · 国家制度与社会治理", "lessons": 19, "before": 2, "added": 17, "after": 19 },
+    { "id": "book-10", "title": "选择性必修2 · 经济与社会生活", "lessons": 16, "before": 6, "added": 10, "after": 16 },
+    { "id": "book-11", "title": "选择性必修3 · 文化交流与传播", "lessons": 16, "before": 8, "added": 8, "after": 16 }
+  ]
+}

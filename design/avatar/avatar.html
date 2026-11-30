@@ -1,0 +1,30 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+  html{background:#070d14}
+  html,body{margin:0;padding:0;width:576px;height:576px;overflow:hidden}
+  .wrap{width:576px;height:576px;position:relative;overflow:hidden;
+    background:radial-gradient(circle at 50% 38%, #17293b 0%, #0e1a26 45%, #060b11 100%);
+    display:flex;flex-direction:column;align-items:center;justify-content:center;}
+  .glow{position:absolute;left:50%;top:40%;width:520px;height:520px;margin:-260px 0 0 -260px;
+    background:radial-gradient(circle, rgba(131,216,220,.16) 0%, rgba(131,216,220,0) 68%);}
+  .word{position:relative;font-family:"Songti SC","STSong",serif;
+    font-size:192px;line-height:1;color:#f0f8f9;letter-spacing:8px;
+    text-indent:8px;font-weight:600;text-shadow:0 0 46px rgba(131,216,220,.28);}
+  svg{position:relative;margin-top:34px}
+</style></head><body><div class="wrap">
+  <div class="glow"></div>
+  <div class="word">时序</div>
+  <svg width="360" height="72" viewBox="0 0 360 72">
+    <defs>
+      <linearGradient id="ax" gradientUnits="userSpaceOnUse" x1="10" y1="0" x2="350" y2="0">
+        <stop offset="0" stop-color="#83d8dc" stop-opacity=".05"/>
+        <stop offset=".25" stop-color="#83d8dc" stop-opacity=".85"/>
+        <stop offset=".62" stop-color="#9fd6cf" stop-opacity=".8"/>
+        <stop offset="1" stop-color="#d8b98a" stop-opacity=".65"/>
+      </linearGradient>
+    </defs>
+    <line x1="10" y1="36" x2="350" y2="36" stroke="url(#ax)" stroke-width="4.5" stroke-linecap="round"/>
+    <circle cx="86"  cy="36" r="8"  fill="#0a121b" stroke="#83d8dc" stroke-width="5"/>
+    <circle cx="178" cy="36" r="10" fill="#0a121b" stroke="#83d8dc" stroke-width="5"/>
+    <circle cx="270" cy="36" r="12" fill="#0a121b" stroke="#d8b98a" stroke-width="5"/>
+  </svg>
+</div></body></html>

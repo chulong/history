@@ -1,0 +1,27 @@
+.search-page { padding-top:34rpx; }
+.search-box { display:flex; min-height:94rpx; align-items:center; gap:14rpx; padding:0 20rpx; margin-top:25rpx; border:1rpx solid #395057; border-radius:20rpx; background:#111a24; box-shadow:0 12rpx 26rpx rgba(0,0,0,.14); }
+.search-box__icon { color:#83d8dc; font-size:42rpx; line-height:1; }
+.search-box__input { min-width:0; flex:1; color:#edf3f5; font-size:27rpx; }
+.search-box__clear { padding:8rpx; color:#d7ba7c; font-size:23rpx; }
+.search-suggestions { margin-top:12rpx; }
+.search-suggestions .section-head { margin-top:34rpx; }
+.suggestion-card { display:flex; align-items:center; justify-content:space-between; gap:16rpx; padding:20rpx 22rpx; margin-top:14rpx; background:linear-gradient(145deg,#14232c,#111923 76%); }
+.suggestion-card__copy { min-width:0; }
+.suggestion-card__label { color:#e7efec; font-size:27rpx; font-weight:650; line-height:1.5; }
+.suggestion-card__hint { margin-top:5rpx; color:#98aab1; font-size:22rpx; line-height:1.5; }
+.suggestion-card__arrow { color:#d8b978; font-size:36rpx; }
+.search-summary { padding:22rpx 2rpx 12rpx; color:#93a9ae; font-size:23rpx; }
+.search-filters { width:100%; white-space:nowrap; }
+.search-filters__track { display:flex; gap:10rpx; padding:3rpx 0 8rpx; }
+.search-filter { display:flex; flex:none; align-items:center; gap:7rpx; padding:10rpx 14rpx; border:1rpx solid #31434a; border-radius:999rpx; color:#aab9bc; background:#121d25; font-size:21rpx; }
+.search-filter.active { border-color:#678f86; color:#e0d0a4; background:#1b2b2c; }
+.search-filter__count { color:#84c9c0; font-size:19rpx; }
+.search-result { padding:21rpx 22rpx; margin-top:13rpx; }
+.search-result__type { color:#8ed2d1; font-size:20rpx; letter-spacing:1rpx; }
+.search-result__title { margin-top:5rpx; color:#edf2ef; font-family:Georgia,"Songti SC",serif; font-size:30rpx; font-weight:700; line-height:1.45; }
+.search-result__meta { margin-top:5rpx; color:#d2b878; font-size:22rpx; }
+.search-result__summary { margin-top:9rpx; color:#b4c1c5; font-size:24rpx; line-height:1.65; }
+.search-result__action { margin-top:12rpx; color:#82c9ca; font-size:22rpx; text-align:right; }
+.search-empty { padding:28rpx 22rpx; margin-top:14rpx; color:#a5b5ba; font-size:24rpx; line-height:1.7; }
+.search-more-hint { padding:18rpx 4rpx; color:#8ea2a7; font-size:21rpx; text-align:center; }
+.suggestion-card:active,.search-result:active { opacity:.8; }

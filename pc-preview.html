@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f6ef"><title>历史刻度 · 历史时间轴</title>
+<link rel="stylesheet" href="/pc-preview.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><b>历史刻度</b><span>HISTORY, MEASURED</span></a>
+  <nav><a class="active" href="#timeline">历史时间线</a><a href="#catalog">教材学习卡</a><a href="#matrix">时间矩阵</a><a href="#about">怎么读历史</a></nav>
+  <div class="top-actions"><span><i></i> PC 原型预览</span><button id="toTop">回到顶部</button></div>
+</header>
+<main class="page">
+  <section class="intro">
+    <div><div class="eyebrow">HISTORY, IN ORDER　·　按时间读懂历史</div><h1>把历史，放回时间里</h1><p>从一件事出发，沿着年代看见它与人物、典籍和下一个时代的联系。</p></div>
+    <div class="scope"><span>内容说明</span><div><b>统编教材逐课脉络</b><small>11 册 · 240 个课次与活动，含原书页码定位和文字脉络。</small></div></div>
+  </section>
+  <section class="toolbar">
+    <div class="switch" role="group" aria-label="选择历史线">
+      <button class="line active" data-line="china" aria-pressed="true">中国历史</button><button class="line" data-line="world" aria-pressed="false">世界历史</button>
+    </div>
+    <span class="hint">拖动年代轴 · 定位事件 · 同期对照人物与著作</span>
+    <label class="search"><span>搜索</span><input id="search" type="search" placeholder="搜事件或时代"><button id="clear" hidden>清除</button></label>
+  </section>
+  <section class="layout" id="timeline">
+    <div class="left">
+      <section class="panel timeline">
+        <div class="panel-head"><div><div class="kicker">TIMELINE <i></i></div><h2 id="lineTitle">中国历史线</h2><p id="lineDesc"></p></div><span class="count" id="count"></span></div>
+        <div class="timeline-scroll"><div class="years" id="years"></div><div class="track" id="track"></div>
+          <div class="range"><span id="start"></span><input id="range" type="range" min="0" max="4" value="0" aria-label="拖动浏览历史事件"><span id="end"></span></div>
+          <div class="range-note"><span>拖动滑块或点击节点，浏览不同年代</span><span id="activePeriod"></span></div>
+        </div>
+        <div class="period-row"><span>按时代</span><div id="periods"></div></div>
+      </section>
+      <section class="panel catalog" id="catalog">
+        <div class="panel-head">
+          <div><div class="kicker">TEXTBOOK STUDY CARDS <i></i></div><h2>统编版历史教材学习卡</h2><p>逐课展开知识主线、分段讲解与关键知识；书名和印刷页码直接标注。</p></div>
+          <span class="count" id="catalogCount">11 册 · 240 张学习卡</span>
+        </div>
+        <div class="catalog-toolbar">
+          <div class="catalog-levels" role="group" aria-label="按学段筛选教材">
+            <button class="catalog-level active" data-level="all" aria-pressed="true">全部教材</button>
+            <button class="catalog-level" data-level="初中" aria-pressed="false">初中</button>
+            <button class="catalog-level" data-level="高中" aria-pressed="false">高中</button>
+          </div>
+          <label class="catalog-search"><span>查课本</span><input id="catalogSearch" type="search" placeholder="搜课名、单元、人物或知识内容"></label>
+        </div>
+        <div class="book-tabs" id="bookTabs" role="tablist" aria-label="选择教材册次"></div>
+        <div class="catalog-book-info" id="catalogBookInfo"></div>
+        <div class="lesson-index" id="lessonIndex"></div>
+        <div class="catalog-source">课名与学习内容依据统编版人民教育出版社教材整理；标注原书印刷页码，不跳转外部资料。</div>
+      </section>
+      <section class="panel matrix" id="matrix">
+        <div class="panel-head matrix-head"><div><div class="kicker">TIME MATRIX</div><h2>同一条时间线上，还有谁与什么</h2><p>沿着事件年代，继续发现同一时期的人物、典籍和学习卡。</p></div>
+          <div class="filters" role="group" aria-label="筛选矩阵内容"><button class="filter active" data-filter="all">全部线索</button><button class="filter" data-filter="events">事件</button><button class="filter" data-filter="people">人物</button><button class="filter" data-filter="books">著作</button></div>
+        </div>
+        <div class="matrix-scroll"><div class="grid" id="grid"></div></div>
+        <div class="footnote">事件按发生年代排列；人物与著作作为同时代线索展示。具体年代与内容请以条目来源为准。</div>
+      </section>
+      <section class="about" id="about"><b>历史刻度</b><div><strong>先看时间，再看联系。</strong><p>这版 PC 原型按统编版 11 册历史教材组织逐课脉络讲解和关键知识，帮助建立历史主线、理解事件之间的联系，并标注逐课原书页码。</p></div><span>教材学习卡 · 240 条</span></section>
+    </div>
+    <aside class="detail" id="detail" aria-live="polite"></aside>
+  </section>
+</main>
+<div class="player" id="player" hidden><div><span>音频预览</span><b id="playerTitle"></b><small id="playerText">当前还没有录音，先阅读文字版。</small></div><button id="close">收起</button></div>
+<script src="/pc-preview.js"></script>
+</body></html>
