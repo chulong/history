@@ -1,2751 +1,2860 @@
 {
-  "book-01-l01": {
-    "printStart": 2,
-    "printEnd": 7,
-    "pdfStart": 7,
-    "pdfEnd": 12,
-    "illustrations": [
-      "中国境内主要古人类遗址分布图",
-      "北京人头盖骨化石",
-      "北京人牙齿化石",
-      "北京人复原头像",
-      "北京人使用的石器",
-      "北京人狩猎场景想象图",
-      "北京人用火场景想象图",
-      "山顶洞人复原头像",
-      "山顶洞人使用的骨针和装饰品"
-    ]
-  },
-  "book-01-l02": {
-    "printStart": 8,
-    "printEnd": 13,
-    "pdfStart": 13,
-    "pdfEnd": 18,
-    "illustrations": [
-      "玉蟾岩遗址出土的稻谷",
-      "贾湖遗址出土的炭化稻粒、刻符龟甲和骨笛",
-      "东胡林遗址出土的炭化粟和黍",
-      "中国原始农耕时代重要遗址分布图",
-      "仙人洞遗址出土的陶罐",
-      "河姆渡人的干栏式建筑复原图",
-      "河姆渡遗址出土的稻谷",
-      "河姆渡遗址出土的猪纹陶钵",
-      "半坡居民半地穴式圆形房屋复原图",
-      "半坡遗址出土的人面鱼纹彩陶盆",
-      "大汶口遗址出土的白陶鬶",
-      "山东龙山文化遗址出土的黑陶高柄杯",
-      "河姆渡遗址出土的骨耜（课后活动配图）",
-      "良渚遗址出土的玉琮、玉璧和玉钺"
-    ]
-  },
-  "book-01-l03": {
-    "printStart": 14,
-    "printEnd": 18,
-    "pdfStart": 19,
-    "pdfEnd": 23,
-    "illustrations": [
-      "湖南炎陵炎帝陵庙里的炎帝像",
-      "甘肃出土的中国最早的铜刀",
-      "辽宁建平出土的彩陶罐",
-      "甘肃秦安出土的彩陶盆",
-      "河南三门峡出土的彩陶盆",
-      "江苏邳州出土的彩陶盆",
-      "重庆巫山出土的筒形瓶",
-      "山西临汾尧庙",
-      "大禹治水像",
-      "黄帝陵",
-      "陶寺遗址出土的铜铃",
-      "陶寺遗址出土的彩绘龙纹陶盘",
-      "陶寺遗址出土的朱书符号陶壶"
-    ]
-  },
-  "book-01-l04": {
-    "printStart": 20,
-    "printEnd": 24,
-    "pdfStart": 25,
-    "pdfEnd": 29,
-    "illustrations": [
-      "二里头一号宫殿主殿复原图",
-      "二里头遗址出土的镶嵌绿松石的铜牌",
-      "二里头遗址出土的铜鼎",
-      "商代重要城市分布图",
-      "商代铜爵",
-      "戴枷奴隶陶俑",
-      "周初分封诸侯国示意图",
-      "西周分封等级示意图（课后活动配图）"
-    ]
-  },
-  "book-01-l05": {
-    "printStart": 25,
-    "printEnd": 28,
-    "pdfStart": 30,
-    "pdfEnd": 33,
-    "illustrations": [
-      "四羊方尊",
-      "司母戊鼎",
-      "利簋及铭文",
-      "三星堆青铜面具",
-      "刻有文字的甲骨",
-      "甲骨文字形举例",
-      "夏代青铜器对照（课后活动配图）",
-      "商周青铜器对照（课后活动配图）",
-      "周代青铜器（课后活动配图）",
-      "甲骨文字形辨认（课后活动配图）",
-      "西周毛公鼎",
-      "毛公鼎内部铭文图像"
-    ]
-  },
-  "book-01-l06": {
-    "printStart": 29,
-    "printEnd": 32,
-    "pdfStart": 34,
-    "pdfEnd": 37,
-    "illustrations": [
-      "春秋时期的铁农具",
-      "春秋争霸形势图",
-      "春秋护头铜胄",
-      "山东临淄春秋殉马坑",
-      "勾践剑与夫差矛"
-    ]
-  },
-  "book-01-l07": {
-    "printStart": 33,
-    "printEnd": 37,
-    "pdfStart": 38,
-    "pdfEnd": 42,
-    "illustrations": [
-      "战国铜冰鉴",
-      "战国铜壶及水陆攻战图案",
-      "战国形势图",
-      "商鞅铜方量",
-      "都江堰示意图",
-      "李冰石像",
-      "都江堰实景"
-    ]
-  },
-  "book-01-l08": {
-    "printStart": 38,
-    "printEnd": 43,
-    "pdfStart": 43,
-    "pdfEnd": 48,
-    "illustrations": [
-      "老子像",
-      "湖南长沙马王堆汉墓出土帛书《老子》",
-      "《论语》书影",
-      "孔子像",
-      "墨子像",
-      "孟子像",
-      "《韩非子》书影"
-    ]
-  },
-  "book-01-l09": {
-    "printStart": 44,
-    "printEnd": 49,
-    "pdfStart": 49,
-    "pdfEnd": 54,
-    "illustrations": [
-      "秦朝形势图",
-      "秦始皇像",
-      "秦朝政治建制示意图",
-      "六国文字与秦统一小篆对照图",
-      "战国六国旧币与秦半两钱对照图",
-      "秦代铜量与铜权",
-      "灵渠实景",
-      "秦始皇陵的陵冢",
-      "兵马俑一号坑中的军阵",
-      "秦俑"
-    ]
-  },
-  "book-01-l10": {
-    "printStart": 50,
-    "printEnd": 53,
-    "pdfStart": 55,
-    "pdfEnd": 58,
-    "illustrations": [
-      "秦空心砖",
-      "秦代的刑具",
-      "《大泽乡起义》",
-      "秦末农民起义形势图"
-    ]
-  },
-  "book-01-l11": {
-    "printStart": 54,
-    "printEnd": 56,
-    "pdfStart": 59,
-    "pdfEnd": 61,
-    "illustrations": [
-      "汉高祖像",
-      "西汉长安城遗址出土的“汉并天下”瓦当",
-      "汉文帝像"
-    ]
-  },
-  "book-01-l12": {
-    "printStart": 57,
-    "printEnd": 62,
-    "pdfStart": 62,
-    "pdfEnd": 67,
-    "illustrations": [
-      "金缕玉衣",
-      "汉武帝像",
-      "五铢钱",
-      "汉代耧车（模型）",
-      "西汉形势图",
-      "霍去病墓",
-      "秦坑儒谷",
-      "汉代讲经图"
-    ]
-  },
-  "book-01-l13": {
-    "printStart": 63,
-    "printEnd": 66,
-    "pdfStart": 68,
-    "pdfEnd": 71,
-    "illustrations": []
-  },
-  "book-01-l14": {
-    "printStart": 67,
-    "printEnd": 71,
-    "pdfStart": 72,
-    "pdfEnd": 76,
-    "illustrations": [
-      "张骞出使西域路线示意图",
-      "丝绸之路示意图",
-      "汉代海上航路示意图"
-    ]
-  },
-  "book-01-l15": {
-    "printStart": 72,
-    "printEnd": 79,
-    "pdfStart": 77,
-    "pdfEnd": 84,
-    "illustrations": []
-  },
-  "book-01-l16": {
-    "printStart": 80,
-    "printEnd": 84,
-    "pdfStart": 85,
-    "pdfEnd": 89,
-    "illustrations": [
-      "赤壁之战示意图",
-      "三国鼎立形势图"
-    ]
-  },
-  "book-01-l17": {
-    "printStart": 85,
-    "printEnd": 88,
-    "pdfStart": 90,
-    "pdfEnd": 93,
-    "illustrations": [
-      "西晋内迁少数民族分布图"
-    ]
-  },
-  "book-01-l18": {
-    "printStart": 89,
-    "printEnd": 92,
-    "pdfStart": 94,
-    "pdfEnd": 97,
-    "illustrations": []
-  },
-  "book-01-l19": {
-    "printStart": 93,
-    "printEnd": 96,
-    "pdfStart": 98,
-    "pdfEnd": 101,
-    "illustrations": [
-      "淝水之战示意图"
-    ]
-  },
-  "book-01-l20": {
-    "printStart": 97,
-    "printEnd": 103,
-    "pdfStart": 102,
-    "pdfEnd": 108,
-    "illustrations": []
-  },
-  "book-01-l21": {
-    "printStart": 104,
-    "printEnd": 106,
-    "pdfStart": 109,
-    "pdfEnd": 111,
-    "illustrations": []
-  },
-  "book-02-l01": {
-    "printStart": 2,
-    "printEnd": 5,
-    "pdfStart": 7,
-    "pdfEnd": 10,
-    "illustrations": [
-      "隋朝大运河示意图"
-    ]
-  },
-  "book-02-l02": {
-    "printStart": 6,
-    "printEnd": 10,
-    "pdfStart": 11,
-    "pdfEnd": 15,
-    "illustrations": []
-  },
-  "book-02-l03": {
-    "printStart": 11,
-    "printEnd": 18,
-    "pdfStart": 16,
-    "pdfEnd": 23,
-    "illustrations": [
-      "女子骑马雕塑",
-      "《弈棋仕女图》（局部）",
-      "吹排箫乐伎壁画",
-      "唐朝长安城平面图"
-    ]
-  },
-  "book-02-l04": {
-    "printStart": 19,
-    "printEnd": 22,
-    "pdfStart": 24,
-    "pdfEnd": 27,
-    "illustrations": [
-      "玄奘西行与回国路线图"
-    ]
-  },
-  "book-02-l05": {
-    "printStart": 23,
-    "printEnd": 27,
-    "pdfStart": 28,
-    "pdfEnd": 32,
-    "illustrations": []
-  },
-  "book-02-l06": {
-    "printStart": 28,
-    "printEnd": 32,
-    "pdfStart": 33,
-    "pdfEnd": 37,
-    "illustrations": []
-  },
-  "book-02-l07": {
-    "printStart": 33,
-    "printEnd": 36,
-    "pdfStart": 38,
-    "pdfEnd": 41,
-    "illustrations": [
-      "契丹文字",
-      "契丹货币",
-      "契丹鸡冠壶",
-      "辽墓壁画《契丹人引马图》",
-      "西夏货币",
-      "西夏文契约",
-      "西夏符牌",
-      "内蒙古自治区宁城县辽大明塔"
-    ]
-  },
-  "book-02-l08": {
-    "printStart": 37,
-    "printEnd": 40,
-    "pdfStart": 42,
-    "pdfEnd": 45,
-    "illustrations": [
-      "女真人像",
-      "大金得胜陀颂碑",
-      "金、南宋、西夏形势图（1142年）及金、南宋、西夏对峙图（1142年）",
-      "浙江杭州岳庙中的岳飞塑像"
-    ]
-  },
-  "book-02-l09": {
-    "printStart": 41,
-    "printEnd": 46,
-    "pdfStart": 46,
-    "pdfEnd": 51,
-    "illustrations": [
-      "宋代《耕获图》",
-      "秧马",
-      "宋代瓷器（汝窑、定窑、钧窑、官窑、哥窑）",
-      "福建泉州出土的宋代海船",
-      "《货郎图》（局部）",
-      "宋代张择端《清明上河图》（局部）",
-      "北宋纸币铜版拓片、南宋纸币“会子”铜版拓片",
-      "宋代海外贸易图",
-      "济南刘家功夫针铺铜版"
-    ]
-  },
-  "book-02-l10": {
-    "printStart": 47,
-    "printEnd": 50,
-    "pdfStart": 52,
-    "pdfEnd": 55,
-    "illustrations": [
-      "成吉思汗陵内供奉的马鞍和马镫",
-      "成吉思汗像",
-      "忽必烈像",
-      "元大都平面图",
-      "文天祥像",
-      "北京文丞相祠"
-    ]
-  },
-  "book-02-l11": {
-    "printStart": 51,
-    "printEnd": 53,
-    "pdfStart": 56,
-    "pdfEnd": 58,
-    "illustrations": [
-      "元朝形势图（1330年）",
-      "白塔寺"
-    ]
-  },
-  "book-02-l12": {
-    "printStart": 54,
-    "printEnd": 58,
-    "pdfStart": 59,
-    "pdfEnd": 63,
-    "illustrations": [
-      "河南开封大相国寺",
-      "河南禹州宋代墓葬的歌舞散乐壁画",
-      "大足石刻《释迦牟尼涅槃圣迹图》",
-      "宋代蹴鞠铜镜",
-      "元墓出土的杂剧陶俑",
-      "苏轼像",
-      "李清照像",
-      "山东济南辛弃疾纪念馆",
-      "关汉卿像"
-    ]
-  },
-  "book-02-l13": {
-    "printStart": 59,
-    "printEnd": 65,
-    "pdfStart": 64,
-    "pdfEnd": 70,
-    "illustrations": [
-      "毕昇像",
-      "泥活字版",
-      "《梦溪笔谈》中对毕昇发明活字版的记载",
-      "司南（模型）",
-      "南宋持罗盘陶俑",
-      "宋代火器（模型）",
-      "元代火铳",
-      "马可·波罗像",
-      "鸡鸣驿",
-      "元朝交通路线图",
-      "急递铺令牌"
-    ]
-  },
-  "book-02-l14": {
-    "printStart": 66,
-    "printEnd": 69,
-    "pdfStart": 71,
-    "pdfEnd": 74,
-    "illustrations": [
-      "朱元璋像",
-      "明朝形势图（1433年）",
-      "锦衣卫印",
-      "南京江南贡院的科举考场",
-      "举子看榜图",
-      "明代青花扁壶"
-    ]
-  },
-  "book-02-l15": {
-    "printStart": 70,
-    "printEnd": 75,
-    "pdfStart": 75,
-    "pdfEnd": 80,
-    "illustrations": [
-      "郑和像",
-      "郑和宝船（模型）",
-      "郑和远航绘制的航海图（局部）",
-      "郑和下西洋路线图",
-      "《榜葛剌进麒麟图》",
-      "明代《倭寇图卷》（局部）：民众遭受倭患而逃难",
-      "戚继光的军事著作",
-      "戚继光像",
-      "明代《倭寇图卷》（局部）：明水军与倭寇交战",
-      "妈祖阁",
-      "印度尼西亚爪哇岛三宝庙",
-      "江苏南京的浡泥王墓",
-      "山东德州的苏禄王墓"
-    ]
-  },
-  "book-02-l16": {
-    "printStart": 76,
-    "printEnd": 83,
-    "pdfStart": 81,
-    "pdfEnd": 88,
-    "illustrations": [
-      "李时珍像",
-      "《本草纲目》中的药材插图",
-      "宋应星（邮票）",
-      "《天工开物》插图",
-      "《农政全书》书影",
-      "八达岭长城",
-      "明长城示意图",
-      "居庸关",
-      "明朝北京城平面图",
-      "明代《皇都积胜图》（局部）",
-      "明紫禁城平面图",
-      "明代《北京宫城图》（局部）",
-      "《三国志通俗演义》书影",
-      "《水浒传》书影",
-      "《西游记》插图"
-    ]
-  },
-  "book-02-l17": {
-    "printStart": 84,
-    "printEnd": 87,
-    "pdfStart": 89,
-    "pdfEnd": 92,
-    "illustrations": [
-      "《明宪宗元宵行乐图》（局部）",
-      "明代《流民图》（局部）",
-      "李自成像",
-      "明末农民起义形势图",
-      "沈阳故宫"
-    ]
-  },
-  "book-02-l18": {
-    "printStart": 88,
-    "printEnd": 95,
-    "pdfStart": 93,
-    "pdfEnd": 100,
-    "illustrations": [
-      "赤崁楼",
-      "郑成功像",
-      "达赖金印",
-      "班禅金印",
-      "顺治皇帝会晤五世达赖图",
-      "康熙皇帝像",
-      "乾隆皇帝像",
-      "金奔巴瓶",
-      "清代《平定准噶尔图卷》（局部）",
-      "清军平定大、小和卓叛乱图",
-      "新疆伊犁将军府",
-      "雅克萨自卫反击战使用的神威无敌大将军铜炮",
-      "清朝疆域图（1820年）",
-      "清代《避暑山庄图》（局部）"
-    ]
-  },
-  "book-02-l19": {
-    "printStart": 96,
-    "printEnd": 100,
-    "pdfStart": 101,
-    "pdfEnd": 105,
-    "illustrations": [
-      "《耕织图》（局部）",
-      "清代开荒执照",
-      "清代纺织图",
-      "《前门街市图》（局部）",
-      "《盛世滋生图》（局部）"
-    ],
-    "figureNote": "《盛世滋生图》条目将原书印刷页98—99、PDF页103—104的相连局部合成为一张本地预览图。"
-  },
-  "book-02-l20": {
-    "printStart": 101,
-    "printEnd": 106,
-    "pdfStart": 106,
-    "pdfEnd": 111,
-    "illustrations": [
-      "军机处外景",
-      "养鸟的旗人",
-      "清代地契",
-      "清代农民卖儿卖女图",
-      "广州十三行"
-    ]
-  },
-  "book-02-l21": {
-    "printStart": 107,
-    "printEnd": 112,
-    "pdfStart": 112,
-    "pdfEnd": 117,
-    "illustrations": [
-      "曹雪芹像",
-      "清代《红楼梦》插图",
-      "《大观园图》（局部）",
-      "苏州昆剧古戏台",
-      "昆剧传习所旧址",
-      "昆曲脸谱",
-      "清代《茶园演剧图》",
-      "紫禁城畅音阁大戏台",
-      "文津阁《四库全书》"
-    ]
-  },
-  "book-02-l22": {
-    "printStart": 113,
-    "printEnd": 116,
-    "pdfStart": 118,
-    "pdfEnd": 121,
-    "illustrations": [
-      "清代《元宵灯市图》",
-      "宋代《岁朝图》",
-      "清代《龙舟盛会图》",
-      "清代《清明戴柳图》中的祭扫场景"
-    ]
-  },
-  "book-03-l01": {
-    "printStart": 2,
-    "printEnd": 7,
-    "pdfStart": 7,
-    "pdfEnd": 12,
-    "illustrations": [
-      "英国输入中国的鸦片激增表",
-      "英国东印度公司鸦片仓库",
-      "林则徐（1785—1850）",
-      "鸦片战争形势图",
-      "三元里平英团旧址—三元古庙",
-      "中英《南京条约》签订时的场景（绘画）"
-    ]
-  },
-  "book-03-l02": {
-    "printStart": 8,
-    "printEnd": 12,
-    "pdfStart": 13,
-    "pdfEnd": 17,
-    "illustrations": [
-      "中英《天津条约》签订时的场景（绘画）",
-      "第二次鸦片战争形势图",
-      "圆明园海晏堂",
-      "圆明园大水法遗址",
-      "总理衙门",
-      "沙俄侵占中国北方领土示意图"
-    ]
-  },
-  "book-03-l03": {
-    "printStart": 13,
-    "printEnd": 18,
-    "pdfStart": 18,
-    "pdfEnd": 23,
-    "illustrations": [
-      "金田起义浮雕",
-      "太平天国运动形势图",
-      "洪秀全（1814—1864）",
-      "《天朝田亩制度》书影",
-      "《资政新篇》书影",
-      "曾国藩（1811—1872）"
-    ]
-  },
-  "book-03-l04": {
-    "printStart": 20,
-    "printEnd": 23,
-    "pdfStart": 25,
-    "pdfEnd": 28,
-    "illustrations": [
-      "李鸿章（1823—1901）",
-      "江南机器制造总局炮厂",
-      "轮船招商局",
-      "北洋舰队“定远号”铁甲舰"
-    ]
-  },
-  "book-03-l05": {
-    "printStart": 24,
-    "printEnd": 27,
-    "pdfStart": 29,
-    "pdfEnd": 32,
-    "illustrations": [
-      "左宝贵（1837—1894）",
-      "甲午中日战争形势图",
-      "邓世昌（1849—1894）",
-      "日军在旅顺屠杀中国居民",
-      "《时局图》"
-    ]
-  },
-  "book-03-l06": {
-    "printStart": 28,
-    "printEnd": 31,
-    "pdfStart": 33,
-    "pdfEnd": 36,
-    "illustrations": [
-      "康有为（1858—1927）",
-      "维新运动期间各地重要报刊",
-      "梁启超（1873—1929）",
-      "严复（1854—1921）",
-      "谭嗣同殉难图"
-    ]
-  },
-  "book-03-l07": {
-    "printStart": 32,
-    "printEnd": 36,
-    "pdfStart": 37,
-    "pdfEnd": 41,
-    "illustrations": [
-      "八国联军在大沽口登陆（绘画）",
-      "八国联军在北京杀害义和团团民",
-      "美军在天津抢劫的白银",
-      "《辛丑条约》签订时的场景"
-    ]
-  },
-  "book-03-l08": {
-    "printStart": 38,
-    "printEnd": 41,
-    "pdfStart": 43,
-    "pdfEnd": 46,
-    "illustrations": [
-      "孙中山（1866—1925）",
-      "章炳麟（1869—1936）",
-      "邹容（1885—1905）和《革命军》",
-      "陈天华（1875—1905）和《猛回头》《警世钟》"
-    ]
-  },
-  "book-03-l09": {
-    "printStart": 42,
-    "printEnd": 45,
-    "pdfStart": 47,
-    "pdfEnd": 50,
-    "illustrations": [
-      "徐锡麟（1873—1907）",
-      "秋瑾（1875—1907）",
-      "黄兴绝笔书",
-      "黄花岗七十二烈士墓",
-      "湖北军政府",
-      "武昌起义和全国各省独立形势图"
-    ]
-  },
-  "book-03-l10": {
-    "printStart": 46,
-    "printEnd": 49,
-    "pdfStart": 51,
-    "pdfEnd": 54,
-    "illustrations": [
-      "孙中山与临时参议院议员合影",
-      "清帝退位诏书",
-      "袁世凯就任中华民国临时大总统时与北洋将领合影",
-      "《中华民国临时约法》部分条文"
-    ]
-  },
-  "book-03-l11": {
-    "printStart": 50,
-    "printEnd": 54,
-    "pdfStart": 55,
-    "pdfEnd": 59,
-    "illustrations": [
-      "被刺杀后的宋教仁",
-      "二次革命形势图",
-      "1914年底北洋政府在北京举行祭天活动",
-      "护国战争形势图",
-      "蔡锷（1882—1916）"
-    ]
-  },
-  "book-03-l12": {
-    "printStart": 56,
-    "printEnd": 58,
-    "pdfStart": 61,
-    "pdfEnd": 63,
-    "illustrations": [
-      "陈独秀（1879—1942）",
-      "《青年杂志》封面",
-      "蔡元培（1868—1940）",
-      "鲁迅（1881—1936）",
-      "胡适（1891—1962）"
-    ]
-  },
-  "book-03-l13": {
-    "printStart": 59,
-    "printEnd": 62,
-    "pdfStart": 64,
-    "pdfEnd": 67,
-    "illustrations": [
-      "《五四运动》（绘画）",
-      "“誓死力争，还我青岛”",
-      "五四时期的爱国纪念章",
-      "北京高师被捕学生回校时受到热烈欢迎",
-      "上海商人罢市游行"
-    ]
-  },
-  "book-03-l14": {
-    "printStart": 63,
-    "printEnd": 69,
-    "pdfStart": 68,
-    "pdfEnd": 74,
-    "illustrations": [
-      "李大钊（1889—1927）",
-      "共产党早期组织创办的工人刊物",
-      "中国共产党早期组织分布示意图",
-      "中国共产党第一次全国代表大会上海会址",
-      "浙江嘉兴南湖红船（复制品）",
-      "河南郑州二七纪念塔"
-    ]
-  },
-  "book-03-l15": {
-    "printStart": 70,
-    "printEnd": 74,
-    "pdfStart": 75,
-    "pdfEnd": 79,
-    "illustrations": [
-      "孙中山等走出国民党一大会场",
-      "周恩来（1898—1976）",
-      "黄埔军校旧址大门",
-      "国民革命军北伐誓师大会，台上左一为北伐军总司令蒋介石",
-      "叶挺（1896—1946）",
-      "北伐战争形势图",
-      "国民党内反动集团屠杀革命志士"
-    ]
-  },
-  "book-03-l16": {
-    "printStart": 75,
-    "printEnd": 80,
-    "pdfStart": 80,
-    "pdfEnd": 85,
-    "illustrations": [
-      "南昌起义总指挥部旧址",
-      "《南昌起义》（绘画）",
-      "毛泽东（1893—1976）",
-      "南昌起义、秋收起义和井冈山会师示意图",
-      "古田会议会址",
-      "1929—1932年农村革命根据地分布示意图",
-      "瑞金临时中央政府大礼堂"
-    ]
-  },
-  "book-03-l17": {
-    "printStart": 81,
-    "printEnd": 84,
-    "pdfStart": 86,
-    "pdfEnd": 89,
-    "illustrations": [
-      "遵义会议会址",
-      "中国工农红军长征路线示意图",
-      "红军翻过的第一座大雪山——夹金山",
-      "泸定桥",
-      "红军走过的水草地",
-      "长征到达陕北后的毛泽东",
-      "红一方面军到达陕北吴起镇部分将士留影"
-    ]
-  },
-  "book-03-l18": {
-    "printStart": 86,
-    "printEnd": 90,
-    "pdfStart": 91,
-    "pdfEnd": 95,
-    "illustrations": [
-      "日军占领沈阳",
-      "杨靖宇（1905—1940）",
-      "东北抗日队伍抗击日军",
-      "反动军警镇压北平爱国学生",
-      "张学良（1901—2001）和杨虎城（1893—1949）",
-      "西安事变谈判旧址"
-    ]
-  },
-  "book-03-l19": {
-    "printStart": 91,
-    "printEnd": 95,
-    "pdfStart": 96,
-    "pdfEnd": 100,
-    "illustrations": [
-      "赵登禹（1898—1937）",
-      "朱德（1886—1976）",
-      "上海守军奋起抗击日军",
-      "淞沪会战示意图",
-      "战火中的南京",
-      "日军活埋南京和平居民",
-      "日军把南京青年当作刀靶练习刺杀",
-      "日军“杀人比赛”的新闻报道",
-      "抗战时期中共中央所在地——延安"
-    ]
-  },
-  "book-03-l20": {
-    "printStart": 96,
-    "printEnd": 99,
-    "pdfStart": 101,
-    "pdfEnd": 104,
-    "illustrations": [
-      "李宗仁在台儿庄",
-      "中国军队在台儿庄与日军展开战斗",
-      "江西万家岭战役，中国军队在抗击日军",
-      "长沙军民庆祝第三次长沙会战胜利"
-    ]
-  },
-  "book-03-l21": {
-    "printStart": 100,
-    "printEnd": 103,
-    "pdfStart": 105,
-    "pdfEnd": 108,
-    "illustrations": [
-      "八路军在平型关伏击日军",
-      "敌后抗日根据地形势图（1937—1940年）",
-      "《地道战》（绘画）",
-      "彭德怀在前线",
-      "百团大战示意图"
-    ]
-  },
-  "book-03-l22": {
-    "printStart": 104,
-    "printEnd": 108,
-    "pdfStart": 109,
-    "pdfEnd": 113,
-    "illustrations": [
-      "周恩来的题词",
-      "张自忠（1891—1940）",
-      "左权（1905—1942）",
-      "活跃于冀中平原的抗日武装——回民支队",
-      "中国共产党第七次全国代表大会会场",
-      "何应钦（左）代表中国接受日军投降书",
-      "八路军滨海部队收复山东诸城",
-      "在南京举行的中国战区受降仪式上，侵华日军总司令冈村宁次在投降书上签字"
-    ]
-  },
-  "book-03-l23": {
-    "printStart": 110,
-    "printEnd": 113,
-    "pdfStart": 115,
-    "pdfEnd": 118,
-    "illustrations": [
-      "毛泽东和蒋介石在重庆谈判期间的合影",
-      "美国用军用飞机空运国民党军队到内战前线",
-      "毛泽东题词——“生的伟大，死的光荣”"
-    ]
-  },
-  "book-03-l24": {
-    "printStart": 114,
-    "printEnd": 118,
-    "pdfStart": 119,
-    "pdfEnd": 123,
-    "illustrations": [
-      "宣传《中国土地法大纲》",
-      "翻身农民丈量分配土地",
-      "董存瑞（1929—1948）",
-      "三大战役示意图",
-      "人民解放军强渡长江"
-    ]
-  },
-  "book-03-l25": {
-    "printStart": 120,
-    "printEnd": 124,
-    "pdfStart": 125,
-    "pdfEnd": 129,
-    "illustrations": [
-      "张謇在江苏南通创办的大生纱厂",
-      "荣氏兄弟创办的福新面粉公司",
-      "民国时期的上海街景",
-      "辛亥革命后军警为行人剪辫子",
-      "上海南京路上的行人",
-      "青龙桥站西“人”字形轨道上下行车的情景"
-    ]
-  },
-  "book-03-l26": {
-    "printStart": 125,
-    "printEnd": 129,
-    "pdfStart": 130,
-    "pdfEnd": 134,
-    "illustrations": [
-      "《申报》创刊号",
-      "《解放日报》",
-      "《大公报》",
-      "商务印书馆出版的教科书",
-      "《新青年》上发表鲁迅的《狂人日记》",
-      "《田横五百士》",
-      "《定军山》剧照",
-      "《马路天使》剧照",
-      "《渔光曲》剧照",
-      "齐白石作品《虾》"
-    ]
-  },
-  "book-03-l27": {
-    "printStart": 130,
-    "printEnd": 131,
-    "pdfStart": 135,
-    "pdfEnd": 136,
-    "illustrations": []
-  },
-  "book-04-l01": {
-    "printStart": 2,
-    "printEnd": 7,
-    "pdfStart": 7,
-    "pdfEnd": 12,
-    "illustrations": [
-      "人民英雄纪念碑"
-    ]
-  },
-  "book-04-l02": {
-    "printStart": 8,
-    "printEnd": 12,
-    "pdfStart": 13,
-    "pdfEnd": 17,
-    "illustrations": []
-  },
-  "book-04-l03": {
-    "printStart": 13,
-    "printEnd": 17,
-    "pdfStart": 18,
-    "pdfEnd": 22,
-    "illustrations": []
-  },
-  "book-04-l04": {
-    "printStart": 18,
-    "printEnd": 22,
-    "pdfStart": 23,
-    "pdfEnd": 27,
-    "illustrations": []
-  },
-  "book-04-l05": {
-    "printStart": 23,
-    "printEnd": 26,
-    "pdfStart": 28,
-    "pdfEnd": 31,
-    "illustrations": []
-  },
-  "book-04-l06": {
-    "printStart": 27,
-    "printEnd": 33,
-    "pdfStart": 32,
-    "pdfEnd": 38,
-    "illustrations": []
-  },
-  "book-04-l07": {
-    "printStart": 34,
-    "printEnd": 37,
-    "pdfStart": 39,
-    "pdfEnd": 42,
-    "illustrations": []
-  },
-  "book-04-l08": {
-    "printStart": 38,
-    "printEnd": 41,
-    "pdfStart": 43,
-    "pdfEnd": 46,
-    "illustrations": []
-  },
-  "book-04-l09": {
-    "printStart": 42,
-    "printEnd": 45,
-    "pdfStart": 47,
-    "pdfEnd": 50,
-    "illustrations": [
-      "沿海地区对外开放示意图"
-    ]
-  },
-  "book-04-l10": {
-    "printStart": 46,
-    "printEnd": 52,
-    "pdfStart": 51,
-    "pdfEnd": 57,
-    "illustrations": []
-  },
-  "book-04-l11": {
-    "printStart": 53,
-    "printEnd": 59,
-    "pdfStart": 58,
-    "pdfEnd": 64,
-    "illustrations": [
-      "中国梦宏伟蓝图"
-    ]
-  },
-  "book-04-l12": {
-    "printStart": 60,
-    "printEnd": 64,
-    "pdfStart": 65,
-    "pdfEnd": 69,
-    "illustrations": [
-      "民族区域自治示意图",
-      "青藏铁路线路图"
-    ]
-  },
-  "book-04-l13": {
-    "printStart": 65,
-    "printEnd": 69,
-    "pdfStart": 70,
-    "pdfEnd": 74,
-    "illustrations": []
-  },
-  "book-04-l14": {
-    "printStart": 70,
-    "printEnd": 75,
-    "pdfStart": 75,
-    "pdfEnd": 80,
-    "illustrations": []
-  },
-  "book-04-l15": {
-    "printStart": 76,
-    "printEnd": 80,
-    "pdfStart": 81,
-    "pdfEnd": 85,
-    "illustrations": []
-  },
-  "book-04-l16": {
-    "printStart": 81,
-    "printEnd": 84,
-    "pdfStart": 86,
-    "pdfEnd": 89,
-    "illustrations": []
-  },
-  "book-04-l17": {
-    "printStart": 85,
-    "printEnd": 89,
-    "pdfStart": 90,
-    "pdfEnd": 94,
-    "illustrations": []
-  },
-  "book-04-l18": {
-    "printStart": 90,
-    "printEnd": 96,
-    "pdfStart": 95,
-    "pdfEnd": 101,
-    "illustrations": []
-  },
-  "book-04-l19": {
-    "printStart": 97,
-    "printEnd": 101,
-    "pdfStart": 102,
-    "pdfEnd": 106,
-    "illustrations": [
-      "20世纪70年代的衣着",
-      "美丽乡村",
-      "上海的居民小区",
-      "我国生产的C919大型客机",
-      "行驶中的“复兴号”中国标准动车组",
-      "昔日的“自行车王国”",
-      "如今汽车进入千家万户"
-    ]
-  },
-  "book-04-l20": {
-    "printStart": 102,
-    "printEnd": 104,
-    "pdfStart": 107,
-    "pdfEnd": 109,
-    "illustrations": []
-  },
-  "book-05-l01": {
-    "printStart": 2,
-    "printEnd": 5,
-    "pdfStart": 7,
-    "pdfEnd": 10,
-    "illustrations": [
-      "古代埃及示意图",
-      "古埃及象形文字铭文"
-    ]
-  },
-  "book-05-l02": {
-    "printStart": 6,
-    "printEnd": 9,
-    "pdfStart": 11,
-    "pdfEnd": 14,
-    "illustrations": [
-      "《汉谟拉比法典》石柱局部图"
-    ]
-  },
-  "book-05-l03": {
-    "printStart": 10,
-    "printEnd": 15,
-    "pdfStart": 15,
-    "pdfEnd": 20,
-    "illustrations": [
-      "古代印度示意图",
-      "印度贵族出行图",
-      "摩亨佐·达罗遗址"
-    ]
-  },
-  "book-05-l04": {
-    "printStart": 16,
-    "printEnd": 20,
-    "pdfStart": 21,
-    "pdfEnd": 25,
-    "illustrations": [
-      "亚历山大东征示意图",
-      "亚历山大东征路线图",
-      "克里特岛的宫殿遗址"
-    ]
-  },
-  "book-05-l05": {
-    "printStart": 21,
-    "printEnd": 25,
-    "pdfStart": 26,
-    "pdfEnd": 30,
-    "illustrations": [
-      "古代罗马的扩张示意图"
-    ]
-  },
-  "book-05-l06": {
-    "printStart": 26,
-    "printEnd": 31,
-    "pdfStart": 31,
-    "pdfEnd": 36,
-    "illustrations": [
-      "帕特农神庙遗址"
-    ]
-  },
-  "book-05-l07": {
-    "printStart": 32,
-    "printEnd": 37,
-    "pdfStart": 37,
-    "pdfEnd": 42,
-    "illustrations": [
-      "5—6世纪的法兰克王国形势图"
-    ]
-  },
-  "book-05-l08": {
-    "printStart": 38,
-    "printEnd": 41,
-    "pdfStart": 43,
-    "pdfEnd": 46,
-    "illustrations": []
-  },
-  "book-05-l09": {
-    "printStart": 42,
-    "printEnd": 46,
-    "pdfStart": 47,
-    "pdfEnd": 51,
-    "illustrations": [
-      "中世纪欧洲的大学分布图"
-    ]
-  },
-  "book-05-l10": {
-    "printStart": 47,
-    "printEnd": 51,
-    "pdfStart": 52,
-    "pdfEnd": 56,
-    "illustrations": [
-      "查士丁尼一世统治时期的拜占庭帝国形势图",
-      "拜占庭帝国和奥斯曼帝国示意图"
-    ]
-  },
-  "book-05-l11": {
-    "printStart": 52,
-    "printEnd": 54,
-    "pdfStart": 57,
-    "pdfEnd": 59,
-    "illustrations": []
-  },
-  "book-05-l12": {
-    "printStart": 55,
-    "printEnd": 59,
-    "pdfStart": 60,
-    "pdfEnd": 64,
-    "illustrations": [
-      "阿拉伯帝国扩张示意图"
-    ]
-  },
-  "book-05-l13": {
-    "printStart": 60,
-    "printEnd": 64,
-    "pdfStart": 65,
-    "pdfEnd": 69,
-    "illustrations": []
-  },
-  "book-05-l14": {
-    "printStart": 65,
-    "printEnd": 69,
-    "pdfStart": 70,
-    "pdfEnd": 74,
-    "illustrations": [
-      "《蒙娜丽莎》"
-    ]
-  },
-  "book-05-l15": {
-    "printStart": 70,
-    "printEnd": 74,
-    "pdfStart": 75,
-    "pdfEnd": 79,
-    "illustrations": [
-      "新航路的开辟示意图",
-      "托勒密《地理学指南》中的世界地图"
-    ]
-  },
-  "book-05-l16": {
-    "printStart": 75,
-    "printEnd": 79,
-    "pdfStart": 80,
-    "pdfEnd": 84,
-    "illustrations": [
-      "英国在大西洋进行的“三角贸易”示意图",
-      "欧洲殖民国家在西印度群岛的殖民地示意图",
-      "18世纪贩运黑奴船的示意图"
-    ]
-  },
-  "book-05-l17": {
-    "printStart": 80,
-    "printEnd": 83,
-    "pdfStart": 85,
-    "pdfEnd": 88,
-    "illustrations": []
-  },
-  "book-05-l18": {
-    "printStart": 84,
-    "printEnd": 87,
-    "pdfStart": 89,
-    "pdfEnd": 92,
-    "illustrations": [
-      "美国独立战争形势图"
-    ]
-  },
-  "book-05-l19": {
-    "printStart": 88,
-    "printEnd": 93,
-    "pdfStart": 93,
-    "pdfEnd": 98,
-    "illustrations": []
-  },
-  "book-05-l20": {
-    "printStart": 94,
-    "printEnd": 97,
-    "pdfStart": 99,
-    "pdfEnd": 102,
-    "illustrations": []
-  },
-  "book-05-l21": {
-    "printStart": 98,
-    "printEnd": 101,
-    "pdfStart": 103,
-    "pdfEnd": 106,
-    "illustrations": [
-      "马克思（1818—1883）",
-      "恩格斯（1820—1895）",
-      "马克思墓碑",
-      "《资本论》书影",
-      "《共产党宣言》书影"
-    ]
-  },
-  "book-05-l22": {
-    "printStart": 102,
-    "printEnd": 103,
-    "pdfStart": 107,
-    "pdfEnd": 108,
-    "illustrations": []
-  },
-  "book-06-l01": {
-    "printStart": 2,
-    "printEnd": 5,
-    "pdfStart": 7,
-    "pdfEnd": 10,
-    "illustrations": [
-      "拉丁美洲独立运动形势图",
-      "印度民族大起义形势图"
-    ]
-  },
-  "book-06-l02": {
-    "printStart": 6,
-    "printEnd": 9,
-    "pdfStart": 11,
-    "pdfEnd": 14,
-    "illustrations": []
-  },
-  "book-06-l03": {
-    "printStart": 10,
-    "printEnd": 13,
-    "pdfStart": 15,
-    "pdfEnd": 18,
-    "illustrations": [
-      "美国内战形势图"
-    ]
-  },
-  "book-06-l04": {
-    "printStart": 14,
-    "printEnd": 17,
-    "pdfStart": 19,
-    "pdfEnd": 22,
-    "illustrations": [
-      "明治维新前日本社会等级示意图"
-    ]
-  },
-  "book-06-l05": {
-    "printStart": 18,
-    "printEnd": 22,
-    "pdfStart": 23,
-    "pdfEnd": 27,
-    "illustrations": []
-  },
-  "book-06-l06": {
-    "printStart": 23,
-    "printEnd": 27,
-    "pdfStart": 28,
-    "pdfEnd": 32,
-    "illustrations": []
-  },
-  "book-06-l07": {
-    "printStart": 28,
-    "printEnd": 33,
-    "pdfStart": 33,
-    "pdfEnd": 38,
-    "illustrations": []
-  },
-  "book-06-l08": {
-    "printStart": 34,
-    "printEnd": 38,
-    "pdfStart": 39,
-    "pdfEnd": 43,
-    "illustrations": [
-      "第一次世界大战欧洲战场形势图"
-    ]
-  },
-  "book-06-l09": {
-    "printStart": 39,
-    "printEnd": 42,
-    "pdfStart": 44,
-    "pdfEnd": 47,
-    "illustrations": [
-      "彼得格勒武装起义示意图"
-    ]
-  },
-  "book-06-l10": {
-    "printStart": 43,
-    "printEnd": 46,
-    "pdfStart": 48,
-    "pdfEnd": 51,
-    "illustrations": [
-      "第一次世界大战前的欧洲版图",
-      "第一次世界大战后的欧洲版图"
-    ]
-  },
-  "book-06-l11": {
-    "printStart": 47,
-    "printEnd": 51,
-    "pdfStart": 52,
-    "pdfEnd": 56,
-    "illustrations": [
-      "苏联各加盟共和国示意图"
-    ]
-  },
-  "book-06-l12": {
-    "printStart": 52,
-    "printEnd": 57,
-    "pdfStart": 57,
-    "pdfEnd": 62,
-    "illustrations": []
-  },
-  "book-06-l13": {
-    "printStart": 58,
-    "printEnd": 62,
-    "pdfStart": 63,
-    "pdfEnd": 67,
-    "illustrations": []
-  },
-  "book-06-l14": {
-    "printStart": 63,
-    "printEnd": 66,
-    "pdfStart": 68,
-    "pdfEnd": 71,
-    "illustrations": [
-      "第二次世界大战全面爆发前法西斯德国的侵略扩张示意图"
-    ]
-  },
-  "book-06-l15": {
-    "printStart": 67,
-    "printEnd": 73,
-    "pdfStart": 72,
-    "pdfEnd": 78,
-    "illustrations": [
-      "1943—1945年的欧洲、北非战场示意图",
-      "1943-1945年的欧洲、北非战场示意图",
-      "第二次世界大战期间的亚洲太平洋战场示意图"
-    ]
-  },
-  "book-06-l16": {
-    "printStart": 74,
-    "printEnd": 78,
-    "pdfStart": 79,
-    "pdfEnd": 83,
-    "illustrations": [
-      "四国分区占领德国示意图"
-    ]
-  },
-  "book-06-l17": {
-    "printStart": 79,
-    "printEnd": 82,
-    "pdfStart": 84,
-    "pdfEnd": 87,
-    "illustrations": [
-      "欧洲共同体成员国示意图"
-    ]
-  },
-  "book-06-l18": {
-    "printStart": 83,
-    "printEnd": 86,
-    "pdfStart": 88,
-    "pdfEnd": 91,
-    "illustrations": []
-  },
-  "book-06-l19": {
-    "printStart": 87,
-    "printEnd": 91,
-    "pdfStart": 92,
-    "pdfEnd": 96,
-    "illustrations": [
-      "第二次世界大战前的非洲地图"
-    ]
-  },
-  "book-06-l20": {
-    "printStart": 92,
-    "printEnd": 96,
-    "pdfStart": 97,
-    "pdfEnd": 101,
-    "illustrations": []
-  },
-  "book-06-l21": {
-    "printStart": 97,
-    "printEnd": 101,
-    "pdfStart": 102,
-    "pdfEnd": 106,
-    "illustrations": []
-  },
-  "book-06-l22": {
-    "printStart": 102,
-    "printEnd": 106,
-    "pdfStart": 107,
-    "pdfEnd": 111,
-    "illustrations": []
-  },
-  "book-06-l23": {
-    "printStart": 107,
-    "printEnd": 108,
-    "pdfStart": 112,
-    "pdfEnd": 113,
-    "illustrations": []
-  },
-  "book-07-l01": {
-    "printStart": 2,
-    "printEnd": 8,
-    "pdfStart": 9,
-    "pdfEnd": 15,
-    "illustrations": [
-      "元谋人门齿化石",
-      "中国新石器时代文化遗存分布图",
-      "殷墟出土刻有文字的龟甲正反面",
-      "红山文化牛河梁遗址的祭坛、积石冢",
-      "山西襄汾陶寺遗址墓地部分及2001号大墓出土时全景"
-    ]
-  },
-  "book-07-l02": {
-    "printStart": 9,
-    "printEnd": 14,
-    "pdfStart": 16,
-    "pdfEnd": 21,
-    "illustrations": [
-      "春秋时期青铜戈",
-      "战国形势图",
-      "孔子（公元前551—前479）",
-      "春秋列国形势图"
-    ]
-  },
-  "book-07-l03": {
-    "printStart": 15,
-    "printEnd": 20,
-    "pdfStart": 22,
-    "pdfEnd": 27,
-    "illustrations": [
-      "秦朝形势图",
-      "《 吕氏春秋》书影",
-      "秦始皇帝陵",
-      "湖北云梦睡虎地秦墓",
-      "陈胜、吴广起义示意图",
-      "楚汉战争示意图"
-    ]
-  },
-  "book-07-l04": {
-    "printStart": 21,
-    "printEnd": 27,
-    "pdfStart": 28,
-    "pdfEnd": 34,
-    "illustrations": [
-      "西汉形势图",
-      "西汉驷马安车",
-      "汉武帝（公元前156—前87）",
-      "《 九章算术》书影"
-    ]
-  },
-  "book-07-l05": {
-    "printStart": 28,
-    "printEnd": 33,
-    "pdfStart": 35,
-    "pdfEnd": 40,
-    "illustrations": [
-      "东晋十六国形势图",
-      "四川成都武侯祠",
-      "三国鼎立形势图（262年）",
-      "西晋颁给内迁少数民族酋长的",
-      "鲜卑旧墟石室嘎仙洞祝文"
-    ]
-  },
-  "book-07-l06": {
-    "printStart": 34,
-    "printEnd": 39,
-    "pdfStart": 41,
-    "pdfEnd": 46,
-    "illustrations": [
-      "大运河今貌",
-      "唐太宗（598—649）",
-      "敦煌莫高窟壁画唐朝牛耕图中的",
-      "交河故城",
-      "《 职贡图》"
-    ]
-  },
-  "book-07-l07": {
-    "printStart": 40,
-    "printEnd": 44,
-    "pdfStart": 47,
-    "pdfEnd": 51,
-    "illustrations": [
-      "唐三彩文官俑",
-      "西安大雁塔唐朝进士题名帖",
-      "《 大唐六典》书影",
-      "唐朝三省位置图",
-      "唐朝怀集庸调银饼"
-    ]
-  },
-  "book-07-l08": {
-    "printStart": 45,
-    "printEnd": 51,
-    "pdfStart": 52,
-    "pdfEnd": 58,
-    "illustrations": [
-      "唐朝对外主要交通路线示意图",
-      "白马寺",
-      "顾恺之《洛神赋图》（摹本）",
-      "唐招提寺"
-    ]
-  },
-  "book-07-l09": {
-    "printStart": 52,
-    "printEnd": 57,
-    "pdfStart": 59,
-    "pdfEnd": 64,
-    "illustrations": [
-      "《 雪夜访普图》",
-      "王安石（1021—1086）",
-      "岳飞（1103—1142）"
-    ]
-  },
-  "book-07-l10": {
-    "printStart": 58,
-    "printEnd": 63,
-    "pdfStart": 65,
-    "pdfEnd": 70,
-    "illustrations": [
-      "《 契丹人引马图》",
-      "西夏王陵",
-      "元朝形势图（1330年）",
-      "金、元、明北京城址变迁图",
-      "萨班灵骨塔遗址"
-    ]
-  },
-  "book-07-l11": {
-    "printStart": 64,
-    "printEnd": 69,
-    "pdfStart": 71,
-    "pdfEnd": 76,
-    "illustrations": [
-      "《夫妻对坐宴饮图》",
-      "宋朝五大名窑的瓷器",
-      "元朝青花瓷",
-      "元朝纸币",
-      "张择端《清明上河图》（局部）"
-    ]
-  },
-  "book-07-l12": {
-    "printStart": 70,
-    "printEnd": 76,
-    "pdfStart": 77,
-    "pdfEnd": 83,
-    "illustrations": [
-      "石刻朱熹（1130—1200）自画像",
-      "元朝杂剧演出壁画",
-      "白鹿洞书院",
-      "朱熹《四书章句集注》书影",
-      "西夏文佛经"
-    ]
-  },
-  "book-07-l13": {
-    "printStart": 77,
-    "printEnd": 81,
-    "pdfStart": 84,
-    "pdfEnd": 88,
-    "illustrations": [
-      "明太祖（1328—1398）",
-      "郑和航海路线图",
-      "戚继光（1528—1588）",
-      "明朝形势图（1433年）"
-    ]
-  },
-  "book-07-l14": {
-    "printStart": 82,
-    "printEnd": 87,
-    "pdfStart": 89,
-    "pdfEnd": 94,
-    "illustrations": [
-      "记载康熙帝御门",
-      "康熙帝（1654—1722）",
-      "雍正帝批阅过的奏折",
-      "郑成功（1624—1662）",
-      "乾隆帝颁发给西藏地方政府的"
-    ]
-  },
-  "book-07-l15": {
-    "printStart": 88,
-    "printEnd": 95,
-    "pdfStart": 95,
-    "pdfEnd": 102,
-    "illustrations": [
-      "《 盛世滋生图》（局部）",
-      "清光绪刊本《红楼梦图咏》",
-      "利玛窦在中国刊印的世界地图《坤舆万国全图》（摹本）",
-      "清朝前期玉米、甘薯推广种植图"
-    ]
-  },
-  "book-07-l16": {
-    "printStart": 96,
-    "printEnd": 101,
-    "pdfStart": 103,
-    "pdfEnd": 108,
-    "illustrations": [
-      "英国走私鸦片的飞剪船",
-      "中国水师与英国海军在穿鼻洋面上激战的画面",
-      "中英《北京条约》签字页"
-    ]
-  },
-  "book-07-l17": {
-    "printStart": 102,
-    "printEnd": 108,
-    "pdfStart": 109,
-    "pdfEnd": 115,
-    "illustrations": [
-      "太平天国运动形势图",
-      "《马关条约》谈判场景",
-      "19世纪末帝国主义列强在华划分势力范围示意图",
-      "金田起义浮雕",
-      "外国人当时画的太平军在九江湖"
-    ]
-  },
-  "book-07-l18": {
-    "printStart": 109,
-    "printEnd": 115,
-    "pdfStart": 116,
-    "pdfEnd": 122,
-    "illustrations": [
-      "《 新学伪经考》《孔子改制考》书影",
-      "康有为、梁启超的合照",
-      "罗荣光（1833—1900）",
-      "八国联军统帅瓦德西在紫禁城前"
-    ]
-  },
-  "book-07-l19": {
-    "printStart": 116,
-    "printEnd": 120,
-    "pdfStart": 123,
-    "pdfEnd": 127,
-    "illustrations": [
-      "辛亥革命形势图",
-      "《 革命军》书影",
-      "秋瑾（1875—1907）",
-      "袁世凯就任临时大总统后与北洋将领合影"
-    ]
-  },
-  "book-07-l20": {
-    "printStart": 121,
-    "printEnd": 127,
-    "pdfStart": 128,
-    "pdfEnd": 134,
-    "illustrations": [
-      "北洋军阀统治时期百姓为躲避兵灾四",
-      "由袁世凯签字的“中日民四条约”",
-      "第一次世界大战时期在欧洲的华工",
-      "荣氏兄弟创办的福新面粉公司",
-      "《 青年杂志》第1卷第1号"
-    ]
-  },
-  "book-07-l21": {
-    "printStart": 128,
-    "printEnd": 133,
-    "pdfStart": 135,
-    "pdfEnd": 140,
-    "illustrations": [
-      "国民革命军北伐路线示意图",
-      "北京学生在天安门前游行示威",
-      "《 共产党宣言》一书的封面",
-      "中国国民党第一次全国代表大会会场"
-    ]
-  },
-  "book-07-l22": {
-    "printStart": 134,
-    "printEnd": 140,
-    "pdfStart": 141,
-    "pdfEnd": 147,
-    "illustrations": [
-      "国民政府行政院旧址",
-      "《 南昌起义》（油画）",
-      "八七会议旧址",
-      "《 井冈山会师》（油画）",
-      "革命根据地农民获得的土地"
-    ]
-  },
-  "book-07-l23": {
-    "printStart": 141,
-    "printEnd": 147,
-    "pdfStart": 148,
-    "pdfEnd": 154,
-    "illustrations": [
-      "日本东方会议会场",
-      "日军炮击东北军兵营",
-      "赵一曼（1905—1936）",
-      "东北人民革命军同日军作战",
-      "《 西北文化日报》报道西安事变"
-    ]
-  },
-  "book-07-l24": {
-    "printStart": 148,
-    "printEnd": 155,
-    "pdfStart": 155,
-    "pdfEnd": 162,
-    "illustrations": [
-      "台儿庄战役示意图",
-      "毛泽东（1893—1976）在延安窑洞撰写《论持久战》",
-      "百团大战中的彭德怀（1898—",
-      "左权（1905—1942）",
-      "革命圣地延安"
-    ]
-  },
-  "book-07-l25": {
-    "printStart": 156,
-    "printEnd": 164,
-    "pdfStart": 163,
-    "pdfEnd": 171,
-    "illustrations": [
-      "抗日战争胜利后国内抗形日势战图争胜利后国内形势图",
-      "三大战役示意图",
-      "当时报纸关于接收的报道",
-      "毛泽东和蒋介石在重庆谈判期间",
-      "“ 双十协定”原稿"
-    ]
-  },
-  "book-07-l26": {
-    "printStart": 165,
-    "printEnd": 172,
-    "pdfStart": 172,
-    "pdfEnd": 179,
-    "illustrations": [
-      "毛泽东主席向全世界庄严宣告",
-      "出席中国人民政治协商会议第一",
-      "分到土地的农民",
-      "中国人民志愿军跨过鸭绿江",
-      "中国政府代表在日内瓦会议上"
-    ]
-  },
-  "book-07-l27": {
-    "printStart": 173,
-    "printEnd": 180,
-    "pdfStart": 180,
-    "pdfEnd": 187,
-    "illustrations": [
-      "中共八大会场",
-      "1971年10月周恩来在北京东方红石油化工总厂视察",
-      "雷锋（1940—1962）",
-      "邓稼先（1924—1986）",
-      "王进喜日记"
-    ]
-  },
-  "book-07-l28": {
-    "printStart": 181,
-    "printEnd": 187,
-    "pdfStart": 188,
-    "pdfEnd": 194,
-    "illustrations": [
-      "《 光明日报》发表《实践是检验",
-      "中共十一届三中全会会场",
-      "邓小平在刘少奇追悼会上致悼词",
-      "习近平、马英九历史性握手"
-    ]
-  },
-  "book-07-l29": {
-    "printStart": 188,
-    "printEnd": 196,
-    "pdfStart": 195,
-    "pdfEnd": 203,
-    "illustrations": [
-      "“ 复兴号”与“和谐号”相会的",
-      "邓小平",
-      "江泽民",
-      "胡锦涛",
-      "习近平"
-    ]
-  },
-  "book-07-activity-01": {
-    "printStart": 197,
-    "printEnd": 200,
-    "pdfStart": 204,
-    "pdfEnd": 207,
-    "illustrations": []
-  },
-  "book-08-l01": {
-    "printStart": 2,
-    "printEnd": 7,
-    "pdfStart": 9,
-    "pdfEnd": 14,
-    "illustrations": [
-      "阿尔及利亚塔西利－恩－阿耶洞穴壁画",
-      "古代主要文明示意图①",
-      "恰塔尔·休于遗址"
-    ]
-  },
-  "book-08-l02": {
-    "printStart": 8,
-    "printEnd": 13,
-    "pdfStart": 15,
-    "pdfEnd": 20,
-    "illustrations": [
-      "亚历山大在伊苏斯（绘画作品）",
-      "波斯浮雕",
-      "2世纪初的罗马帝国",
-      "古希腊人在地中海和黑海地区的殖民示意图",
-      "亚历山大帝国形势图"
-    ]
-  },
-  "book-08-l03": {
-    "printStart": 15,
-    "printEnd": 21,
-    "pdfStart": 22,
-    "pdfEnd": 28,
-    "illustrations": [
-      "西欧封建庄园示意图",
-      "罗马人与日耳曼人",
-      "耕种的农民（绘画作品）",
-      "俄国在欧洲和亚洲的领土扩张（至18世纪初）"
-    ]
-  },
-  "book-08-l04": {
-    "printStart": 22,
-    "printEnd": 26,
-    "pdfStart": 29,
-    "pdfEnd": 33,
-    "illustrations": [
-      "阿拉伯人商业活动示意图",
-      "《 一千零一夜》中文版书影",
-      "15—16世纪的奥斯曼帝国",
-      "13世纪初德里苏丹国疆域图",
-      "日本武士（绘画作品）"
-    ]
-  },
-  "book-08-l05": {
-    "printStart": 27,
-    "printEnd": 33,
-    "pdfStart": 34,
-    "pdfEnd": 40,
-    "illustrations": [
-      "美洲文明分布示意图",
-      "玛雅波南帕克神庙壁画",
-      "沙漠商队（绘画作品）",
-      "古代非洲的国家",
-      "马里国王曼萨·穆萨（绘画作品）"
-    ]
-  },
-  "book-08-l06": {
-    "printStart": 34,
-    "printEnd": 38,
-    "pdfStart": 41,
-    "pdfEnd": 45,
-    "illustrations": [
-      "14世纪的星盘",
-      "“ 马修号”复原船（模型）",
-      "其他航路的开辟示意图",
-      "新航路开辟示意图",
-      "13世纪末14世纪初的新型航海图"
-    ]
-  },
-  "book-08-l07": {
-    "printStart": 39,
-    "printEnd": 43,
-    "pdfStart": 46,
-    "pdfEnd": 50,
-    "illustrations": [
-      "教皇子午线示意图",
-      "三角贸易示意图",
-      "马尼拉大帆船"
-    ]
-  },
-  "book-08-l08": {
-    "printStart": 45,
-    "printEnd": 49,
-    "pdfStart": 52,
-    "pdfEnd": 56,
-    "illustrations": [
-      "15世纪的佛罗伦萨（绘画作品）",
-      "马丁·路德与神圣罗马帝国皇帝",
-      "哥白尼（1473—1543）（绘画作品）",
-      "伏尔泰（1694—1778）（绘画作品）"
-    ]
-  },
-  "book-08-l09": {
-    "printStart": 50,
-    "printEnd": 55,
-    "pdfStart": 57,
-    "pdfEnd": 62,
-    "illustrations": [
-      "马斯顿荒原战役（绘画作品）",
-      "英军向华盛顿投降（绘画作品） 统",
-      "英国议会（绘画作品）"
-    ]
-  },
-  "book-08-l10": {
-    "printStart": 57,
-    "printEnd": 61,
-    "pdfStart": 64,
-    "pdfEnd": 68,
-    "illustrations": [
-      "工业社会中的妇女从事文书工作的场景",
-      "珍妮纺纱机",
-      "贝尔试用电话",
-      "英国就业人口结构的变化"
-    ]
-  },
-  "book-08-l11": {
-    "printStart": 62,
-    "printEnd": 67,
-    "pdfStart": 69,
-    "pdfEnd": 74,
-    "illustrations": [
-      "统治者派兵镇压西里西亚织工起义",
-      "在英国煤矿中工作的童工（绘画作品）",
-      "宪章运动（绘画作品）",
-      "“ 新和谐公社”蓝图"
-    ]
-  },
-  "book-08-l12": {
-    "printStart": 69,
-    "printEnd": 75,
-    "pdfStart": 76,
-    "pdfEnd": 82,
-    "illustrations": [
-      "18世纪秘鲁金银矿的作业场面",
-      "英国殖民者在印度作威作福",
-      "列强在亚洲的殖民地和势力范围（19世纪末20世纪初）",
-      "英国殖民者在非洲的野心",
-      "列强瓜分非洲"
-    ]
-  },
-  "book-08-l13": {
-    "printStart": 76,
-    "printEnd": 80,
-    "pdfStart": 83,
-    "pdfEnd": 87,
-    "illustrations": [
-      "海地独立斗争（绘画作品）",
-      "“ 大棒政策”（绘画作品）",
-      "独立后的拉丁美洲",
-      "提拉克（1856—1920）",
-      "孟尼利克二世在阿杜瓦战役中"
-    ]
-  },
-  "book-08-l14": {
-    "printStart": 82,
-    "printEnd": 88,
-    "pdfStart": 89,
-    "pdfEnd": 95,
-    "illustrations": [
-      "第一次世界大战后欧洲和中东领土变迁示意图",
-      "美西战争中的海战（绘画作品）",
-      "普林西普被捕",
-      "一战墓地",
-      "一战中的华工在英国军官带领下去前线挖战壕"
-    ]
-  },
-  "book-08-l15": {
-    "printStart": 89,
-    "printEnd": 94,
-    "pdfStart": 96,
-    "pdfEnd": 101,
-    "illustrations": [
-      "列宁回到彼得格勒（绘画作品）",
-      "列宁（1870—1924）",
-      "十月革命中革命武装攻占冬宫（绘画作品）",
-      "帝国主义武装干涉和苏俄内战形势图（1918—1922年）",
-      "斯大林格勒拖拉机厂"
-    ]
-  },
-  "book-08-l16": {
-    "printStart": 95,
-    "printEnd": 99,
-    "pdfStart": 102,
-    "pdfEnd": 106,
-    "illustrations": [
-      "阿富汗喀布尔的巴拉·希萨尔城",
-      "甘地和泰戈尔",
-      "意大利侵略埃塞俄比亚（绘画作品）",
-      "卡德纳斯（右一）"
-    ]
-  },
-  "book-08-l17": {
-    "printStart": 100,
-    "printEnd": 106,
-    "pdfStart": 107,
-    "pdfEnd": 113,
-    "illustrations": [
-      "第二次世界大战期间的亚太战场示意图",
-      "“ 黑色星期四”的华尔街",
-      "董必武在《联合国宪章》上签字"
-    ]
-  },
-  "book-08-l18": {
-    "printStart": 108,
-    "printEnd": 113,
-    "pdfStart": 115,
-    "pdfEnd": 120,
-    "illustrations": [
-      "美、苏、英、法分区占领德国和柏林示意图",
-      "第二次世界大战后波兰领土变迁示意图",
-      "“ 北约”与“华约”对峙示意图",
-      "古巴导弹危机",
-      "第16届不结盟运动峰"
-    ]
-  },
-  "book-08-l19": {
-    "printStart": 114,
-    "printEnd": 119,
-    "pdfStart": 121,
-    "pdfEnd": 126,
-    "illustrations": [
-      "美国民众欢庆结束定量配给制度",
-      "个人计算机"
-    ]
-  },
-  "book-08-l20": {
-    "printStart": 120,
-    "printEnd": 125,
-    "pdfStart": 127,
-    "pdfEnd": 132,
-    "illustrations": [
-      "第二次世界大战后社会主义阵营示意图",
-      "即将发射的苏联火箭",
-      "中国第一颗原子弹爆炸"
-    ]
-  },
-  "book-08-l21": {
-    "printStart": 126,
-    "printEnd": 131,
-    "pdfStart": 133,
-    "pdfEnd": 138,
-    "illustrations": [
-      "被殖民当局抓到拘留营里的所谓“嫌疑犯”",
-      "纳赛尔",
-      "阿尔及利亚人民庆祝国家独立",
-      "加纳独立纪念拱门",
-      "吉隆坡街道"
-    ]
-  },
-  "book-08-l22": {
-    "printStart": 133,
-    "printEnd": 137,
-    "pdfStart": 140,
-    "pdfEnd": 144,
-    "illustrations": [
-      "欧盟成员国示意图",
-      "2016年二十国集团领导人杭州峰会",
-      "“ 9·11”事件中被撞击的纽约世贸中心双",
-      "2011年商务部发布的中国加入世",
-      "“ 一部手机走天下”"
-    ]
-  },
-  "book-08-l23": {
-    "printStart": 138,
-    "printEnd": 142,
-    "pdfStart": 145,
-    "pdfEnd": 149,
-    "illustrations": [
-      "2012年里约热内卢可持续发展会",
-      "2017年在中国厦门召开的金砖国",
-      "“ 一带一路”宣传画",
-      "亚洲文明对话大会的徽标"
-    ]
-  },
-  "book-08-activity-01": {
-    "printStart": 143,
-    "printEnd": 145,
-    "pdfStart": 150,
-    "pdfEnd": 152,
-    "illustrations": []
-  },
-  "book-09-l01": {
-    "printStart": 2,
-    "printEnd": 7,
-    "pdfStart": 7,
-    "pdfEnd": 12,
-    "illustrations": [
-      "秦咸阳宫一号宫殿建筑复原图",
-      "大盂鼎",
-      "养心殿西暖阁",
-      "唐朝沙州节度使张承奉致都僧统"
-    ]
-  },
-  "book-09-l02": {
-    "printStart": 8,
-    "printEnd": 13,
-    "pdfStart": 13,
-    "pdfEnd": 18,
-    "illustrations": [
-      "绘有重装步兵的古希腊陶壶",
-      "罗马公民登记",
-      "查理大帝（742—814）铜雕像"
-    ]
-  },
-  "book-09-l03": {
-    "printStart": 14,
-    "printEnd": 21,
-    "pdfStart": 19,
-    "pdfEnd": 26,
-    "illustrations": [
-      "国民党成立地点—北京湖广会馆",
-      "1913年孙中山在上海举行会议决定发动二次革命",
-      "大反攻前夕的19个抗日根据地",
-      "中国人民政治协商会议第十三届全国委员会第一次会议开幕式"
-    ]
-  },
-  "book-09-l04": {
-    "printStart": 22,
-    "printEnd": 28,
-    "pdfStart": 27,
-    "pdfEnd": 33,
-    "illustrations": [
-      "北魏孝文帝拓跋宏（467—499）",
-      "王安石（1021—1086）",
-      "张居正（1525—1582）",
-      "康有为（1858—1927）",
-      "梁启超（1873—1929）"
-    ]
-  },
-  "book-09-l05": {
-    "printStart": 30,
-    "printEnd": 34,
-    "pdfStart": 35,
-    "pdfEnd": 39,
-    "illustrations": [
-      "内蒙古和林格尔东汉墓壁画中的举孝",
-      "江苏连云港尹湾汉墓木牍《集簿》",
-      "进士题名碑"
-    ]
-  },
-  "book-09-l06": {
-    "printStart": 35,
-    "printEnd": 38,
-    "pdfStart": 40,
-    "pdfEnd": 43,
-    "illustrations": [
-      "《 关于建立常任文官制度的报告》"
-    ]
-  },
-  "book-09-l07": {
-    "printStart": 39,
-    "printEnd": 43,
-    "pdfStart": 44,
-    "pdfEnd": 48,
-    "illustrations": [
-      "《 学部官报》书影",
-      "1907年绘制的《两江师范学堂全图》",
-      "国民政府考试院旧址"
-    ]
-  },
-  "book-09-l08": {
-    "printStart": 45,
-    "printEnd": 49,
-    "pdfStart": 50,
-    "pdfEnd": 54,
-    "illustrations": [
-      "《 孟子圣迹图·扩充仁心》",
-      "张家山汉简《二年律令》",
-      "《 唐律疏议》书影"
-    ]
-  },
-  "book-09-l09": {
-    "printStart": 50,
-    "printEnd": 54,
-    "pdfStart": 55,
-    "pdfEnd": 59,
-    "illustrations": [
-      "铭文摹本",
-      "《 十二铜表法》在罗马街头颁布",
-      "《 大宪章》原件",
-      "中古时期的婚礼",
-      "宗教法庭"
-    ]
-  },
-  "book-09-l10": {
-    "printStart": 55,
-    "printEnd": 61,
-    "pdfStart": 60,
-    "pdfEnd": 66,
-    "illustrations": [
-      "中国人民政治协商会议第一届全体会",
-      "宪法宣誓誓词",
-      "全国劳动模范奖章",
-      "杨善洲（1927—2010）"
-    ]
-  },
-  "book-09-l11": {
-    "printStart": 62,
-    "printEnd": 68,
-    "pdfStart": 67,
-    "pdfEnd": 73,
-    "illustrations": [
-      "唐朝《礼宾图》壁画",
-      "《 燕然山铭》石刻",
-      "“ 汉委（倭）奴国王”金印及印文",
-      "井真成墓志拓片",
-      "明朝长城与九边重镇示意图"
-    ]
-  },
-  "book-09-l12": {
-    "printStart": 69,
-    "printEnd": 74,
-    "pdfStart": 74,
-    "pdfEnd": 79,
-    "illustrations": [
-      "《 非战公约》在巴黎签署的场景",
-      "贞德（1412—1431）",
-      "亨利八世（1491—1547）",
-      "凡尔赛宫",
-      "格劳秀斯（1583—1645）"
-    ]
-  },
-  "book-09-l13": {
-    "printStart": 75,
-    "printEnd": 79,
-    "pdfStart": 80,
-    "pdfEnd": 84,
-    "illustrations": [
-      "民族区域自治示意图",
-      "《 中华人民共和国民族区域自",
-      "新疆的风力发电机组",
-      "西藏墨脱公路"
-    ]
-  },
-  "book-09-l14": {
-    "printStart": 80,
-    "printEnd": 86,
-    "pdfStart": 85,
-    "pdfEnd": 91,
-    "illustrations": [
-      "毛泽东与斯大林",
-      "周恩来迎接尼克松",
-      "与中国建交国家数量增长情况"
-    ]
-  },
-  "book-09-l15": {
-    "printStart": 87,
-    "printEnd": 92,
-    "pdfStart": 92,
-    "pdfEnd": 97,
-    "illustrations": [
-      "秦朝统一货币示意图",
-      "春秋时期晋国布币",
-      "西汉“五铢”铜钱范",
-      "中国人民银行大楼",
-      "第二套至第五套人民币1元纸币图案"
-    ]
-  },
-  "book-09-l16": {
-    "printStart": 93,
-    "printEnd": 98,
-    "pdfStart": 98,
-    "pdfEnd": 103,
-    "illustrations": [
-      "元朝纳粮彩绘壁画",
-      "睡虎地秦墓竹简《徭律》",
-      "中华人民共和国海关总署大楼"
-    ]
-  },
-  "book-09-l17": {
-    "printStart": 99,
-    "printEnd": 104,
-    "pdfStart": 104,
-    "pdfEnd": 109,
-    "illustrations": [
-      "南京玄武湖黄册库示意图",
-      "元朝亦集乃路户籍文书",
-      "明嘉靖严州府遂安县黄册原本",
-      "明洪武河南卫辉府汲县迁民碑",
-      "东汉彩绘木鸠杖"
-    ]
-  },
-  "book-09-l18": {
-    "printStart": 105,
-    "printEnd": 109,
-    "pdfStart": 110,
-    "pdfEnd": 114,
-    "illustrations": [
-      "教士主持解除婚姻的场面",
-      "罗斯福签署《社会保障法》",
-      "广西的易地扶贫搬迁安置点"
-    ]
-  },
-  "book-09-activity-01": {
-    "printStart": 110,
-    "printEnd": 112,
-    "pdfStart": 115,
-    "pdfEnd": 117,
-    "illustrations": []
-  },
-  "book-10-l01": {
-    "printStart": 2,
-    "printEnd": 7,
-    "pdfStart": 7,
-    "pdfEnd": 12,
-    "illustrations": [
-      "两河流域乌尔王陵镶嵌画（局部）",
-      "古埃及墓葬壁画残片",
-      "古希腊陶瓶",
-      "赶集的古罗马农民",
-      "东汉牛耕图画像石拓片"
-    ]
-  },
-  "book-10-l02": {
-    "printStart": 8,
-    "printEnd": 12,
-    "pdfStart": 13,
-    "pdfEnd": 17,
-    "illustrations": [
-      "早期英属北美殖民地农作物分布图",
-      "《 本草纲目》中所附葡萄和苜蓿图",
-      "英国人于16世纪绘制的马铃薯图",
-      "16世纪中叶德国学者绘制的番",
-      "荷兰画家梵高1885年创作的油画《吃马铃薯的人》"
-    ]
-  },
-  "book-10-l03": {
-    "printStart": 13,
-    "printEnd": 18,
-    "pdfStart": 18,
-    "pdfEnd": 23,
-    "illustrations": [
-      "蔬菜温室大棚",
-      "铧式犁",
-      "“ 杂交水稻之父”袁隆平在田间",
-      "现代化养鸡场",
-      "现代粮仓"
-    ]
-  },
-  "book-10-l04": {
-    "printStart": 19,
-    "printEnd": 24,
-    "pdfStart": 24,
-    "pdfEnd": 29,
-    "illustrations": [
-      "战国铁犁铧",
-      "四川成都老官山汉墓出土的",
-      "水排复原模型",
-      "河姆渡遗址出土的石制农具",
-      "蜀锦提花机模型"
-    ]
-  },
-  "book-10-l05": {
-    "printStart": 25,
-    "printEnd": 29,
-    "pdfStart": 30,
-    "pdfEnd": 34,
-    "illustrations": [
-      "用来锻造大型锻件的蒸汽锤",
-      "工业革命期间的纺织工厂车间",
-      "英国伦敦哥伦比亚路市场",
-      "芝加哥工人大罢工"
-    ]
-  },
-  "book-10-l06": {
-    "printStart": 30,
-    "printEnd": 35,
-    "pdfStart": 35,
-    "pdfEnd": 40,
-    "illustrations": [
-      "第55颗北斗导航卫星发射时的场景",
-      "世界第一台电子计算机“埃尼阿克”",
-      "苏联发射的世界上第一颗人造",
-      "无人车间",
-      "“ 奋斗者号”载人潜水器"
-    ]
-  },
-  "book-10-l07": {
-    "printStart": 36,
-    "printEnd": 41,
-    "pdfStart": 41,
-    "pdfEnd": 46,
-    "illustrations": [
-      "《 清明上河图》（局部）",
-      "“ 南海1号”沉船上的瓷碗",
-      "石染典买马契"
-    ]
-  },
-  "book-10-l08": {
-    "printStart": 42,
-    "printEnd": 47,
-    "pdfStart": 47,
-    "pdfEnd": 52,
-    "illustrations": [
-      "1914年主要资本主义国家资本输出示意图",
-      "繁忙的阿姆斯特丹港口",
-      "1914年主要帝国主义国家资本输出示意图"
-    ]
-  },
-  "book-10-l09": {
-    "printStart": 48,
-    "printEnd": 55,
-    "pdfStart": 53,
-    "pdfEnd": 60,
-    "illustrations": [
-      "中国政府采购网主页",
-      "广交会展馆",
-      "位于日内瓦的世界贸易组织总部大楼",
-      "1987年在珠海出现的中国大陆"
-    ]
-  },
-  "book-10-l10": {
-    "printStart": 56,
-    "printEnd": 62,
-    "pdfStart": 61,
-    "pdfEnd": 67,
-    "illustrations": [
-      "清朝《武昌汉口鸟瞰图》",
-      "古代两河流域城市平面图",
-      "古罗马的地下排水道",
-      "古罗马住宅复原图",
-      "古罗马高层住宅模型"
-    ]
-  },
-  "book-10-l11": {
-    "printStart": 63,
-    "printEnd": 68,
-    "pdfStart": 68,
-    "pdfEnd": 73,
-    "illustrations": [
-      "美国摩尔购物中心",
-      "北京城市景观",
-      "清末上海街道的煤气路灯",
-      "19世纪中叶烟囱林立"
-    ]
-  },
-  "book-10-l12": {
-    "printStart": 69,
-    "printEnd": 74,
-    "pdfStart": 74,
-    "pdfEnd": 79,
-    "illustrations": [
-      "南宋海上贸易路线示意图",
-      "约公元前3500年两河流域的双轮车",
-      "约公元前2500年的埃及海船",
-      "荷兰阿姆斯特丹运河城区",
-      "磁罗盘24位图"
-    ]
-  },
-  "book-10-l13": {
-    "printStart": 75,
-    "printEnd": 81,
-    "pdfStart": 80,
-    "pdfEnd": 86,
-    "illustrations": [
-      "英法海底隧道示意图",
-      "港珠澳大桥",
-      "通行之初的科隆—波恩高速公路",
-      "1988—2020年中国高速公路里程",
-      "“ 东风号”远洋货轮"
-    ]
-  },
-  "book-10-l14": {
-    "printStart": 82,
-    "printEnd": 87,
-    "pdfStart": 87,
-    "pdfEnd": 92,
-    "illustrations": [
-      "《 温疫论》书影",
-      "15世纪关于黑死病的木刻版画",
-      "葛洪（283—343）",
-      "明仿宋针灸铜人",
-      "李时珍（约1518—1593）"
-    ]
-  },
-  "book-10-l15": {
-    "printStart": 88,
-    "printEnd": 92,
-    "pdfStart": 93,
-    "pdfEnd": 97,
-    "illustrations": [
-      "深圳市的医护人员为儿童注射疫苗",
-      "1941年毛泽东为中国医科",
-      "社区卫生服务机构为儿童做健康检查",
-      "乡村医生在为农民诊断病情",
-      "中国援非医疗队在马拉维为病人检查"
-    ]
-  },
-  "book-10-activity-01": {
-    "printStart": 93,
-    "printEnd": 95,
-    "pdfStart": 98,
-    "pdfEnd": 100,
-    "illustrations": []
-  },
-  "book-11-l01": {
-    "printStart": 2,
-    "printEnd": 7,
-    "pdfStart": 7,
-    "pdfEnd": 12,
-    "illustrations": [
-      "社稷坛",
-      "四羊方尊",
-      "孔子（公元前551—前479）",
-      "贵州修文阳明洞",
-      "孟子（约公元前372—前289）"
-    ]
-  },
-  "book-11-l02": {
-    "printStart": 8,
-    "printEnd": 14,
-    "pdfStart": 13,
-    "pdfEnd": 19,
-    "illustrations": [
-      "《 诗经》书影",
-      "云冈石窟露天大佛",
-      "江南机器制造总局翻译馆",
-      "瑞典首都的中国宫"
-    ]
-  },
-  "book-11-l03": {
-    "printStart": 15,
-    "printEnd": 20,
-    "pdfStart": 20,
-    "pdfEnd": 25,
-    "illustrations": [
-      "用楔形文字书写的信件",
-      "楔形文字的变化",
-      "那尔迈调色板",
-      "伊本·西那诞辰1000周年的纪",
-      "卡尔纳克神庙多柱式大厅想象图"
-    ]
-  },
-  "book-11-l04": {
-    "printStart": 21,
-    "printEnd": 25,
-    "pdfStart": 26,
-    "pdfEnd": 30,
-    "illustrations": [
-      "柏拉图（左边站立者）与学生讨",
-      "亚里士多德",
-      "托马斯·阿奎那（ 约1225—1274）",
-      "《 罗兰之歌》中的插画",
-      "《 罗马民法大全》中的一页"
-    ]
-  },
-  "book-11-l05": {
-    "printStart": 26,
-    "printEnd": 33,
-    "pdfStart": 31,
-    "pdfEnd": 38,
-    "illustrations": [
-      "美洲印第安美文洲明印分第布安图文明分布图",
-      "印章文字",
-      "吴哥窟",
-      "紫式部（约978—约1016）像",
-      "玛雅文字"
-    ]
-  },
-  "book-11-l06": {
-    "printStart": 34,
-    "printEnd": 37,
-    "pdfStart": 39,
-    "pdfEnd": 42,
-    "illustrations": [
-      "埃及雕刻中的赫梯战车和士兵",
-      "大流士一世与他的敌人",
-      "贵霜帝国时期的钱币"
-    ]
-  },
-  "book-11-l07": {
-    "printStart": 38,
-    "printEnd": 42,
-    "pdfStart": 43,
-    "pdfEnd": 47,
-    "illustrations": [
-      "美国新墨西哥州一个保留区内的印第",
-      "集聚在船上的华工",
-      "修建中央太平洋铁路的华工",
-      "澳大利亚悉尼的唐人街"
-    ]
-  },
-  "book-11-l08": {
-    "printStart": 43,
-    "printEnd": 48,
-    "pdfStart": 48,
-    "pdfEnd": 53,
-    "illustrations": [
-      "表现跨国公司雇员在全球流动特",
-      "中华人民共和国外国人永久居留身份证",
-      "“ 硅谷”",
-      "1960—1990年美国总人口增长中移民的比例",
-      "福德祠"
-    ]
-  },
-  "book-11-l09": {
-    "printStart": 49,
-    "printEnd": 54,
-    "pdfStart": 54,
-    "pdfEnd": 59,
-    "illustrations": [
-      "丝绸之路路线示意图",
-      "唐朝胡商牵骆驼俑",
-      "绘有身着丝绸妇女形象",
-      "甘肃敦煌莫高窟323窟的初唐壁",
-      "波斯人模仿明朝青花瓷制"
-    ]
-  },
-  "book-11-l10": {
-    "printStart": 55,
-    "printEnd": 60,
-    "pdfStart": 60,
-    "pdfEnd": 65,
-    "illustrations": [
-      "油–醋瓶",
-      "荷兰东印度公司的股票",
-      "荷兰殖民扩张示意图（15世纪末—17世纪）",
-      "《在安托尼妈妈的旅店》（油画）",
-      "法国设计师设计的女装"
-    ]
-  },
-  "book-11-l11": {
-    "printStart": 61,
-    "printEnd": 66,
-    "pdfStart": 66,
-    "pdfEnd": 71,
-    "illustrations": [
-      "蒙古军队西征示意图",
-      "战场上的亚历山大",
-      "公元前275年左右的希腊化世界"
-    ]
-  },
-  "book-11-l12": {
-    "printStart": 67,
-    "printEnd": 72,
-    "pdfStart": 72,
-    "pdfEnd": 77,
-    "illustrations": [
-      "英军指挥官约翰·伯戈因向美军",
-      "生活在巴西的印第安儿童",
-      "十二月党人起义的情景",
-      "《 盛世危言》书影"
-    ]
-  },
-  "book-11-l13": {
-    "printStart": 73,
-    "printEnd": 79,
-    "pdfStart": 78,
-    "pdfEnd": 84,
-    "illustrations": [
-      "在第一次世界大战中为英国作战",
-      "反法战争中的胡志明",
-      "印度国家博物馆",
-      "1988年汉城①奥运会的宣传海报",
-      "塔哈侯赛因（1889—1973）"
-    ]
-  },
-  "book-11-l14": {
-    "printStart": 80,
-    "printEnd": 86,
-    "pdfStart": 85,
-    "pdfEnd": 91,
-    "illustrations": [
-      "北京国子监的琉璃牌坊",
-      "《 白鹿洞书院揭示》",
-      "清华学校招收的第一批学生合影",
-      "发现于山西应县木塔的辽代雕版",
-      "美国国会图书馆"
-    ]
-  },
-  "book-11-l15": {
-    "printStart": 87,
-    "printEnd": 92,
-    "pdfStart": 92,
-    "pdfEnd": 97,
-    "illustrations": [
-      "列入第一批全国重点文物保护单",
-      "北京明清故宫内的养心殿",
-      "1979年列入《世界遗产名录》",
-      "良渚古城遗址",
-      "庞贝古城遗址"
-    ]
-  },
-  "book-11-activity-01": {
-    "printStart": 93,
-    "printEnd": 95,
-    "pdfStart": 98,
-    "pdfEnd": 100,
-    "illustrations": []
-  }
+ "book-01-l01": {
+  "printStart": 2,
+  "printEnd": 7,
+  "pdfStart": 7,
+  "pdfEnd": 12,
+  "illustrations": [
+   "中国境内主要古人类遗址分布图",
+   "北京人头盖骨化石",
+   "北京人牙齿化石",
+   "北京人复原头像",
+   "北京人使用的石器",
+   "北京人狩猎场景想象图",
+   "北京人用火场景想象图",
+   "山顶洞人复原头像",
+   "山顶洞人使用的骨针和装饰品"
+  ]
+ },
+ "book-01-l02": {
+  "printStart": 8,
+  "printEnd": 13,
+  "pdfStart": 13,
+  "pdfEnd": 18,
+  "illustrations": [
+   "玉蟾岩遗址出土的稻谷",
+   "贾湖遗址出土的炭化稻粒、刻符龟甲和骨笛",
+   "东胡林遗址出土的炭化粟和黍",
+   "中国原始农耕时代重要遗址分布图",
+   "仙人洞遗址出土的陶罐",
+   "河姆渡人的干栏式建筑复原图",
+   "河姆渡遗址出土的稻谷",
+   "河姆渡遗址出土的猪纹陶钵",
+   "半坡居民半地穴式圆形房屋复原图",
+   "半坡遗址出土的人面鱼纹彩陶盆",
+   "大汶口遗址出土的白陶鬶",
+   "山东龙山文化遗址出土的黑陶高柄杯",
+   "河姆渡遗址出土的骨耜（课后活动配图）",
+   "良渚遗址出土的玉琮、玉璧和玉钺"
+  ]
+ },
+ "book-01-l03": {
+  "printStart": 14,
+  "printEnd": 18,
+  "pdfStart": 19,
+  "pdfEnd": 23,
+  "illustrations": [
+   "湖南炎陵炎帝陵庙里的炎帝像",
+   "甘肃出土的中国最早的铜刀",
+   "辽宁建平出土的彩陶罐",
+   "甘肃秦安出土的彩陶盆",
+   "河南三门峡出土的彩陶盆",
+   "江苏邳州出土的彩陶盆",
+   "重庆巫山出土的筒形瓶",
+   "山西临汾尧庙",
+   "大禹治水像",
+   "黄帝陵",
+   "陶寺遗址出土的铜铃",
+   "陶寺遗址出土的彩绘龙纹陶盘",
+   "陶寺遗址出土的朱书符号陶壶"
+  ]
+ },
+ "book-01-l04": {
+  "printStart": 20,
+  "printEnd": 24,
+  "pdfStart": 25,
+  "pdfEnd": 29,
+  "illustrations": [
+   "二里头一号宫殿主殿复原图",
+   "二里头遗址出土的镶嵌绿松石的铜牌",
+   "二里头遗址出土的铜鼎",
+   "商代重要城市分布图",
+   "商代铜爵",
+   "戴枷奴隶陶俑",
+   "周初分封诸侯国示意图",
+   "西周分封等级示意图（课后活动配图）"
+  ]
+ },
+ "book-01-l05": {
+  "printStart": 25,
+  "printEnd": 28,
+  "pdfStart": 30,
+  "pdfEnd": 33,
+  "illustrations": [
+   "四羊方尊",
+   "司母戊鼎",
+   "利簋及铭文",
+   "三星堆青铜面具",
+   "刻有文字的甲骨",
+   "甲骨文字形举例",
+   "夏代青铜器对照（课后活动配图）",
+   "商周青铜器对照（课后活动配图）",
+   "周代青铜器（课后活动配图）",
+   "甲骨文字形辨认（课后活动配图）",
+   "西周毛公鼎",
+   "毛公鼎内部铭文图像"
+  ]
+ },
+ "book-01-l06": {
+  "printStart": 29,
+  "printEnd": 32,
+  "pdfStart": 34,
+  "pdfEnd": 37,
+  "illustrations": [
+   "春秋时期的铁农具",
+   "春秋争霸形势图",
+   "春秋护头铜胄",
+   "山东临淄春秋殉马坑",
+   "勾践剑与夫差矛"
+  ]
+ },
+ "book-01-l07": {
+  "printStart": 33,
+  "printEnd": 37,
+  "pdfStart": 38,
+  "pdfEnd": 42,
+  "illustrations": [
+   "战国铜冰鉴",
+   "战国铜壶及水陆攻战图案",
+   "战国形势图",
+   "商鞅铜方量",
+   "都江堰示意图",
+   "李冰石像",
+   "都江堰实景"
+  ]
+ },
+ "book-01-l08": {
+  "printStart": 38,
+  "printEnd": 43,
+  "pdfStart": 43,
+  "pdfEnd": 48,
+  "illustrations": [
+   "老子像",
+   "湖南长沙马王堆汉墓出土帛书《老子》",
+   "《论语》书影",
+   "孔子像",
+   "墨子像",
+   "孟子像",
+   "《韩非子》书影"
+  ]
+ },
+ "book-01-l09": {
+  "printStart": 44,
+  "printEnd": 49,
+  "pdfStart": 49,
+  "pdfEnd": 54,
+  "illustrations": [
+   "秦朝形势图",
+   "秦始皇像",
+   "秦朝政治建制示意图",
+   "六国文字与秦统一小篆对照图",
+   "战国六国旧币与秦半两钱对照图",
+   "秦代铜量与铜权",
+   "灵渠实景",
+   "秦始皇陵的陵冢",
+   "兵马俑一号坑中的军阵",
+   "秦俑"
+  ]
+ },
+ "book-01-l10": {
+  "printStart": 50,
+  "printEnd": 53,
+  "pdfStart": 55,
+  "pdfEnd": 58,
+  "illustrations": [
+   "秦空心砖",
+   "秦代的刑具",
+   "《大泽乡起义》",
+   "秦末农民起义形势图"
+  ]
+ },
+ "book-01-l11": {
+  "printStart": 54,
+  "printEnd": 56,
+  "pdfStart": 59,
+  "pdfEnd": 61,
+  "illustrations": [
+   "汉高祖像",
+   "西汉长安城遗址出土的“汉并天下”瓦当",
+   "汉文帝像"
+  ]
+ },
+ "book-01-l12": {
+  "printStart": 57,
+  "printEnd": 62,
+  "pdfStart": 62,
+  "pdfEnd": 67,
+  "illustrations": [
+   "金缕玉衣",
+   "汉武帝像",
+   "五铢钱",
+   "汉代耧车（模型）",
+   "西汉形势图",
+   "霍去病墓",
+   "秦坑儒谷",
+   "汉代讲经图"
+  ]
+ },
+ "book-01-l13": {
+  "printStart": 63,
+  "printEnd": 66,
+  "pdfStart": 68,
+  "pdfEnd": 71,
+  "illustrations": []
+ },
+ "book-01-l14": {
+  "printStart": 67,
+  "printEnd": 71,
+  "pdfStart": 72,
+  "pdfEnd": 76,
+  "illustrations": [
+   "张骞出使西域路线示意图",
+   "丝绸之路示意图",
+   "汉代海上航路示意图"
+  ]
+ },
+ "book-01-l15": {
+  "printStart": 72,
+  "printEnd": 79,
+  "pdfStart": 77,
+  "pdfEnd": 84,
+  "illustrations": []
+ },
+ "book-01-l16": {
+  "printStart": 80,
+  "printEnd": 84,
+  "pdfStart": 85,
+  "pdfEnd": 89,
+  "illustrations": [
+   "赤壁之战示意图",
+   "三国鼎立形势图"
+  ]
+ },
+ "book-01-l17": {
+  "printStart": 85,
+  "printEnd": 88,
+  "pdfStart": 90,
+  "pdfEnd": 93,
+  "illustrations": [
+   "西晋内迁少数民族分布图"
+  ]
+ },
+ "book-01-l18": {
+  "printStart": 89,
+  "printEnd": 92,
+  "pdfStart": 94,
+  "pdfEnd": 97,
+  "illustrations": []
+ },
+ "book-01-l19": {
+  "printStart": 93,
+  "printEnd": 96,
+  "pdfStart": 98,
+  "pdfEnd": 101,
+  "illustrations": [
+   "淝水之战示意图"
+  ]
+ },
+ "book-01-l20": {
+  "printStart": 97,
+  "printEnd": 103,
+  "pdfStart": 102,
+  "pdfEnd": 108,
+  "illustrations": []
+ },
+ "book-01-l21": {
+  "printStart": 104,
+  "printEnd": 106,
+  "pdfStart": 109,
+  "pdfEnd": 111,
+  "illustrations": []
+ },
+ "book-02-l01": {
+  "printStart": 2,
+  "printEnd": 5,
+  "pdfStart": 7,
+  "pdfEnd": 10,
+  "illustrations": [
+   "隋朝大运河示意图"
+  ]
+ },
+ "book-02-l02": {
+  "printStart": 6,
+  "printEnd": 10,
+  "pdfStart": 11,
+  "pdfEnd": 15,
+  "illustrations": []
+ },
+ "book-02-l03": {
+  "printStart": 11,
+  "printEnd": 18,
+  "pdfStart": 16,
+  "pdfEnd": 23,
+  "illustrations": [
+   "女子骑马雕塑",
+   "《弈棋仕女图》（局部）",
+   "吹排箫乐伎壁画",
+   "唐朝长安城平面图"
+  ]
+ },
+ "book-02-l04": {
+  "printStart": 19,
+  "printEnd": 22,
+  "pdfStart": 24,
+  "pdfEnd": 27,
+  "illustrations": [
+   "玄奘西行与回国路线图"
+  ]
+ },
+ "book-02-l05": {
+  "printStart": 23,
+  "printEnd": 27,
+  "pdfStart": 28,
+  "pdfEnd": 32,
+  "illustrations": []
+ },
+ "book-02-l06": {
+  "printStart": 28,
+  "printEnd": 32,
+  "pdfStart": 33,
+  "pdfEnd": 37,
+  "illustrations": []
+ },
+ "book-02-l07": {
+  "printStart": 33,
+  "printEnd": 36,
+  "pdfStart": 38,
+  "pdfEnd": 41,
+  "illustrations": [
+   "契丹文字",
+   "契丹货币",
+   "契丹鸡冠壶",
+   "辽墓壁画《契丹人引马图》",
+   "西夏货币",
+   "西夏文契约",
+   "西夏符牌",
+   "内蒙古自治区宁城县辽大明塔"
+  ]
+ },
+ "book-02-l08": {
+  "printStart": 37,
+  "printEnd": 40,
+  "pdfStart": 42,
+  "pdfEnd": 45,
+  "illustrations": [
+   "女真人像",
+   "大金得胜陀颂碑",
+   "金、南宋、西夏形势图（1142年）及金、南宋、西夏对峙图（1142年）",
+   "浙江杭州岳庙中的岳飞塑像"
+  ]
+ },
+ "book-02-l09": {
+  "printStart": 41,
+  "printEnd": 46,
+  "pdfStart": 46,
+  "pdfEnd": 51,
+  "illustrations": [
+   "宋代《耕获图》",
+   "秧马",
+   "宋代瓷器（汝窑、定窑、钧窑、官窑、哥窑）",
+   "福建泉州出土的宋代海船",
+   "《货郎图》（局部）",
+   "宋代张择端《清明上河图》（局部）",
+   "北宋纸币铜版拓片、南宋纸币“会子”铜版拓片",
+   "宋代海外贸易图",
+   "济南刘家功夫针铺铜版"
+  ]
+ },
+ "book-02-l10": {
+  "printStart": 47,
+  "printEnd": 50,
+  "pdfStart": 52,
+  "pdfEnd": 55,
+  "illustrations": [
+   "成吉思汗陵内供奉的马鞍和马镫",
+   "成吉思汗像",
+   "忽必烈像",
+   "元大都平面图",
+   "文天祥像",
+   "北京文丞相祠"
+  ]
+ },
+ "book-02-l11": {
+  "printStart": 51,
+  "printEnd": 53,
+  "pdfStart": 56,
+  "pdfEnd": 58,
+  "illustrations": [
+   "元朝形势图（1330年）",
+   "白塔寺"
+  ]
+ },
+ "book-02-l12": {
+  "printStart": 54,
+  "printEnd": 58,
+  "pdfStart": 59,
+  "pdfEnd": 63,
+  "illustrations": [
+   "河南开封大相国寺",
+   "河南禹州宋代墓葬的歌舞散乐壁画",
+   "大足石刻《释迦牟尼涅槃圣迹图》",
+   "宋代蹴鞠铜镜",
+   "元墓出土的杂剧陶俑",
+   "苏轼像",
+   "李清照像",
+   "山东济南辛弃疾纪念馆",
+   "关汉卿像"
+  ]
+ },
+ "book-02-l13": {
+  "printStart": 59,
+  "printEnd": 65,
+  "pdfStart": 64,
+  "pdfEnd": 70,
+  "illustrations": [
+   "毕昇像",
+   "泥活字版",
+   "《梦溪笔谈》中对毕昇发明活字版的记载",
+   "司南（模型）",
+   "南宋持罗盘陶俑",
+   "宋代火器（模型）",
+   "元代火铳",
+   "马可·波罗像",
+   "鸡鸣驿",
+   "元朝交通路线图",
+   "急递铺令牌"
+  ]
+ },
+ "book-02-l14": {
+  "printStart": 66,
+  "printEnd": 69,
+  "pdfStart": 71,
+  "pdfEnd": 74,
+  "illustrations": [
+   "朱元璋像",
+   "明朝形势图（1433年）",
+   "锦衣卫印",
+   "南京江南贡院的科举考场",
+   "举子看榜图",
+   "明代青花扁壶"
+  ]
+ },
+ "book-02-l15": {
+  "printStart": 70,
+  "printEnd": 75,
+  "pdfStart": 75,
+  "pdfEnd": 80,
+  "illustrations": [
+   "郑和像",
+   "郑和宝船（模型）",
+   "郑和远航绘制的航海图（局部）",
+   "郑和下西洋路线图",
+   "《榜葛剌进麒麟图》",
+   "明代《倭寇图卷》（局部）：民众遭受倭患而逃难",
+   "戚继光的军事著作",
+   "戚继光像",
+   "明代《倭寇图卷》（局部）：明水军与倭寇交战",
+   "妈祖阁",
+   "印度尼西亚爪哇岛三宝庙",
+   "江苏南京的浡泥王墓",
+   "山东德州的苏禄王墓"
+  ]
+ },
+ "book-02-l16": {
+  "printStart": 76,
+  "printEnd": 83,
+  "pdfStart": 81,
+  "pdfEnd": 88,
+  "illustrations": [
+   "李时珍像",
+   "《本草纲目》中的药材插图",
+   "宋应星（邮票）",
+   "《天工开物》插图",
+   "《农政全书》书影",
+   "八达岭长城",
+   "明长城示意图",
+   "居庸关",
+   "明朝北京城平面图",
+   "明代《皇都积胜图》（局部）",
+   "明紫禁城平面图",
+   "明代《北京宫城图》（局部）",
+   "《三国志通俗演义》书影",
+   "《水浒传》书影",
+   "《西游记》插图"
+  ]
+ },
+ "book-02-l17": {
+  "printStart": 84,
+  "printEnd": 87,
+  "pdfStart": 89,
+  "pdfEnd": 92,
+  "illustrations": [
+   "《明宪宗元宵行乐图》（局部）",
+   "明代《流民图》（局部）",
+   "李自成像",
+   "明末农民起义形势图",
+   "沈阳故宫"
+  ]
+ },
+ "book-02-l18": {
+  "printStart": 88,
+  "printEnd": 95,
+  "pdfStart": 93,
+  "pdfEnd": 100,
+  "illustrations": [
+   "赤崁楼",
+   "郑成功像",
+   "达赖金印",
+   "班禅金印",
+   "顺治皇帝会晤五世达赖图",
+   "康熙皇帝像",
+   "乾隆皇帝像",
+   "金奔巴瓶",
+   "清代《平定准噶尔图卷》（局部）",
+   "清军平定大、小和卓叛乱图",
+   "新疆伊犁将军府",
+   "雅克萨自卫反击战使用的神威无敌大将军铜炮",
+   "清朝疆域图（1820年）",
+   "清代《避暑山庄图》（局部）"
+  ]
+ },
+ "book-02-l19": {
+  "printStart": 96,
+  "printEnd": 100,
+  "pdfStart": 101,
+  "pdfEnd": 105,
+  "illustrations": [
+   "《耕织图》（局部）",
+   "清代开荒执照",
+   "清代纺织图",
+   "《前门街市图》（局部）",
+   "《盛世滋生图》（局部）"
+  ],
+  "figureNote": "《盛世滋生图》条目将原书印刷页98—99、PDF页103—104的相连局部合成为一张本地预览图。"
+ },
+ "book-02-l20": {
+  "printStart": 101,
+  "printEnd": 106,
+  "pdfStart": 106,
+  "pdfEnd": 111,
+  "illustrations": [
+   "军机处外景",
+   "养鸟的旗人",
+   "清代地契",
+   "清代农民卖儿卖女图",
+   "广州十三行"
+  ]
+ },
+ "book-02-l21": {
+  "printStart": 107,
+  "printEnd": 112,
+  "pdfStart": 112,
+  "pdfEnd": 117,
+  "illustrations": [
+   "曹雪芹像",
+   "清代《红楼梦》插图",
+   "《大观园图》（局部）",
+   "苏州昆剧古戏台",
+   "昆剧传习所旧址",
+   "昆曲脸谱",
+   "清代《茶园演剧图》",
+   "紫禁城畅音阁大戏台",
+   "文津阁《四库全书》"
+  ]
+ },
+ "book-02-l22": {
+  "printStart": 113,
+  "printEnd": 116,
+  "pdfStart": 118,
+  "pdfEnd": 121,
+  "illustrations": [
+   "清代《元宵灯市图》",
+   "宋代《岁朝图》",
+   "清代《龙舟盛会图》",
+   "清代《清明戴柳图》中的祭扫场景"
+  ]
+ },
+ "book-03-l01": {
+  "printStart": 2,
+  "printEnd": 7,
+  "pdfStart": 7,
+  "pdfEnd": 12,
+  "illustrations": [
+   "英国输入中国的鸦片激增表",
+   "英国东印度公司鸦片仓库",
+   "林则徐（1785—1850）",
+   "鸦片战争形势图",
+   "三元里平英团旧址—三元古庙",
+   "中英《南京条约》签订时的场景（绘画）"
+  ]
+ },
+ "book-03-l02": {
+  "printStart": 8,
+  "printEnd": 12,
+  "pdfStart": 13,
+  "pdfEnd": 17,
+  "illustrations": [
+   "中英《天津条约》签订时的场景（绘画）",
+   "第二次鸦片战争形势图",
+   "圆明园海晏堂",
+   "圆明园大水法遗址",
+   "总理衙门",
+   "沙俄侵占中国北方领土示意图"
+  ]
+ },
+ "book-03-l03": {
+  "printStart": 13,
+  "printEnd": 18,
+  "pdfStart": 18,
+  "pdfEnd": 23,
+  "illustrations": [
+   "金田起义浮雕",
+   "太平天国运动形势图",
+   "洪秀全（1814—1864）",
+   "《天朝田亩制度》书影",
+   "《资政新篇》书影",
+   "曾国藩（1811—1872）"
+  ]
+ },
+ "book-03-l04": {
+  "printStart": 20,
+  "printEnd": 23,
+  "pdfStart": 25,
+  "pdfEnd": 28,
+  "illustrations": [
+   "李鸿章（1823—1901）",
+   "江南机器制造总局炮厂",
+   "轮船招商局",
+   "北洋舰队“定远号”铁甲舰"
+  ]
+ },
+ "book-03-l05": {
+  "printStart": 24,
+  "printEnd": 27,
+  "pdfStart": 29,
+  "pdfEnd": 32,
+  "illustrations": [
+   "左宝贵（1837—1894）",
+   "甲午中日战争形势图",
+   "邓世昌（1849—1894）",
+   "日军在旅顺屠杀中国居民",
+   "《时局图》"
+  ]
+ },
+ "book-03-l06": {
+  "printStart": 28,
+  "printEnd": 31,
+  "pdfStart": 33,
+  "pdfEnd": 36,
+  "illustrations": [
+   "康有为（1858—1927）",
+   "维新运动期间各地重要报刊",
+   "梁启超（1873—1929）",
+   "严复（1854—1921）",
+   "谭嗣同殉难图"
+  ]
+ },
+ "book-03-l07": {
+  "printStart": 32,
+  "printEnd": 36,
+  "pdfStart": 37,
+  "pdfEnd": 41,
+  "illustrations": [
+   "八国联军在大沽口登陆（绘画）",
+   "八国联军在北京杀害义和团团民",
+   "美军在天津抢劫的白银",
+   "《辛丑条约》签订时的场景"
+  ]
+ },
+ "book-03-l08": {
+  "printStart": 38,
+  "printEnd": 41,
+  "pdfStart": 43,
+  "pdfEnd": 46,
+  "illustrations": [
+   "孙中山（1866—1925）",
+   "章炳麟（1869—1936）",
+   "邹容（1885—1905）和《革命军》",
+   "陈天华（1875—1905）和《猛回头》《警世钟》"
+  ]
+ },
+ "book-03-l09": {
+  "printStart": 42,
+  "printEnd": 45,
+  "pdfStart": 47,
+  "pdfEnd": 50,
+  "illustrations": [
+   "徐锡麟（1873—1907）",
+   "秋瑾（1875—1907）",
+   "黄兴绝笔书",
+   "黄花岗七十二烈士墓",
+   "湖北军政府",
+   "武昌起义和全国各省独立形势图"
+  ]
+ },
+ "book-03-l10": {
+  "printStart": 46,
+  "printEnd": 49,
+  "pdfStart": 51,
+  "pdfEnd": 54,
+  "illustrations": [
+   "孙中山与临时参议院议员合影",
+   "清帝退位诏书",
+   "袁世凯就任中华民国临时大总统时与北洋将领合影",
+   "《中华民国临时约法》部分条文"
+  ]
+ },
+ "book-03-l11": {
+  "printStart": 50,
+  "printEnd": 54,
+  "pdfStart": 55,
+  "pdfEnd": 59,
+  "illustrations": [
+   "被刺杀后的宋教仁",
+   "二次革命形势图",
+   "1914年底北洋政府在北京举行祭天活动",
+   "护国战争形势图",
+   "蔡锷（1882—1916）"
+  ]
+ },
+ "book-03-l12": {
+  "printStart": 56,
+  "printEnd": 58,
+  "pdfStart": 61,
+  "pdfEnd": 63,
+  "illustrations": [
+   "陈独秀（1879—1942）",
+   "《青年杂志》封面",
+   "蔡元培（1868—1940）",
+   "鲁迅（1881—1936）",
+   "胡适（1891—1962）"
+  ]
+ },
+ "book-03-l13": {
+  "printStart": 59,
+  "printEnd": 62,
+  "pdfStart": 64,
+  "pdfEnd": 67,
+  "illustrations": [
+   "《五四运动》（绘画）",
+   "“誓死力争，还我青岛”",
+   "五四时期的爱国纪念章",
+   "北京高师被捕学生回校时受到热烈欢迎",
+   "上海商人罢市游行"
+  ]
+ },
+ "book-03-l14": {
+  "printStart": 63,
+  "printEnd": 69,
+  "pdfStart": 68,
+  "pdfEnd": 74,
+  "illustrations": [
+   "李大钊（1889—1927）",
+   "共产党早期组织创办的工人刊物",
+   "中国共产党早期组织分布示意图",
+   "中国共产党第一次全国代表大会上海会址",
+   "浙江嘉兴南湖红船（复制品）",
+   "河南郑州二七纪念塔"
+  ]
+ },
+ "book-03-l15": {
+  "printStart": 70,
+  "printEnd": 74,
+  "pdfStart": 75,
+  "pdfEnd": 79,
+  "illustrations": [
+   "孙中山等走出国民党一大会场",
+   "周恩来（1898—1976）",
+   "黄埔军校旧址大门",
+   "国民革命军北伐誓师大会，台上左一为北伐军总司令蒋介石",
+   "叶挺（1896—1946）",
+   "北伐战争形势图",
+   "国民党内反动集团屠杀革命志士"
+  ]
+ },
+ "book-03-l16": {
+  "printStart": 75,
+  "printEnd": 80,
+  "pdfStart": 80,
+  "pdfEnd": 85,
+  "illustrations": [
+   "南昌起义总指挥部旧址",
+   "《南昌起义》（绘画）",
+   "毛泽东（1893—1976）",
+   "南昌起义、秋收起义和井冈山会师示意图",
+   "古田会议会址",
+   "1929—1932年农村革命根据地分布示意图",
+   "瑞金临时中央政府大礼堂"
+  ]
+ },
+ "book-03-l17": {
+  "printStart": 81,
+  "printEnd": 84,
+  "pdfStart": 86,
+  "pdfEnd": 89,
+  "illustrations": [
+   "遵义会议会址",
+   "中国工农红军长征路线示意图",
+   "红军翻过的第一座大雪山——夹金山",
+   "泸定桥",
+   "红军走过的水草地",
+   "长征到达陕北后的毛泽东",
+   "红一方面军到达陕北吴起镇部分将士留影"
+  ]
+ },
+ "book-03-l18": {
+  "printStart": 86,
+  "printEnd": 90,
+  "pdfStart": 91,
+  "pdfEnd": 95,
+  "illustrations": [
+   "日军占领沈阳",
+   "杨靖宇（1905—1940）",
+   "东北抗日队伍抗击日军",
+   "反动军警镇压北平爱国学生",
+   "张学良（1901—2001）和杨虎城（1893—1949）",
+   "西安事变谈判旧址"
+  ]
+ },
+ "book-03-l19": {
+  "printStart": 91,
+  "printEnd": 95,
+  "pdfStart": 96,
+  "pdfEnd": 100,
+  "illustrations": [
+   "赵登禹（1898—1937）",
+   "朱德（1886—1976）",
+   "上海守军奋起抗击日军",
+   "淞沪会战示意图",
+   "战火中的南京",
+   "日军活埋南京和平居民",
+   "日军把南京青年当作刀靶练习刺杀",
+   "日军“杀人比赛”的新闻报道",
+   "抗战时期中共中央所在地——延安"
+  ]
+ },
+ "book-03-l20": {
+  "printStart": 96,
+  "printEnd": 99,
+  "pdfStart": 101,
+  "pdfEnd": 104,
+  "illustrations": [
+   "李宗仁在台儿庄",
+   "中国军队在台儿庄与日军展开战斗",
+   "江西万家岭战役，中国军队在抗击日军",
+   "长沙军民庆祝第三次长沙会战胜利"
+  ]
+ },
+ "book-03-l21": {
+  "printStart": 100,
+  "printEnd": 103,
+  "pdfStart": 105,
+  "pdfEnd": 108,
+  "illustrations": [
+   "八路军在平型关伏击日军",
+   "敌后抗日根据地形势图（1937—1940年）",
+   "《地道战》（绘画）",
+   "彭德怀在前线",
+   "百团大战示意图"
+  ]
+ },
+ "book-03-l22": {
+  "printStart": 104,
+  "printEnd": 108,
+  "pdfStart": 109,
+  "pdfEnd": 113,
+  "illustrations": [
+   "周恩来的题词",
+   "张自忠（1891—1940）",
+   "左权（1905—1942）",
+   "活跃于冀中平原的抗日武装——回民支队",
+   "中国共产党第七次全国代表大会会场",
+   "何应钦（左）代表中国接受日军投降书",
+   "八路军滨海部队收复山东诸城",
+   "在南京举行的中国战区受降仪式上，侵华日军总司令冈村宁次在投降书上签字"
+  ]
+ },
+ "book-03-l23": {
+  "printStart": 110,
+  "printEnd": 113,
+  "pdfStart": 115,
+  "pdfEnd": 118,
+  "illustrations": [
+   "毛泽东和蒋介石在重庆谈判期间的合影",
+   "美国用军用飞机空运国民党军队到内战前线",
+   "毛泽东题词——“生的伟大，死的光荣”"
+  ]
+ },
+ "book-03-l24": {
+  "printStart": 114,
+  "printEnd": 118,
+  "pdfStart": 119,
+  "pdfEnd": 123,
+  "illustrations": [
+   "宣传《中国土地法大纲》",
+   "翻身农民丈量分配土地",
+   "董存瑞（1929—1948）",
+   "三大战役示意图",
+   "人民解放军强渡长江"
+  ]
+ },
+ "book-03-l25": {
+  "printStart": 120,
+  "printEnd": 124,
+  "pdfStart": 125,
+  "pdfEnd": 129,
+  "illustrations": [
+   "张謇在江苏南通创办的大生纱厂",
+   "荣氏兄弟创办的福新面粉公司",
+   "民国时期的上海街景",
+   "辛亥革命后军警为行人剪辫子",
+   "上海南京路上的行人",
+   "青龙桥站西“人”字形轨道上下行车的情景"
+  ]
+ },
+ "book-03-l26": {
+  "printStart": 125,
+  "printEnd": 129,
+  "pdfStart": 130,
+  "pdfEnd": 134,
+  "illustrations": [
+   "《申报》创刊号",
+   "《解放日报》",
+   "《大公报》",
+   "商务印书馆出版的教科书",
+   "《新青年》上发表鲁迅的《狂人日记》",
+   "《田横五百士》",
+   "《定军山》剧照",
+   "《马路天使》剧照",
+   "《渔光曲》剧照",
+   "齐白石作品《虾》"
+  ]
+ },
+ "book-03-l27": {
+  "printStart": 130,
+  "printEnd": 131,
+  "pdfStart": 135,
+  "pdfEnd": 136,
+  "illustrations": []
+ },
+ "book-04-l01": {
+  "printStart": 2,
+  "printEnd": 7,
+  "pdfStart": 7,
+  "pdfEnd": 12,
+  "illustrations": [
+   "人民英雄纪念碑",
+   "中国人民政治协商会议第一届全体会议会场",
+   "开国大典",
+   "中国人民解放军海军接受检阅",
+   "人民群众在天安门广场欢庆新中国的诞生",
+   "中华人民共和国国徽",
+   "中华人民共和国国旗"
+  ]
+ },
+ "book-04-l02": {
+  "printStart": 8,
+  "printEnd": 12,
+  "pdfStart": 13,
+  "pdfEnd": 17,
+  "illustrations": [
+   "中国人民举行声讨美国侵略罪行、支持抗美援朝的示威游行",
+   "中国人民志愿军跨过鸭绿江",
+   "坚守上甘岭阵地的志愿军某部近战歼敌",
+   "中国人民志愿军第一至第三次战役示意图",
+   "朝鲜战争的作战双方在板门店签署停战协定的场景"
+  ]
+ },
+ "book-04-l03": {
+  "printStart": 13,
+  "printEnd": 17,
+  "pdfStart": 18,
+  "pdfEnd": 22,
+  "illustrations": [
+   "《中华人民共和国土地改革法》受到广大农民的热烈拥护",
+   "农民丈量分配土地",
+   "四川金堂县贫农分到了土地",
+   "农民分到了劳动工具",
+   "公审刘青山、张子善的大会会场"
+  ]
+ },
+ "book-04-l04": {
+  "printStart": 18,
+  "printEnd": 22,
+  "pdfStart": 23,
+  "pdfEnd": 27,
+  "illustrations": [
+   "长春一汽生产的第一批解放牌汽车",
+   "中国制造的第一批喷气式歼击机",
+   "鞍山大型轧钢厂",
+   "人民代表步入第一届全国人民代表大会第一次会议会场",
+   "《中华人民共和国宪法》精装本封面和表决票样",
+   "1957年，武汉长江大桥建成通车"
+  ]
+ },
+ "book-04-l05": {
+  "printStart": 23,
+  "printEnd": 26,
+  "pdfStart": 28,
+  "pdfEnd": 31,
+  "illustrations": [
+   "农民申请加入农业生产合作社",
+   "农业实现合作化后，农民代表向党中央和毛主席报喜",
+   "手工业者组织的木器生产合作社",
+   "天津盛锡福帽厂挂上公私合营后的新厂牌",
+   "工商业实现全行业公私合营后，工商界代表向党中央和毛主席报喜"
+  ]
+ },
+ "book-04-l06": {
+  "printStart": 27,
+  "printEnd": 33,
+  "pdfStart": 32,
+  "pdfEnd": 38,
+  "illustrations": [
+   "1962年，毛泽东、周恩来、陈云在“七千人大会”上",
+   "首都人民欢庆粉碎“四人帮”的伟大胜利",
+   "王进喜（1923—1970）",
+   "焦裕禄（1922—1964）",
+   "雷锋（1940—1962）",
+   "毛泽东的题词"
+  ]
+ },
+ "book-04-l07": {
+  "printStart": 34,
+  "printEnd": 37,
+  "pdfStart": 39,
+  "pdfEnd": 42,
+  "illustrations": [
+   "中共十一届三中全会会场",
+   "邓小平在中共十一届三中全会上",
+   "《光明日报》上发表的《实践是检验真理的唯一标准》",
+   "刘少奇追悼大会",
+   "恢复高考后第一次考试的考场"
+  ]
+ },
+ "book-04-l08": {
+  "printStart": 38,
+  "printEnd": 41,
+  "pdfStart": 43,
+  "pdfEnd": 46,
+  "illustrations": [
+   "凤阳农民打花鼓庆丰收",
+   "农民领取联产承包责任制合同书",
+   "1984年中华人民共和国成立35周年国庆游行时的标语“联产承包好”",
+   "琳琅满目的商品"
+  ]
+ },
+ "book-04-l09": {
+  "printStart": 42,
+  "printEnd": 45,
+  "pdfStart": 47,
+  "pdfEnd": 50,
+  "illustrations": [
+   "沿海地区对外开放示意图",
+   "改革开放前的深圳",
+   "现在的深圳",
+   "邓小平为深圳经济特区题词",
+   "上海浦东开发区",
+   "中国代表签署中国加入世界贸易组织议定书"
+  ]
+ },
+ "book-04-l10": {
+  "printStart": 46,
+  "printEnd": 52,
+  "pdfStart": 51,
+  "pdfEnd": 57,
+  "illustrations": [
+   "邓小平在中国共产党第十二次全国代表大会上致开幕词",
+   "江泽民在中国共产党第十六次全国代表大会上作报告",
+   "胡锦涛在中国共产党第十七次全国代表大会上作报告",
+   "习近平在中国共产党第十八届中央委员会第一次全体会议上讲话",
+   "习近平在中国共产党第十九次全国代表大会上作报告"
+  ]
+ },
+ "book-04-l11": {
+  "printStart": 53,
+  "printEnd": 59,
+  "pdfStart": 58,
+  "pdfEnd": 64,
+  "illustrations": [
+   "中国梦宏伟蓝图",
+   "第十二届全国人民代表大会第一次会议会场",
+   "棚户区居民迁入新居",
+   "亚洲基础设施投资银行开业仪式"
+  ]
+ },
+ "book-04-l12": {
+  "printStart": 60,
+  "printEnd": 64,
+  "pdfStart": 65,
+  "pdfEnd": 69,
+  "illustrations": [
+   "民族区域自治示意图",
+   "青藏铁路线路图",
+   "56个民族火炬手共同点燃第十届全国少数民族传统体育运动会圣火",
+   "2016年8月，第五届全国少数民族文艺会演开幕式文艺晚会在北京举行"
+  ]
+ },
+ "book-04-l13": {
+  "printStart": 65,
+  "printEnd": 69,
+  "pdfStart": 70,
+  "pdfEnd": 74,
+  "illustrations": [
+   "中英香港政权交接仪式",
+   "江泽民题词：“香港明天更好”",
+   "1984年，邓小平会见英国首相撒切尔夫人",
+   "中葡澳门政权交接仪式",
+   "澳门人民欢庆回归祖国",
+   "香港特别行政区区旗和区徽",
+   "澳门特别行政区区旗和区徽"
+  ]
+ },
+ "book-04-l14": {
+  "printStart": 70,
+  "printEnd": 75,
+  "pdfStart": 75,
+  "pdfEnd": 80,
+  "illustrations": [
+   "1979年元旦，全国人大常委会发表《告台湾同胞书》",
+   "胡锦涛会见连战",
+   "汪辜会谈",
+   "习近平同马英九会面",
+   "一名台湾同胞回祖国大陆探亲的情景"
+  ]
+ },
+ "book-04-l15": {
+  "printStart": 76,
+  "printEnd": 80,
+  "pdfStart": 81,
+  "pdfEnd": 85,
+  "illustrations": [
+   "中华人民共和国成立70周年国庆阅兵中受阅的坦克方队",
+   "“辽宁舰”",
+   "准备下潜的核潜艇",
+   "歼－20 战机",
+   "蒋道平在涂有5颗星的战机里，这5颗星代表他击落过5架敌机",
+   "水下发射导弹",
+   "地空导弹部队在演习中进行实弹发射",
+   "习近平在朱日和联合训练基地乘车检阅部队"
+  ]
+ },
+ "book-04-l16": {
+  "printStart": 81,
+  "printEnd": 84,
+  "pdfStart": 86,
+  "pdfEnd": 89,
+  "illustrations": [
+   "毛泽东和斯大林",
+   "周恩来总理访问缅甸",
+   "周恩来总理访问印度",
+   "万隆会议期间的周恩来",
+   "周恩来步入日内瓦会议会场"
+  ]
+ },
+ "book-04-l17": {
+  "printStart": 85,
+  "printEnd": 89,
+  "pdfStart": 90,
+  "pdfEnd": 94,
+  "illustrations": [
+   "恢复中华人民共和国在联合国的一切合法权利的提案通过后，多国代表欢呼庆祝",
+   "毛泽东会见日本首相田中角荣",
+   "毛泽东会见美国总统尼克松",
+   "1979年，邓小平在访问美国时会见美国总统卡特",
+   "习近平宣布“一带一路”国际合作高峰论坛圆桌峰会开始"
+  ]
+ },
+ "book-04-l18": {
+  "printStart": 90,
+  "printEnd": 96,
+  "pdfStart": 95,
+  "pdfEnd": 101,
+  "illustrations": [
+   "我国第一颗原子弹爆炸",
+   "钱学森（1911—2009）",
+   "邓稼先（1924—1986）",
+   "东方红一号",
+   "神舟五号载人飞船成功着陆，杨利伟走出舱门",
+   "神舟七号载人飞船，翟志刚太空漫步",
+   "袁隆平在田间观察水稻",
+   "屠呦呦在实验室工作"
+  ]
+ },
+ "book-04-l19": {
+  "printStart": 97,
+  "printEnd": 101,
+  "pdfStart": 102,
+  "pdfEnd": 106,
+  "illustrations": [
+   "20世纪70年代的衣着",
+   "美丽乡村",
+   "上海的居民小区",
+   "我国生产的C919大型客机",
+   "行驶中的“复兴号”中国标准动车组",
+   "昔日的“自行车王国”",
+   "如今汽车进入千家万户"
+  ]
+ },
+ "book-04-l20": {
+  "printStart": 102,
+  "printEnd": 104,
+  "pdfStart": 107,
+  "pdfEnd": 109,
+  "illustrations": []
+ },
+ "book-05-l01": {
+  "printStart": 2,
+  "printEnd": 5,
+  "pdfStart": 7,
+  "pdfEnd": 10,
+  "illustrations": [
+   "古代埃及示意图",
+   "古埃及象形文字铭文"
+  ]
+ },
+ "book-05-l02": {
+  "printStart": 6,
+  "printEnd": 9,
+  "pdfStart": 11,
+  "pdfEnd": 14,
+  "illustrations": [
+   "《汉谟拉比法典》石柱局部图"
+  ]
+ },
+ "book-05-l03": {
+  "printStart": 10,
+  "printEnd": 15,
+  "pdfStart": 15,
+  "pdfEnd": 20,
+  "illustrations": [
+   "古代印度示意图",
+   "印度贵族出行图",
+   "摩亨佐·达罗遗址"
+  ]
+ },
+ "book-05-l04": {
+  "printStart": 16,
+  "printEnd": 20,
+  "pdfStart": 21,
+  "pdfEnd": 25,
+  "illustrations": [
+   "亚历山大东征示意图",
+   "亚历山大东征路线图",
+   "克里特岛的宫殿遗址"
+  ]
+ },
+ "book-05-l05": {
+  "printStart": 21,
+  "printEnd": 25,
+  "pdfStart": 26,
+  "pdfEnd": 30,
+  "illustrations": [
+   "古代罗马的扩张示意图"
+  ]
+ },
+ "book-05-l06": {
+  "printStart": 26,
+  "printEnd": 31,
+  "pdfStart": 31,
+  "pdfEnd": 36,
+  "illustrations": [
+   "帕特农神庙遗址"
+  ]
+ },
+ "book-05-l07": {
+  "printStart": 32,
+  "printEnd": 37,
+  "pdfStart": 37,
+  "pdfEnd": 42,
+  "illustrations": [
+   "5—6世纪的法兰克王国形势图"
+  ]
+ },
+ "book-05-l08": {
+  "printStart": 38,
+  "printEnd": 41,
+  "pdfStart": 43,
+  "pdfEnd": 46,
+  "illustrations": []
+ },
+ "book-05-l09": {
+  "printStart": 42,
+  "printEnd": 46,
+  "pdfStart": 47,
+  "pdfEnd": 51,
+  "illustrations": [
+   "中世纪欧洲的大学分布图"
+  ]
+ },
+ "book-05-l10": {
+  "printStart": 47,
+  "printEnd": 51,
+  "pdfStart": 52,
+  "pdfEnd": 56,
+  "illustrations": [
+   "查士丁尼一世统治时期的拜占庭帝国形势图",
+   "拜占庭帝国和奥斯曼帝国示意图"
+  ]
+ },
+ "book-05-l11": {
+  "printStart": 52,
+  "printEnd": 54,
+  "pdfStart": 57,
+  "pdfEnd": 59,
+  "illustrations": []
+ },
+ "book-05-l12": {
+  "printStart": 55,
+  "printEnd": 59,
+  "pdfStart": 60,
+  "pdfEnd": 64,
+  "illustrations": [
+   "阿拉伯帝国扩张示意图"
+  ]
+ },
+ "book-05-l13": {
+  "printStart": 60,
+  "printEnd": 64,
+  "pdfStart": 65,
+  "pdfEnd": 69,
+  "illustrations": []
+ },
+ "book-05-l14": {
+  "printStart": 65,
+  "printEnd": 69,
+  "pdfStart": 70,
+  "pdfEnd": 74,
+  "illustrations": [
+   "《蒙娜丽莎》"
+  ]
+ },
+ "book-05-l15": {
+  "printStart": 70,
+  "printEnd": 74,
+  "pdfStart": 75,
+  "pdfEnd": 79,
+  "illustrations": [
+   "新航路的开辟示意图",
+   "托勒密《地理学指南》中的世界地图"
+  ]
+ },
+ "book-05-l16": {
+  "printStart": 75,
+  "printEnd": 79,
+  "pdfStart": 80,
+  "pdfEnd": 84,
+  "illustrations": [
+   "英国在大西洋进行的“三角贸易”示意图",
+   "欧洲殖民国家在西印度群岛的殖民地示意图",
+   "18世纪贩运黑奴船的示意图"
+  ]
+ },
+ "book-05-l17": {
+  "printStart": 80,
+  "printEnd": 83,
+  "pdfStart": 85,
+  "pdfEnd": 88,
+  "illustrations": []
+ },
+ "book-05-l18": {
+  "printStart": 84,
+  "printEnd": 87,
+  "pdfStart": 89,
+  "pdfEnd": 92,
+  "illustrations": [
+   "美国独立战争形势图"
+  ]
+ },
+ "book-05-l19": {
+  "printStart": 88,
+  "printEnd": 93,
+  "pdfStart": 93,
+  "pdfEnd": 98,
+  "illustrations": []
+ },
+ "book-05-l20": {
+  "printStart": 94,
+  "printEnd": 97,
+  "pdfStart": 99,
+  "pdfEnd": 102,
+  "illustrations": []
+ },
+ "book-05-l21": {
+  "printStart": 98,
+  "printEnd": 101,
+  "pdfStart": 103,
+  "pdfEnd": 106,
+  "illustrations": [
+   "马克思（1818—1883）",
+   "恩格斯（1820—1895）",
+   "马克思墓碑",
+   "《资本论》书影",
+   "《共产党宣言》书影"
+  ]
+ },
+ "book-05-l22": {
+  "printStart": 102,
+  "printEnd": 103,
+  "pdfStart": 107,
+  "pdfEnd": 108,
+  "illustrations": []
+ },
+ "book-06-l01": {
+  "printStart": 2,
+  "printEnd": 5,
+  "pdfStart": 7,
+  "pdfEnd": 10,
+  "illustrations": [
+   "拉丁美洲独立运动形势图",
+   "印度民族大起义形势图"
+  ]
+ },
+ "book-06-l02": {
+  "printStart": 6,
+  "printEnd": 9,
+  "pdfStart": 11,
+  "pdfEnd": 14,
+  "illustrations": []
+ },
+ "book-06-l03": {
+  "printStart": 10,
+  "printEnd": 13,
+  "pdfStart": 15,
+  "pdfEnd": 18,
+  "illustrations": [
+   "美国内战形势图"
+  ]
+ },
+ "book-06-l04": {
+  "printStart": 14,
+  "printEnd": 17,
+  "pdfStart": 19,
+  "pdfEnd": 22,
+  "illustrations": [
+   "明治维新前日本社会等级示意图"
+  ]
+ },
+ "book-06-l05": {
+  "printStart": 18,
+  "printEnd": 22,
+  "pdfStart": 23,
+  "pdfEnd": 27,
+  "illustrations": []
+ },
+ "book-06-l06": {
+  "printStart": 23,
+  "printEnd": 27,
+  "pdfStart": 28,
+  "pdfEnd": 32,
+  "illustrations": []
+ },
+ "book-06-l07": {
+  "printStart": 28,
+  "printEnd": 33,
+  "pdfStart": 33,
+  "pdfEnd": 38,
+  "illustrations": []
+ },
+ "book-06-l08": {
+  "printStart": 34,
+  "printEnd": 38,
+  "pdfStart": 39,
+  "pdfEnd": 43,
+  "illustrations": [
+   "第一次世界大战欧洲战场形势图"
+  ]
+ },
+ "book-06-l09": {
+  "printStart": 39,
+  "printEnd": 42,
+  "pdfStart": 44,
+  "pdfEnd": 47,
+  "illustrations": [
+   "彼得格勒武装起义示意图"
+  ]
+ },
+ "book-06-l10": {
+  "printStart": 43,
+  "printEnd": 46,
+  "pdfStart": 48,
+  "pdfEnd": 51,
+  "illustrations": [
+   "第一次世界大战前的欧洲版图",
+   "第一次世界大战后的欧洲版图"
+  ]
+ },
+ "book-06-l11": {
+  "printStart": 47,
+  "printEnd": 51,
+  "pdfStart": 52,
+  "pdfEnd": 56,
+  "illustrations": [
+   "苏联各加盟共和国示意图"
+  ]
+ },
+ "book-06-l12": {
+  "printStart": 52,
+  "printEnd": 57,
+  "pdfStart": 57,
+  "pdfEnd": 62,
+  "illustrations": []
+ },
+ "book-06-l13": {
+  "printStart": 58,
+  "printEnd": 62,
+  "pdfStart": 63,
+  "pdfEnd": 67,
+  "illustrations": []
+ },
+ "book-06-l14": {
+  "printStart": 63,
+  "printEnd": 66,
+  "pdfStart": 68,
+  "pdfEnd": 71,
+  "illustrations": [
+   "第二次世界大战全面爆发前法西斯德国的侵略扩张示意图"
+  ]
+ },
+ "book-06-l15": {
+  "printStart": 67,
+  "printEnd": 73,
+  "pdfStart": 72,
+  "pdfEnd": 78,
+  "illustrations": [
+   "1943—1945年的欧洲、北非战场示意图",
+   "1943-1945年的欧洲、北非战场示意图",
+   "第二次世界大战期间的亚洲太平洋战场示意图"
+  ]
+ },
+ "book-06-l16": {
+  "printStart": 74,
+  "printEnd": 78,
+  "pdfStart": 79,
+  "pdfEnd": 83,
+  "illustrations": [
+   "四国分区占领德国示意图"
+  ]
+ },
+ "book-06-l17": {
+  "printStart": 79,
+  "printEnd": 82,
+  "pdfStart": 84,
+  "pdfEnd": 87,
+  "illustrations": [
+   "欧洲共同体成员国示意图"
+  ]
+ },
+ "book-06-l18": {
+  "printStart": 83,
+  "printEnd": 86,
+  "pdfStart": 88,
+  "pdfEnd": 91,
+  "illustrations": []
+ },
+ "book-06-l19": {
+  "printStart": 87,
+  "printEnd": 91,
+  "pdfStart": 92,
+  "pdfEnd": 96,
+  "illustrations": [
+   "第二次世界大战前的非洲地图"
+  ]
+ },
+ "book-06-l20": {
+  "printStart": 92,
+  "printEnd": 96,
+  "pdfStart": 97,
+  "pdfEnd": 101,
+  "illustrations": []
+ },
+ "book-06-l21": {
+  "printStart": 97,
+  "printEnd": 101,
+  "pdfStart": 102,
+  "pdfEnd": 106,
+  "illustrations": []
+ },
+ "book-06-l22": {
+  "printStart": 102,
+  "printEnd": 106,
+  "pdfStart": 107,
+  "pdfEnd": 111,
+  "illustrations": []
+ },
+ "book-06-l23": {
+  "printStart": 107,
+  "printEnd": 108,
+  "pdfStart": 112,
+  "pdfEnd": 113,
+  "illustrations": []
+ },
+ "book-07-l01": {
+  "printStart": 2,
+  "printEnd": 8,
+  "pdfStart": 9,
+  "pdfEnd": 15,
+  "illustrations": [
+   "元谋人门齿化石",
+   "中国新石器时代文化遗存分布图",
+   "殷墟出土刻有文字的龟甲正反面",
+   "红山文化牛河梁遗址的祭坛、积石冢",
+   "山西襄汾陶寺遗址墓地部分及2001号大墓出土时全景"
+  ]
+ },
+ "book-07-l02": {
+  "printStart": 9,
+  "printEnd": 14,
+  "pdfStart": 16,
+  "pdfEnd": 21,
+  "illustrations": [
+   "春秋时期青铜戈",
+   "战国形势图",
+   "孔子（公元前551—前479）",
+   "春秋列国形势图"
+  ]
+ },
+ "book-07-l03": {
+  "printStart": 15,
+  "printEnd": 20,
+  "pdfStart": 22,
+  "pdfEnd": 27,
+  "illustrations": [
+   "秦朝形势图",
+   "《 吕氏春秋》书影",
+   "秦始皇帝陵",
+   "湖北云梦睡虎地秦墓",
+   "陈胜、吴广起义示意图",
+   "楚汉战争示意图"
+  ]
+ },
+ "book-07-l04": {
+  "printStart": 21,
+  "printEnd": 27,
+  "pdfStart": 28,
+  "pdfEnd": 34,
+  "illustrations": [
+   "西汉形势图",
+   "西汉驷马安车",
+   "汉武帝（公元前156—前87）",
+   "《 九章算术》书影"
+  ]
+ },
+ "book-07-l05": {
+  "printStart": 28,
+  "printEnd": 33,
+  "pdfStart": 35,
+  "pdfEnd": 40,
+  "illustrations": [
+   "东晋十六国形势图",
+   "四川成都武侯祠",
+   "三国鼎立形势图（262年）",
+   "西晋颁给内迁少数民族酋长的",
+   "鲜卑旧墟石室嘎仙洞祝文"
+  ]
+ },
+ "book-07-l06": {
+  "printStart": 34,
+  "printEnd": 39,
+  "pdfStart": 41,
+  "pdfEnd": 46,
+  "illustrations": [
+   "大运河今貌",
+   "唐太宗（598—649）",
+   "敦煌莫高窟壁画唐朝牛耕图中的",
+   "交河故城",
+   "《 职贡图》"
+  ]
+ },
+ "book-07-l07": {
+  "printStart": 40,
+  "printEnd": 44,
+  "pdfStart": 47,
+  "pdfEnd": 51,
+  "illustrations": [
+   "唐三彩文官俑",
+   "西安大雁塔唐朝进士题名帖",
+   "《 大唐六典》书影",
+   "唐朝三省位置图",
+   "唐朝怀集庸调银饼"
+  ]
+ },
+ "book-07-l08": {
+  "printStart": 45,
+  "printEnd": 51,
+  "pdfStart": 52,
+  "pdfEnd": 58,
+  "illustrations": [
+   "唐朝对外主要交通路线示意图",
+   "白马寺",
+   "顾恺之《洛神赋图》（摹本）",
+   "唐招提寺"
+  ]
+ },
+ "book-07-l09": {
+  "printStart": 52,
+  "printEnd": 57,
+  "pdfStart": 59,
+  "pdfEnd": 64,
+  "illustrations": [
+   "《 雪夜访普图》",
+   "王安石（1021—1086）",
+   "岳飞（1103—1142）"
+  ]
+ },
+ "book-07-l10": {
+  "printStart": 58,
+  "printEnd": 63,
+  "pdfStart": 65,
+  "pdfEnd": 70,
+  "illustrations": [
+   "《 契丹人引马图》",
+   "西夏王陵",
+   "元朝形势图（1330年）",
+   "金、元、明北京城址变迁图",
+   "萨班灵骨塔遗址"
+  ]
+ },
+ "book-07-l11": {
+  "printStart": 64,
+  "printEnd": 69,
+  "pdfStart": 71,
+  "pdfEnd": 76,
+  "illustrations": [
+   "《夫妻对坐宴饮图》",
+   "宋朝五大名窑的瓷器",
+   "元朝青花瓷",
+   "元朝纸币",
+   "张择端《清明上河图》（局部）"
+  ]
+ },
+ "book-07-l12": {
+  "printStart": 70,
+  "printEnd": 76,
+  "pdfStart": 77,
+  "pdfEnd": 83,
+  "illustrations": [
+   "石刻朱熹（1130—1200）自画像",
+   "元朝杂剧演出壁画",
+   "白鹿洞书院",
+   "朱熹《四书章句集注》书影",
+   "西夏文佛经"
+  ]
+ },
+ "book-07-l13": {
+  "printStart": 77,
+  "printEnd": 81,
+  "pdfStart": 84,
+  "pdfEnd": 88,
+  "illustrations": [
+   "明太祖（1328—1398）",
+   "郑和航海路线图",
+   "戚继光（1528—1588）",
+   "明朝形势图（1433年）"
+  ]
+ },
+ "book-07-l14": {
+  "printStart": 82,
+  "printEnd": 87,
+  "pdfStart": 89,
+  "pdfEnd": 94,
+  "illustrations": [
+   "记载康熙帝御门",
+   "康熙帝（1654—1722）",
+   "雍正帝批阅过的奏折",
+   "郑成功（1624—1662）",
+   "乾隆帝颁发给西藏地方政府的"
+  ]
+ },
+ "book-07-l15": {
+  "printStart": 88,
+  "printEnd": 95,
+  "pdfStart": 95,
+  "pdfEnd": 102,
+  "illustrations": [
+   "《 盛世滋生图》（局部）",
+   "清光绪刊本《红楼梦图咏》",
+   "利玛窦在中国刊印的世界地图《坤舆万国全图》（摹本）",
+   "清朝前期玉米、甘薯推广种植图"
+  ]
+ },
+ "book-07-l16": {
+  "printStart": 96,
+  "printEnd": 101,
+  "pdfStart": 103,
+  "pdfEnd": 108,
+  "illustrations": [
+   "英国走私鸦片的飞剪船",
+   "中国水师与英国海军在穿鼻洋面上激战的画面",
+   "中英《北京条约》签字页"
+  ]
+ },
+ "book-07-l17": {
+  "printStart": 102,
+  "printEnd": 108,
+  "pdfStart": 109,
+  "pdfEnd": 115,
+  "illustrations": [
+   "太平天国运动形势图",
+   "《马关条约》谈判场景",
+   "19世纪末帝国主义列强在华划分势力范围示意图",
+   "金田起义浮雕",
+   "外国人当时画的太平军在九江湖"
+  ]
+ },
+ "book-07-l18": {
+  "printStart": 109,
+  "printEnd": 115,
+  "pdfStart": 116,
+  "pdfEnd": 122,
+  "illustrations": [
+   "《 新学伪经考》《孔子改制考》书影",
+   "康有为、梁启超的合照",
+   "罗荣光（1833—1900）",
+   "八国联军统帅瓦德西在紫禁城前"
+  ]
+ },
+ "book-07-l19": {
+  "printStart": 116,
+  "printEnd": 120,
+  "pdfStart": 123,
+  "pdfEnd": 127,
+  "illustrations": [
+   "辛亥革命形势图",
+   "《 革命军》书影",
+   "秋瑾（1875—1907）",
+   "袁世凯就任临时大总统后与北洋将领合影"
+  ]
+ },
+ "book-07-l20": {
+  "printStart": 121,
+  "printEnd": 127,
+  "pdfStart": 128,
+  "pdfEnd": 134,
+  "illustrations": [
+   "北洋军阀统治时期百姓为躲避兵灾四",
+   "由袁世凯签字的“中日民四条约”",
+   "第一次世界大战时期在欧洲的华工",
+   "荣氏兄弟创办的福新面粉公司",
+   "《 青年杂志》第1卷第1号"
+  ]
+ },
+ "book-07-l21": {
+  "printStart": 128,
+  "printEnd": 133,
+  "pdfStart": 135,
+  "pdfEnd": 140,
+  "illustrations": [
+   "国民革命军北伐路线示意图",
+   "北京学生在天安门前游行示威",
+   "《 共产党宣言》一书的封面",
+   "中国国民党第一次全国代表大会会场"
+  ]
+ },
+ "book-07-l22": {
+  "printStart": 134,
+  "printEnd": 140,
+  "pdfStart": 141,
+  "pdfEnd": 147,
+  "illustrations": [
+   "国民政府行政院旧址",
+   "《 南昌起义》（油画）",
+   "八七会议旧址",
+   "《 井冈山会师》（油画）",
+   "革命根据地农民获得的土地"
+  ]
+ },
+ "book-07-l23": {
+  "printStart": 141,
+  "printEnd": 147,
+  "pdfStart": 148,
+  "pdfEnd": 154,
+  "illustrations": [
+   "日本东方会议会场",
+   "日军炮击东北军兵营",
+   "赵一曼（1905—1936）",
+   "东北人民革命军同日军作战",
+   "《 西北文化日报》报道西安事变"
+  ]
+ },
+ "book-07-l24": {
+  "printStart": 148,
+  "printEnd": 155,
+  "pdfStart": 155,
+  "pdfEnd": 162,
+  "illustrations": [
+   "台儿庄战役示意图",
+   "毛泽东（1893—1976）在延安窑洞撰写《论持久战》",
+   "百团大战中的彭德怀（1898—",
+   "左权（1905—1942）",
+   "革命圣地延安"
+  ]
+ },
+ "book-07-l25": {
+  "printStart": 156,
+  "printEnd": 164,
+  "pdfStart": 163,
+  "pdfEnd": 171,
+  "illustrations": [
+   "抗日战争胜利后国内抗形日势战图争胜利后国内形势图",
+   "三大战役示意图",
+   "当时报纸关于接收的报道",
+   "毛泽东和蒋介石在重庆谈判期间",
+   "“ 双十协定”原稿"
+  ]
+ },
+ "book-07-l26": {
+  "printStart": 165,
+  "printEnd": 172,
+  "pdfStart": 172,
+  "pdfEnd": 179,
+  "illustrations": [
+   "毛泽东主席向全世界庄严宣告",
+   "出席中国人民政治协商会议第一",
+   "分到土地的农民",
+   "中国人民志愿军跨过鸭绿江",
+   "中国政府代表在日内瓦会议上"
+  ]
+ },
+ "book-07-l27": {
+  "printStart": 173,
+  "printEnd": 180,
+  "pdfStart": 180,
+  "pdfEnd": 187,
+  "illustrations": [
+   "中共八大会场",
+   "1971年10月周恩来在北京东方红石油化工总厂视察",
+   "雷锋（1940—1962）",
+   "邓稼先（1924—1986）",
+   "王进喜日记"
+  ]
+ },
+ "book-07-l28": {
+  "printStart": 181,
+  "printEnd": 187,
+  "pdfStart": 188,
+  "pdfEnd": 194,
+  "illustrations": [
+   "《 光明日报》发表《实践是检验",
+   "中共十一届三中全会会场",
+   "邓小平在刘少奇追悼会上致悼词",
+   "习近平、马英九历史性握手"
+  ]
+ },
+ "book-07-l29": {
+  "printStart": 188,
+  "printEnd": 196,
+  "pdfStart": 195,
+  "pdfEnd": 203,
+  "illustrations": [
+   "“ 复兴号”与“和谐号”相会的",
+   "邓小平",
+   "江泽民",
+   "胡锦涛",
+   "习近平"
+  ]
+ },
+ "book-07-activity-01": {
+  "printStart": 197,
+  "printEnd": 200,
+  "pdfStart": 204,
+  "pdfEnd": 207,
+  "illustrations": []
+ },
+ "book-08-l01": {
+  "printStart": 2,
+  "printEnd": 7,
+  "pdfStart": 9,
+  "pdfEnd": 14,
+  "illustrations": [
+   "阿尔及利亚塔西利－恩－阿耶洞穴壁画",
+   "古代主要文明示意图①",
+   "恰塔尔·休于遗址"
+  ]
+ },
+ "book-08-l02": {
+  "printStart": 8,
+  "printEnd": 13,
+  "pdfStart": 15,
+  "pdfEnd": 20,
+  "illustrations": [
+   "亚历山大在伊苏斯（绘画作品）",
+   "波斯浮雕",
+   "2世纪初的罗马帝国",
+   "古希腊人在地中海和黑海地区的殖民示意图",
+   "亚历山大帝国形势图"
+  ]
+ },
+ "book-08-l03": {
+  "printStart": 15,
+  "printEnd": 21,
+  "pdfStart": 22,
+  "pdfEnd": 28,
+  "illustrations": [
+   "西欧封建庄园示意图",
+   "罗马人与日耳曼人",
+   "耕种的农民（绘画作品）",
+   "俄国在欧洲和亚洲的领土扩张（至18世纪初）"
+  ]
+ },
+ "book-08-l04": {
+  "printStart": 22,
+  "printEnd": 26,
+  "pdfStart": 29,
+  "pdfEnd": 33,
+  "illustrations": [
+   "阿拉伯人商业活动示意图",
+   "《 一千零一夜》中文版书影",
+   "15—16世纪的奥斯曼帝国",
+   "13世纪初德里苏丹国疆域图",
+   "日本武士（绘画作品）"
+  ]
+ },
+ "book-08-l05": {
+  "printStart": 27,
+  "printEnd": 33,
+  "pdfStart": 34,
+  "pdfEnd": 40,
+  "illustrations": [
+   "美洲文明分布示意图",
+   "玛雅波南帕克神庙壁画",
+   "沙漠商队（绘画作品）",
+   "古代非洲的国家",
+   "马里国王曼萨·穆萨（绘画作品）"
+  ]
+ },
+ "book-08-l06": {
+  "printStart": 34,
+  "printEnd": 38,
+  "pdfStart": 41,
+  "pdfEnd": 45,
+  "illustrations": [
+   "14世纪的星盘",
+   "“ 马修号”复原船（模型）",
+   "其他航路的开辟示意图",
+   "新航路开辟示意图",
+   "13世纪末14世纪初的新型航海图"
+  ]
+ },
+ "book-08-l07": {
+  "printStart": 39,
+  "printEnd": 43,
+  "pdfStart": 46,
+  "pdfEnd": 50,
+  "illustrations": [
+   "教皇子午线示意图",
+   "三角贸易示意图",
+   "马尼拉大帆船"
+  ]
+ },
+ "book-08-l08": {
+  "printStart": 45,
+  "printEnd": 49,
+  "pdfStart": 52,
+  "pdfEnd": 56,
+  "illustrations": [
+   "15世纪的佛罗伦萨（绘画作品）",
+   "马丁·路德与神圣罗马帝国皇帝",
+   "哥白尼（1473—1543）（绘画作品）",
+   "伏尔泰（1694—1778）（绘画作品）"
+  ]
+ },
+ "book-08-l09": {
+  "printStart": 50,
+  "printEnd": 55,
+  "pdfStart": 57,
+  "pdfEnd": 62,
+  "illustrations": [
+   "马斯顿荒原战役（绘画作品）",
+   "英军向华盛顿投降（绘画作品） 统",
+   "英国议会（绘画作品）"
+  ]
+ },
+ "book-08-l10": {
+  "printStart": 57,
+  "printEnd": 61,
+  "pdfStart": 64,
+  "pdfEnd": 68,
+  "illustrations": [
+   "工业社会中的妇女从事文书工作的场景",
+   "珍妮纺纱机",
+   "贝尔试用电话",
+   "英国就业人口结构的变化"
+  ]
+ },
+ "book-08-l11": {
+  "printStart": 62,
+  "printEnd": 67,
+  "pdfStart": 69,
+  "pdfEnd": 74,
+  "illustrations": [
+   "统治者派兵镇压西里西亚织工起义",
+   "在英国煤矿中工作的童工（绘画作品）",
+   "宪章运动（绘画作品）",
+   "“ 新和谐公社”蓝图"
+  ]
+ },
+ "book-08-l12": {
+  "printStart": 69,
+  "printEnd": 75,
+  "pdfStart": 76,
+  "pdfEnd": 82,
+  "illustrations": [
+   "18世纪秘鲁金银矿的作业场面",
+   "英国殖民者在印度作威作福",
+   "列强在亚洲的殖民地和势力范围（19世纪末20世纪初）",
+   "英国殖民者在非洲的野心",
+   "列强瓜分非洲"
+  ]
+ },
+ "book-08-l13": {
+  "printStart": 76,
+  "printEnd": 80,
+  "pdfStart": 83,
+  "pdfEnd": 87,
+  "illustrations": [
+   "海地独立斗争（绘画作品）",
+   "“ 大棒政策”（绘画作品）",
+   "独立后的拉丁美洲",
+   "提拉克（1856—1920）",
+   "孟尼利克二世在阿杜瓦战役中"
+  ]
+ },
+ "book-08-l14": {
+  "printStart": 82,
+  "printEnd": 88,
+  "pdfStart": 89,
+  "pdfEnd": 95,
+  "illustrations": [
+   "第一次世界大战后欧洲和中东领土变迁示意图",
+   "美西战争中的海战（绘画作品）",
+   "普林西普被捕",
+   "一战墓地",
+   "一战中的华工在英国军官带领下去前线挖战壕"
+  ]
+ },
+ "book-08-l15": {
+  "printStart": 89,
+  "printEnd": 94,
+  "pdfStart": 96,
+  "pdfEnd": 101,
+  "illustrations": [
+   "列宁回到彼得格勒（绘画作品）",
+   "列宁（1870—1924）",
+   "十月革命中革命武装攻占冬宫（绘画作品）",
+   "帝国主义武装干涉和苏俄内战形势图（1918—1922年）",
+   "斯大林格勒拖拉机厂"
+  ]
+ },
+ "book-08-l16": {
+  "printStart": 95,
+  "printEnd": 99,
+  "pdfStart": 102,
+  "pdfEnd": 106,
+  "illustrations": [
+   "阿富汗喀布尔的巴拉·希萨尔城",
+   "甘地和泰戈尔",
+   "意大利侵略埃塞俄比亚（绘画作品）",
+   "卡德纳斯（右一）"
+  ]
+ },
+ "book-08-l17": {
+  "printStart": 100,
+  "printEnd": 106,
+  "pdfStart": 107,
+  "pdfEnd": 113,
+  "illustrations": [
+   "第二次世界大战期间的亚太战场示意图",
+   "“ 黑色星期四”的华尔街",
+   "董必武在《联合国宪章》上签字"
+  ]
+ },
+ "book-08-l18": {
+  "printStart": 108,
+  "printEnd": 113,
+  "pdfStart": 115,
+  "pdfEnd": 120,
+  "illustrations": [
+   "美、苏、英、法分区占领德国和柏林示意图",
+   "第二次世界大战后波兰领土变迁示意图",
+   "“ 北约”与“华约”对峙示意图",
+   "古巴导弹危机",
+   "第16届不结盟运动峰"
+  ]
+ },
+ "book-08-l19": {
+  "printStart": 114,
+  "printEnd": 119,
+  "pdfStart": 121,
+  "pdfEnd": 126,
+  "illustrations": [
+   "美国民众欢庆结束定量配给制度",
+   "个人计算机"
+  ]
+ },
+ "book-08-l20": {
+  "printStart": 120,
+  "printEnd": 125,
+  "pdfStart": 127,
+  "pdfEnd": 132,
+  "illustrations": [
+   "第二次世界大战后社会主义阵营示意图",
+   "即将发射的苏联火箭",
+   "中国第一颗原子弹爆炸"
+  ]
+ },
+ "book-08-l21": {
+  "printStart": 126,
+  "printEnd": 131,
+  "pdfStart": 133,
+  "pdfEnd": 138,
+  "illustrations": [
+   "被殖民当局抓到拘留营里的所谓“嫌疑犯”",
+   "纳赛尔",
+   "阿尔及利亚人民庆祝国家独立",
+   "加纳独立纪念拱门",
+   "吉隆坡街道"
+  ]
+ },
+ "book-08-l22": {
+  "printStart": 133,
+  "printEnd": 137,
+  "pdfStart": 140,
+  "pdfEnd": 144,
+  "illustrations": [
+   "欧盟成员国示意图",
+   "2016年二十国集团领导人杭州峰会",
+   "“ 9·11”事件中被撞击的纽约世贸中心双",
+   "2011年商务部发布的中国加入世",
+   "“ 一部手机走天下”"
+  ]
+ },
+ "book-08-l23": {
+  "printStart": 138,
+  "printEnd": 142,
+  "pdfStart": 145,
+  "pdfEnd": 149,
+  "illustrations": [
+   "2012年里约热内卢可持续发展会",
+   "2017年在中国厦门召开的金砖国",
+   "“ 一带一路”宣传画",
+   "亚洲文明对话大会的徽标"
+  ]
+ },
+ "book-08-activity-01": {
+  "printStart": 143,
+  "printEnd": 145,
+  "pdfStart": 150,
+  "pdfEnd": 152,
+  "illustrations": []
+ },
+ "book-09-l01": {
+  "printStart": 2,
+  "printEnd": 7,
+  "pdfStart": 7,
+  "pdfEnd": 12,
+  "illustrations": [
+   "秦咸阳宫一号宫殿建筑复原图",
+   "大盂鼎",
+   "养心殿西暖阁",
+   "唐朝沙州节度使张承奉致都僧统"
+  ]
+ },
+ "book-09-l02": {
+  "printStart": 8,
+  "printEnd": 13,
+  "pdfStart": 13,
+  "pdfEnd": 18,
+  "illustrations": [
+   "绘有重装步兵的古希腊陶壶",
+   "罗马公民登记",
+   "查理大帝（742—814）铜雕像"
+  ]
+ },
+ "book-09-l03": {
+  "printStart": 14,
+  "printEnd": 21,
+  "pdfStart": 19,
+  "pdfEnd": 26,
+  "illustrations": [
+   "国民党成立地点—北京湖广会馆",
+   "1913年孙中山在上海举行会议决定发动二次革命",
+   "大反攻前夕的19个抗日根据地",
+   "中国人民政治协商会议第十三届全国委员会第一次会议开幕式"
+  ]
+ },
+ "book-09-l04": {
+  "printStart": 22,
+  "printEnd": 28,
+  "pdfStart": 27,
+  "pdfEnd": 33,
+  "illustrations": [
+   "北魏孝文帝拓跋宏（467—499）",
+   "王安石（1021—1086）",
+   "张居正（1525—1582）",
+   "康有为（1858—1927）",
+   "梁启超（1873—1929）"
+  ]
+ },
+ "book-09-l05": {
+  "printStart": 30,
+  "printEnd": 34,
+  "pdfStart": 35,
+  "pdfEnd": 39,
+  "illustrations": [
+   "内蒙古和林格尔东汉墓壁画中的举孝",
+   "江苏连云港尹湾汉墓木牍《集簿》",
+   "进士题名碑"
+  ]
+ },
+ "book-09-l06": {
+  "printStart": 35,
+  "printEnd": 38,
+  "pdfStart": 40,
+  "pdfEnd": 43,
+  "illustrations": [
+   "《 关于建立常任文官制度的报告》"
+  ]
+ },
+ "book-09-l07": {
+  "printStart": 39,
+  "printEnd": 43,
+  "pdfStart": 44,
+  "pdfEnd": 48,
+  "illustrations": [
+   "《 学部官报》书影",
+   "1907年绘制的《两江师范学堂全图》",
+   "国民政府考试院旧址"
+  ]
+ },
+ "book-09-l08": {
+  "printStart": 45,
+  "printEnd": 49,
+  "pdfStart": 50,
+  "pdfEnd": 54,
+  "illustrations": [
+   "《 孟子圣迹图·扩充仁心》",
+   "张家山汉简《二年律令》",
+   "《 唐律疏议》书影"
+  ]
+ },
+ "book-09-l09": {
+  "printStart": 50,
+  "printEnd": 54,
+  "pdfStart": 55,
+  "pdfEnd": 59,
+  "illustrations": [
+   "铭文摹本",
+   "《 十二铜表法》在罗马街头颁布",
+   "《 大宪章》原件",
+   "中古时期的婚礼",
+   "宗教法庭"
+  ]
+ },
+ "book-09-l10": {
+  "printStart": 55,
+  "printEnd": 61,
+  "pdfStart": 60,
+  "pdfEnd": 66,
+  "illustrations": [
+   "中国人民政治协商会议第一届全体会",
+   "宪法宣誓誓词",
+   "全国劳动模范奖章",
+   "杨善洲（1927—2010）"
+  ]
+ },
+ "book-09-l11": {
+  "printStart": 62,
+  "printEnd": 68,
+  "pdfStart": 67,
+  "pdfEnd": 73,
+  "illustrations": [
+   "唐朝《礼宾图》壁画",
+   "《 燕然山铭》石刻",
+   "“ 汉委（倭）奴国王”金印及印文",
+   "井真成墓志拓片",
+   "明朝长城与九边重镇示意图"
+  ]
+ },
+ "book-09-l12": {
+  "printStart": 69,
+  "printEnd": 74,
+  "pdfStart": 74,
+  "pdfEnd": 79,
+  "illustrations": [
+   "《 非战公约》在巴黎签署的场景",
+   "贞德（1412—1431）",
+   "亨利八世（1491—1547）",
+   "凡尔赛宫",
+   "格劳秀斯（1583—1645）"
+  ]
+ },
+ "book-09-l13": {
+  "printStart": 75,
+  "printEnd": 79,
+  "pdfStart": 80,
+  "pdfEnd": 84,
+  "illustrations": [
+   "民族区域自治示意图",
+   "《 中华人民共和国民族区域自",
+   "新疆的风力发电机组",
+   "西藏墨脱公路"
+  ]
+ },
+ "book-09-l14": {
+  "printStart": 80,
+  "printEnd": 86,
+  "pdfStart": 85,
+  "pdfEnd": 91,
+  "illustrations": [
+   "毛泽东与斯大林",
+   "周恩来迎接尼克松",
+   "与中国建交国家数量增长情况"
+  ]
+ },
+ "book-09-l15": {
+  "printStart": 87,
+  "printEnd": 92,
+  "pdfStart": 92,
+  "pdfEnd": 97,
+  "illustrations": [
+   "秦朝统一货币示意图",
+   "春秋时期晋国布币",
+   "西汉“五铢”铜钱范",
+   "中国人民银行大楼",
+   "第二套至第五套人民币1元纸币图案"
+  ]
+ },
+ "book-09-l16": {
+  "printStart": 93,
+  "printEnd": 98,
+  "pdfStart": 98,
+  "pdfEnd": 103,
+  "illustrations": [
+   "元朝纳粮彩绘壁画",
+   "睡虎地秦墓竹简《徭律》",
+   "中华人民共和国海关总署大楼"
+  ]
+ },
+ "book-09-l17": {
+  "printStart": 99,
+  "printEnd": 104,
+  "pdfStart": 104,
+  "pdfEnd": 109,
+  "illustrations": [
+   "南京玄武湖黄册库示意图",
+   "元朝亦集乃路户籍文书",
+   "明嘉靖严州府遂安县黄册原本",
+   "明洪武河南卫辉府汲县迁民碑",
+   "东汉彩绘木鸠杖"
+  ]
+ },
+ "book-09-l18": {
+  "printStart": 105,
+  "printEnd": 109,
+  "pdfStart": 110,
+  "pdfEnd": 114,
+  "illustrations": [
+   "教士主持解除婚姻的场面",
+   "罗斯福签署《社会保障法》",
+   "广西的易地扶贫搬迁安置点"
+  ]
+ },
+ "book-09-activity-01": {
+  "printStart": 110,
+  "printEnd": 112,
+  "pdfStart": 115,
+  "pdfEnd": 117,
+  "illustrations": []
+ },
+ "book-10-l01": {
+  "printStart": 2,
+  "printEnd": 7,
+  "pdfStart": 7,
+  "pdfEnd": 12,
+  "illustrations": [
+   "两河流域乌尔王陵镶嵌画（局部）",
+   "古埃及墓葬壁画残片",
+   "古希腊陶瓶",
+   "赶集的古罗马农民",
+   "东汉牛耕图画像石拓片"
+  ]
+ },
+ "book-10-l02": {
+  "printStart": 8,
+  "printEnd": 12,
+  "pdfStart": 13,
+  "pdfEnd": 17,
+  "illustrations": [
+   "早期英属北美殖民地农作物分布图",
+   "《 本草纲目》中所附葡萄和苜蓿图",
+   "英国人于16世纪绘制的马铃薯图",
+   "16世纪中叶德国学者绘制的番",
+   "荷兰画家梵高1885年创作的油画《吃马铃薯的人》"
+  ]
+ },
+ "book-10-l03": {
+  "printStart": 13,
+  "printEnd": 18,
+  "pdfStart": 18,
+  "pdfEnd": 23,
+  "illustrations": [
+   "蔬菜温室大棚",
+   "铧式犁",
+   "“ 杂交水稻之父”袁隆平在田间",
+   "现代化养鸡场",
+   "现代粮仓"
+  ]
+ },
+ "book-10-l04": {
+  "printStart": 19,
+  "printEnd": 24,
+  "pdfStart": 24,
+  "pdfEnd": 29,
+  "illustrations": [
+   "战国铁犁铧",
+   "四川成都老官山汉墓出土的",
+   "水排复原模型",
+   "河姆渡遗址出土的石制农具",
+   "蜀锦提花机模型"
+  ]
+ },
+ "book-10-l05": {
+  "printStart": 25,
+  "printEnd": 29,
+  "pdfStart": 30,
+  "pdfEnd": 34,
+  "illustrations": [
+   "用来锻造大型锻件的蒸汽锤",
+   "工业革命期间的纺织工厂车间",
+   "英国伦敦哥伦比亚路市场",
+   "芝加哥工人大罢工"
+  ]
+ },
+ "book-10-l06": {
+  "printStart": 30,
+  "printEnd": 35,
+  "pdfStart": 35,
+  "pdfEnd": 40,
+  "illustrations": [
+   "第55颗北斗导航卫星发射时的场景",
+   "世界第一台电子计算机“埃尼阿克”",
+   "苏联发射的世界上第一颗人造",
+   "无人车间",
+   "“ 奋斗者号”载人潜水器"
+  ]
+ },
+ "book-10-l07": {
+  "printStart": 36,
+  "printEnd": 41,
+  "pdfStart": 41,
+  "pdfEnd": 46,
+  "illustrations": [
+   "《 清明上河图》（局部）",
+   "“ 南海1号”沉船上的瓷碗",
+   "石染典买马契"
+  ]
+ },
+ "book-10-l08": {
+  "printStart": 42,
+  "printEnd": 47,
+  "pdfStart": 47,
+  "pdfEnd": 52,
+  "illustrations": [
+   "1914年主要资本主义国家资本输出示意图",
+   "繁忙的阿姆斯特丹港口",
+   "1914年主要帝国主义国家资本输出示意图"
+  ]
+ },
+ "book-10-l09": {
+  "printStart": 48,
+  "printEnd": 55,
+  "pdfStart": 53,
+  "pdfEnd": 60,
+  "illustrations": [
+   "中国政府采购网主页",
+   "广交会展馆",
+   "位于日内瓦的世界贸易组织总部大楼",
+   "1987年在珠海出现的中国大陆"
+  ]
+ },
+ "book-10-l10": {
+  "printStart": 56,
+  "printEnd": 62,
+  "pdfStart": 61,
+  "pdfEnd": 67,
+  "illustrations": [
+   "清朝《武昌汉口鸟瞰图》",
+   "古代两河流域城市平面图",
+   "古罗马的地下排水道",
+   "古罗马住宅复原图",
+   "古罗马高层住宅模型"
+  ]
+ },
+ "book-10-l11": {
+  "printStart": 63,
+  "printEnd": 68,
+  "pdfStart": 68,
+  "pdfEnd": 73,
+  "illustrations": [
+   "美国摩尔购物中心",
+   "北京城市景观",
+   "清末上海街道的煤气路灯",
+   "19世纪中叶烟囱林立"
+  ]
+ },
+ "book-10-l12": {
+  "printStart": 69,
+  "printEnd": 74,
+  "pdfStart": 74,
+  "pdfEnd": 79,
+  "illustrations": [
+   "南宋海上贸易路线示意图",
+   "约公元前3500年两河流域的双轮车",
+   "约公元前2500年的埃及海船",
+   "荷兰阿姆斯特丹运河城区",
+   "磁罗盘24位图"
+  ]
+ },
+ "book-10-l13": {
+  "printStart": 75,
+  "printEnd": 81,
+  "pdfStart": 80,
+  "pdfEnd": 86,
+  "illustrations": [
+   "英法海底隧道示意图",
+   "港珠澳大桥",
+   "通行之初的科隆—波恩高速公路",
+   "1988—2020年中国高速公路里程",
+   "“ 东风号”远洋货轮"
+  ]
+ },
+ "book-10-l14": {
+  "printStart": 82,
+  "printEnd": 87,
+  "pdfStart": 87,
+  "pdfEnd": 92,
+  "illustrations": [
+   "《 温疫论》书影",
+   "15世纪关于黑死病的木刻版画",
+   "葛洪（283—343）",
+   "明仿宋针灸铜人",
+   "李时珍（约1518—1593）"
+  ]
+ },
+ "book-10-l15": {
+  "printStart": 88,
+  "printEnd": 92,
+  "pdfStart": 93,
+  "pdfEnd": 97,
+  "illustrations": [
+   "深圳市的医护人员为儿童注射疫苗",
+   "1941年毛泽东为中国医科",
+   "社区卫生服务机构为儿童做健康检查",
+   "乡村医生在为农民诊断病情",
+   "中国援非医疗队在马拉维为病人检查"
+  ]
+ },
+ "book-10-activity-01": {
+  "printStart": 93,
+  "printEnd": 95,
+  "pdfStart": 98,
+  "pdfEnd": 100,
+  "illustrations": []
+ },
+ "book-11-l01": {
+  "printStart": 2,
+  "printEnd": 7,
+  "pdfStart": 7,
+  "pdfEnd": 12,
+  "illustrations": [
+   "社稷坛",
+   "四羊方尊",
+   "孔子（公元前551—前479）",
+   "贵州修文阳明洞",
+   "孟子（约公元前372—前289）"
+  ]
+ },
+ "book-11-l02": {
+  "printStart": 8,
+  "printEnd": 14,
+  "pdfStart": 13,
+  "pdfEnd": 19,
+  "illustrations": [
+   "《 诗经》书影",
+   "云冈石窟露天大佛",
+   "江南机器制造总局翻译馆",
+   "瑞典首都的中国宫"
+  ]
+ },
+ "book-11-l03": {
+  "printStart": 15,
+  "printEnd": 20,
+  "pdfStart": 20,
+  "pdfEnd": 25,
+  "illustrations": [
+   "用楔形文字书写的信件",
+   "楔形文字的变化",
+   "那尔迈调色板",
+   "伊本·西那诞辰1000周年的纪",
+   "卡尔纳克神庙多柱式大厅想象图"
+  ]
+ },
+ "book-11-l04": {
+  "printStart": 21,
+  "printEnd": 25,
+  "pdfStart": 26,
+  "pdfEnd": 30,
+  "illustrations": [
+   "柏拉图（左边站立者）与学生讨",
+   "亚里士多德",
+   "托马斯·阿奎那（ 约1225—1274）",
+   "《 罗兰之歌》中的插画",
+   "《 罗马民法大全》中的一页"
+  ]
+ },
+ "book-11-l05": {
+  "printStart": 26,
+  "printEnd": 33,
+  "pdfStart": 31,
+  "pdfEnd": 38,
+  "illustrations": [
+   "美洲印第安美文洲明印分第布安图文明分布图",
+   "印章文字",
+   "吴哥窟",
+   "紫式部（约978—约1016）像",
+   "玛雅文字"
+  ]
+ },
+ "book-11-l06": {
+  "printStart": 34,
+  "printEnd": 37,
+  "pdfStart": 39,
+  "pdfEnd": 42,
+  "illustrations": [
+   "埃及雕刻中的赫梯战车和士兵",
+   "大流士一世与他的敌人",
+   "贵霜帝国时期的钱币"
+  ]
+ },
+ "book-11-l07": {
+  "printStart": 38,
+  "printEnd": 42,
+  "pdfStart": 43,
+  "pdfEnd": 47,
+  "illustrations": [
+   "美国新墨西哥州一个保留区内的印第",
+   "集聚在船上的华工",
+   "修建中央太平洋铁路的华工",
+   "澳大利亚悉尼的唐人街"
+  ]
+ },
+ "book-11-l08": {
+  "printStart": 43,
+  "printEnd": 48,
+  "pdfStart": 48,
+  "pdfEnd": 53,
+  "illustrations": [
+   "表现跨国公司雇员在全球流动特",
+   "中华人民共和国外国人永久居留身份证",
+   "“ 硅谷”",
+   "1960—1990年美国总人口增长中移民的比例",
+   "福德祠"
+  ]
+ },
+ "book-11-l09": {
+  "printStart": 49,
+  "printEnd": 54,
+  "pdfStart": 54,
+  "pdfEnd": 59,
+  "illustrations": [
+   "丝绸之路路线示意图",
+   "唐朝胡商牵骆驼俑",
+   "绘有身着丝绸妇女形象",
+   "甘肃敦煌莫高窟323窟的初唐壁",
+   "波斯人模仿明朝青花瓷制"
+  ]
+ },
+ "book-11-l10": {
+  "printStart": 55,
+  "printEnd": 60,
+  "pdfStart": 60,
+  "pdfEnd": 65,
+  "illustrations": [
+   "油–醋瓶",
+   "荷兰东印度公司的股票",
+   "荷兰殖民扩张示意图（15世纪末—17世纪）",
+   "《在安托尼妈妈的旅店》（油画）",
+   "法国设计师设计的女装"
+  ]
+ },
+ "book-11-l11": {
+  "printStart": 61,
+  "printEnd": 66,
+  "pdfStart": 66,
+  "pdfEnd": 71,
+  "illustrations": [
+   "蒙古军队西征示意图",
+   "战场上的亚历山大",
+   "公元前275年左右的希腊化世界"
+  ]
+ },
+ "book-11-l12": {
+  "printStart": 67,
+  "printEnd": 72,
+  "pdfStart": 72,
+  "pdfEnd": 77,
+  "illustrations": [
+   "英军指挥官约翰·伯戈因向美军",
+   "生活在巴西的印第安儿童",
+   "十二月党人起义的情景",
+   "《 盛世危言》书影"
+  ]
+ },
+ "book-11-l13": {
+  "printStart": 73,
+  "printEnd": 79,
+  "pdfStart": 78,
+  "pdfEnd": 84,
+  "illustrations": [
+   "在第一次世界大战中为英国作战",
+   "反法战争中的胡志明",
+   "印度国家博物馆",
+   "1988年汉城①奥运会的宣传海报",
+   "塔哈侯赛因（1889—1973）"
+  ]
+ },
+ "book-11-l14": {
+  "printStart": 80,
+  "printEnd": 86,
+  "pdfStart": 85,
+  "pdfEnd": 91,
+  "illustrations": [
+   "北京国子监的琉璃牌坊",
+   "《 白鹿洞书院揭示》",
+   "清华学校招收的第一批学生合影",
+   "发现于山西应县木塔的辽代雕版",
+   "美国国会图书馆"
+  ]
+ },
+ "book-11-l15": {
+  "printStart": 87,
+  "printEnd": 92,
+  "pdfStart": 92,
+  "pdfEnd": 97,
+  "illustrations": [
+   "列入第一批全国重点文物保护单",
+   "北京明清故宫内的养心殿",
+   "1979年列入《世界遗产名录》",
+   "良渚古城遗址",
+   "庞贝古城遗址"
+  ]
+ },
+ "book-11-activity-01": {
+  "printStart": 93,
+  "printEnd": 95,
+  "pdfStart": 98,
+  "pdfEnd": 100,
+  "illustrations": []
+ }
 }
