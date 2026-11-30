@@ -1,0 +1,1 @@
+{"status":"FAIL","errMsg":"Error: QR code expired, please try again (code 25)"}
