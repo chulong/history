@@ -241,6 +241,27 @@
   padding: 0 8rpx;
 }
 
+/* 「这句是教材说的，还是我们加的」——两种出处必须一眼分得开 */
+.quote-card__origin {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 21rpx;
+  letter-spacing: 0.4rpx;
+  padding-left: 12rpx;
+  border-left: 4rpx solid #c9b79a;
+  color: #7a6a52;
+}
+
+.quote-card__origin.is-textbook {
+  border-left-color: #8a6a3a;
+  color: #6b4a1f;
+}
+
+.quote-card__origin.is-supplement {
+  border-left-color: #7d8a6a;
+  color: #55603f;
+}
+
 .quote-card__gloss {
   display: block;
   font-size: 23rpx;

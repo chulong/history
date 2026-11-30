@@ -1,0 +1,1906 @@
+{
+"q-lunyu-huan-gong": {
+"inTextbook": false,
+"lesson": "book-01-l06",
+"seg": [
+0,
+1
+]
+},
+"q-lunyu-xue-si": {
+"inTextbook": true,
+"lesson": "book-01-l08",
+"seg": [
+1,
+1
+]
+},
+"q-mengzi-dazhangfu": {
+"inTextbook": true,
+"lesson": "book-01-l08",
+"seg": [
+1,
+1
+]
+},
+"q-daodejing-peng": {
+"inTextbook": false,
+"lesson": "book-01-l08",
+"seg": [
+0,
+1
+]
+},
+"q-shiji-36jun": {
+"inTextbook": false,
+"lesson": "book-01-l09",
+"seg": [
+0,
+1
+]
+},
+"q-shiji-wanghou": {
+"inTextbook": true,
+"lesson": "book-01-l10",
+"seg": [
+1,
+1
+]
+},
+"q-hanshu-dongzhongshu": {
+"inTextbook": false,
+"lesson": "book-01-l12",
+"seg": [
+0,
+1
+]
+},
+"q-zhenguan-zhou-shui": {
+"inTextbook": false,
+"lesson": "book-02-l02",
+"seg": [
+0,
+1
+]
+},
+"q-jinggao-qingnian": {
+"inTextbook": false,
+"lesson": "book-03-l12",
+"seg": [
+0,
+1
+]
+},
+"q-gongchandangxuanyan": {
+"inTextbook": false,
+"lesson": "book-06-l11",
+"seg": [
+0,
+1
+]
+},
+"q-renquan-xuanyan": {
+"inTextbook": false,
+"lesson": "book-05-l19",
+"seg": [
+0,
+1
+]
+},
+"q-quanli-faan": {
+"inTextbook": true,
+"lesson": "book-05-l17",
+"seg": [
+1,
+1
+]
+},
+"q-maozedong-zhanqi": {
+"inTextbook": true,
+"lesson": "book-04-l01",
+"seg": [
+1,
+1
+]
+},
+"q-shiji-xuanyuan": {
+"inTextbook": false,
+"lesson": "book-01-l03",
+"seg": [
+0,
+1
+]
+},
+"q-yapian-xuanyan": {
+"inTextbook": false,
+"lesson": "book-03-l01",
+"seg": [
+0,
+1
+]
+},
+"q-shiji-sujin-linzi": {
+"inTextbook": true,
+"lesson": "book-07-l02",
+"seg": [
+1,
+1
+]
+},
+"q-shiji-shangjun-bianfa": {
+"inTextbook": true,
+"lesson": "book-07-l02",
+"seg": [
+1,
+1
+]
+},
+"q-hanshu-jingdi-wenjing": {
+"inTextbook": true,
+"lesson": "book-07-l04",
+"seg": [
+1,
+1
+]
+},
+"q-liaoshi-nanbeimian": {
+"inTextbook": true,
+"lesson": "book-07-l10",
+"seg": [
+2,
+2
+]
+},
+"q-sishu-huoowen-li": {
+"inTextbook": true,
+"lesson": "book-07-l12",
+"seg": [
+1,
+1
+]
+},
+"q-houhanshu-tongzhongshu": {
+"inTextbook": true,
+"lesson": "book-09-l01",
+"seg": [
+1,
+1
+]
+},
+"q-jinshu-duanzhuo-jiupin": {
+"inTextbook": true,
+"lesson": "book-09-l05",
+"seg": [
+1,
+1
+]
+},
+"q-baihutong-shennong": {
+"inTextbook": true,
+"lesson": "book-10-l01",
+"seg": [
+1,
+1
+]
+},
+"q-zhouyi-xueju": {
+"inTextbook": true,
+"lesson": "book-10-l10",
+"seg": [
+1,
+1
+]
+},
+"q-mengzi-hongshui": {
+"inTextbook": true,
+"lesson": "book-10-l10",
+"seg": [
+1,
+1
+]
+},
+"q-hanshu-jiashan-chidao": {
+"inTextbook": true,
+"lesson": "book-10-l12",
+"seg": [
+1,
+1
+]
+},
+"q-liji-yueji": {
+"inTextbook": true,
+"lesson": "book-11-l01",
+"seg": [
+1,
+1
+]
+},
+"q-shiji-taishigong-tushu": {
+"inTextbook": true,
+"lesson": "book-11-l14",
+"seg": [
+1,
+1
+]
+},
+"q-mengzi-jingtian": {
+"inTextbook": true,
+"lesson": "book-07-l01",
+"seg": [
+1,
+1
+]
+},
+"q-shiji-lisi-jianzhu": {
+"inTextbook": true,
+"lesson": "book-07-l03",
+"seg": [
+2,
+2
+]
+},
+"q-fengjianlun-qinzhi": {
+"inTextbook": true,
+"lesson": "book-07-l03",
+"seg": [
+1,
+1
+]
+},
+"q-weishu-gaozu-xiaowen": {
+"inTextbook": true,
+"lesson": "book-07-l05",
+"seg": [
+1,
+1
+]
+},
+"q-bianhe-huaigu": {
+"inTextbook": true,
+"lesson": "book-07-l06",
+"seg": [
+1,
+1
+]
+},
+"q-hanyuanji-liangshuifa": {
+"inTextbook": true,
+"lesson": "book-07-l07",
+"seg": [
+1,
+1
+]
+},
+"q-qiminyaoshu-xu": {
+"inTextbook": true,
+"lesson": "book-07-l08",
+"seg": [
+1,
+1
+]
+},
+"q-fantaishi-jizhi": {
+"inTextbook": true,
+"lesson": "book-07-l09",
+"seg": [
+2,
+2
+]
+},
+"q-huangmingzuxun-feixiang": {
+"inTextbook": false,
+"lesson": "book-07-l13",
+"seg": [
+0,
+1
+]
+},
+"q-qinggaozong-zhuanduan": {
+"inTextbook": true,
+"lesson": "book-07-l14",
+"seg": [
+1,
+1
+]
+},
+"q-zhaoyuzhi-huizhou": {
+"inTextbook": true,
+"lesson": "book-07-l15",
+"seg": [
+1,
+1
+]
+},
+"q-maozedong-banzhimin": {
+"inTextbook": true,
+"lesson": "book-07-l17",
+"seg": [
+1,
+1
+]
+},
+"q-qingdezong-mingdingguoshi": {
+"inTextbook": true,
+"lesson": "book-07-l18",
+"seg": [
+1,
+1
+]
+},
+"q-shangyu-liangzhonghua": {
+"inTextbook": true,
+"lesson": "book-07-l18",
+"seg": [
+1,
+1
+]
+},
+"q-sunzhongshan-zhenjiejue": {
+"inTextbook": true,
+"lesson": "book-07-l19",
+"seg": [
+1,
+1
+]
+},
+"q-chenduxiu-zuihoujuewu": {
+"inTextbook": true,
+"lesson": "book-07-l20",
+"seg": [
+1,
+1
+]
+},
+"q-zhonggong-diyigangling": {
+"inTextbook": true,
+"lesson": "book-07-l21",
+"seg": [
+1,
+1
+]
+},
+"q-changzheng-jingshen": {
+"inTextbook": true,
+"lesson": "book-07-l22",
+"seg": [
+1,
+1
+]
+},
+"q-labei-riji": {
+"inTextbook": true,
+"lesson": "book-07-l23",
+"seg": [
+1,
+1
+]
+},
+"q-lunchijiuzhan": {
+"inTextbook": true,
+"lesson": "book-07-l24",
+"seg": [
+1,
+1
+]
+},
+"q-minjin-shiju-xuanyan": {
+"inTextbook": true,
+"lesson": "book-07-l25",
+"seg": [
+1,
+1
+]
+},
+"q-pengdehuai-chaoxian": {
+"inTextbook": true,
+"lesson": "book-07-l26",
+"seg": [
+1,
+1
+]
+},
+"q-lunshidaguanxi": {
+"inTextbook": true,
+"lesson": "book-07-l27",
+"seg": [
+1,
+1
+]
+},
+"q-deng-jiefangsixiang": {
+"inTextbook": true,
+"lesson": "book-07-l28",
+"seg": [
+1,
+1
+]
+},
+"q-100zhoungnian-jianghua": {
+"inTextbook": true,
+"lesson": "book-07-l29",
+"seg": [
+1,
+1
+]
+},
+"q-rongzhai-tongbang": {
+"inTextbook": true,
+"lesson": "book-07-l11",
+"seg": [
+1,
+1
+]
+},
+"q-guangdongjunwuji-sanyuanli": {
+"inTextbook": true,
+"lesson": "book-07-l16",
+"seg": [
+2,
+2
+]
+},
+"q-beijingxuejie-xuanyan": {
+"inTextbook": true,
+"lesson": "book-03-l13",
+"seg": [
+1,
+1
+]
+},
+"q-xianfa-1954": {
+"inTextbook": true,
+"lesson": "book-04-l04",
+"seg": [
+1,
+1
+]
+},
+"q-shijieshi-ziliao-junshitandingbao": {
+"inTextbook": true,
+"lesson": "book-08-l04",
+"seg": [
+1,
+1
+]
+},
+"q-unhcr-2017-nanmin": {
+"inTextbook": true,
+"lesson": "book-11-l08",
+"seg": [
+1,
+1
+]
+},
+"q-yuanren-ge": {
+"inTextbook": true,
+"lesson": "book-08-l01",
+"seg": [
+1,
+1
+]
+},
+"q-daliushi-mingwen": {
+"inTextbook": true,
+"lesson": "book-08-l02",
+"seg": [
+3,
+3
+]
+},
+"q-wanminfa-dingyi": {
+"inTextbook": true,
+"lesson": "book-08-l03",
+"seg": [
+1,
+1
+]
+},
+"q-yiben-baitutai-mojiadishao": {
+"inTextbook": true,
+"lesson": "book-08-l05",
+"seg": [
+1,
+1
+]
+},
+"q-zhenghe-zhuan-liangqichao": {
+"inTextbook": true,
+"lesson": "book-08-l06",
+"seg": [
+1,
+1
+]
+},
+"q-zibenlun-yuanshijilei": {
+"inTextbook": true,
+"lesson": "book-08-l07",
+"seg": [
+1,
+1
+]
+},
+"q-kangde-qimeng": {
+"inTextbook": true,
+"lesson": "book-08-l08",
+"seg": [
+2,
+2
+]
+},
+"q-jiefangheiren-xuanyan": {
+"inTextbook": true,
+"lesson": "book-08-l09",
+"seg": [
+1,
+1
+]
+},
+"q-gongchandangxuanyan-shijieshichang": {
+"inTextbook": true,
+"lesson": "book-08-l10",
+"seg": [
+2,
+2
+]
+},
+"q-makesi-muqian-jianghua": {
+"inTextbook": true,
+"lesson": "book-08-l11",
+"seg": [
+1,
+1
+]
+},
+"q-buliedian-shuangzhong-shiming": {
+"inTextbook": true,
+"lesson": "book-08-l12",
+"seg": [
+1,
+1
+]
+},
+"q-tilake-yanjiang": {
+"inTextbook": true,
+"lesson": "book-08-l13",
+"seg": [
+1,
+1
+]
+},
+"q-guolian-mengyue-22": {
+"inTextbook": true,
+"lesson": "book-08-l14",
+"seg": [
+1,
+1
+]
+},
+"q-liening-xinjingjizhengce": {
+"inTextbook": true,
+"lesson": "book-08-l15",
+"seg": [
+2,
+2
+]
+},
+"q-gandi-fating-shengming": {
+"inTextbook": true,
+"lesson": "book-08-l16",
+"seg": [
+2,
+2
+]
+},
+"q-nikesong-kansas": {
+"inTextbook": true,
+"lesson": "book-08-l18",
+"seg": [
+1,
+1
+]
+},
+"q-nikesong-fuli-gaige": {
+"inTextbook": true,
+"lesson": "book-08-l19",
+"seg": [
+2,
+2
+]
+},
+"q-deng-nanfangtanhua": {
+"inTextbook": true,
+"lesson": "book-08-l20",
+"seg": [
+1,
+1
+]
+},
+"q-deng-duoji": {
+"inTextbook": true,
+"lesson": "book-08-l22",
+"seg": [
+1,
+1
+]
+},
+"q-deng-hepingfazhan": {
+"inTextbook": true,
+"lesson": "book-08-l23",
+"seg": [
+1,
+1
+]
+},
+"q-daxianzhang-39": {
+"inTextbook": true,
+"lesson": "book-09-l02",
+"seg": [
+1,
+1
+]
+},
+"q-shaanganbianqu-shizhenggangling": {
+"inTextbook": true,
+"lesson": "book-09-l03",
+"seg": [
+1,
+1
+]
+},
+"q-gaige40nian-jianghua": {
+"inTextbook": true,
+"lesson": "book-09-l04",
+"seg": [
+1,
+1
+]
+},
+"q-meiguo-wenguanfa": {
+"inTextbook": true,
+"lesson": "book-09-l06",
+"seg": [
+1,
+1
+]
+},
+"q-liting-keju": {
+"inTextbook": true,
+"lesson": "book-09-l07",
+"seg": [
+1,
+1
+]
+},
+"q-hanfeizi-youdu-fabugui": {
+"inTextbook": true,
+"lesson": "book-09-l08",
+"seg": [
+2,
+2
+]
+},
+"q-heigeer-fazhexue-pipan": {
+"inTextbook": true,
+"lesson": "book-09-l09",
+"seg": [
+1,
+1
+]
+},
+"q-jingshenwenming-jueyi": {
+"inTextbook": true,
+"lesson": "book-09-l10",
+"seg": [
+1,
+1
+]
+},
+"q-dongxiyangkao-yinshui": {
+"inTextbook": true,
+"lesson": "book-09-l11",
+"seg": [
+6,
+6
+]
+},
+"q-zhanzhengyuhepingfa": {
+"inTextbook": true,
+"lesson": "book-09-l12",
+"seg": [
+1,
+1
+]
+},
+"q-minzuquyuzizhifa": {
+"inTextbook": true,
+"lesson": "book-09-l13",
+"seg": [
+2,
+2
+]
+},
+"q-muqiandexingshi-renwu": {
+"inTextbook": true,
+"lesson": "book-09-l14",
+"seg": [
+1,
+1
+]
+},
+"q-guojihuobijijin-xieding": {
+"inTextbook": true,
+"lesson": "book-09-l15",
+"seg": [
+1,
+1
+]
+},
+"q-gerensuodeshuifa": {
+"inTextbook": true,
+"lesson": "book-09-l16",
+"seg": [
+1,
+1
+]
+},
+"q-qingchao-wenxiantongkao-baojia": {
+"inTextbook": true,
+"lesson": "book-09-l17",
+"seg": [
+3,
+3
+]
+},
+"q-tuopin-gongjian-jianghua": {
+"inTextbook": true,
+"lesson": "book-09-l18",
+"seg": [
+1,
+1
+]
+},
+"q-sandafaming-makesi": {
+"inTextbook": true,
+"lesson": "book-11-l02",
+"seg": [
+1,
+1
+]
+},
+"q-luomafa-engelsi": {
+"inTextbook": true,
+"lesson": "book-11-l04",
+"seg": [
+2,
+2
+]
+},
+"q-datangxiyuji-fanwen": {
+"inTextbook": true,
+"lesson": "book-11-l05",
+"seg": [
+1,
+1
+]
+},
+"q-taxituo-rimanren": {
+"inTextbook": true,
+"lesson": "book-11-l06",
+"seg": [
+2,
+2
+]
+},
+"q-xufuguoce-kuli": {
+"inTextbook": true,
+"lesson": "book-11-l07",
+"seg": [
+1,
+1
+]
+},
+"q-baijuyi-huxuannv": {
+"inTextbook": true,
+"lesson": "book-11-l09",
+"seg": [
+1,
+1
+]
+},
+"q-zhaoyi-zimingzhong": {
+"inTextbook": true,
+"lesson": "book-11-l10",
+"seg": [
+2,
+2
+]
+},
+"q-entaikesaiyisi-suscrit": {
+"inTextbook": true,
+"lesson": "book-11-l11",
+"seg": [
+1,
+1
+]
+},
+"q-liening-herzen": {
+"inTextbook": true,
+"lesson": "book-11-l12",
+"seg": [
+1,
+1
+]
+},
+"q-daxiyang-xianzhang": {
+"inTextbook": true,
+"lesson": "book-11-l13",
+"seg": [
+1,
+1
+]
+},
+"q-baocun-guji-zhangcheng": {
+"inTextbook": true,
+"lesson": "book-11-l15",
+"seg": [
+1,
+1
+]
+},
+"q-jinshu-chuanxilu-fanshu": {
+"inTextbook": true,
+"lesson": "book-10-l02",
+"seg": [
+1,
+1
+]
+},
+"q-shipinanquanfa": {
+"inTextbook": true,
+"lesson": "book-10-l03",
+"seg": [
+1,
+1
+]
+},
+"q-shuilunfu": {
+"inTextbook": true,
+"lesson": "book-10-l04",
+"seg": [
+1,
+1
+]
+},
+"q-shuangchengji-gongye": {
+"inTextbook": true,
+"lesson": "book-10-l05",
+"seg": [
+1,
+1
+]
+},
+"q-hulianwang-dahui-jianghua": {
+"inTextbook": true,
+"lesson": "book-10-l06",
+"seg": [
+1,
+1
+]
+},
+"q-fanerkute-hunzawenjian": {
+"inTextbook": true,
+"lesson": "book-10-l07",
+"seg": [
+1,
+1
+]
+},
+"q-yingguo-dongyindugongsi-texuzheng": {
+"inTextbook": true,
+"lesson": "book-10-l08",
+"seg": [
+1,
+1
+]
+},
+"q-guanmaozongxieding": {
+"inTextbook": true,
+"lesson": "book-10-l09",
+"seg": [
+1,
+1
+]
+},
+"q-manchesite-zhuzhai-baogao": {
+"inTextbook": true,
+"lesson": "book-10-l11",
+"seg": [
+5,
+5
+]
+},
+"q-huabei-jiaotong-wenti": {
+"inTextbook": true,
+"lesson": "book-10-l13",
+"seg": [
+1,
+1
+]
+},
+"q-shirifan-wenyi": {
+"inTextbook": true,
+"lesson": "book-10-l14",
+"seg": [
+1,
+1
+]
+},
+"q-chuanranbing-fangzhifa": {
+"inTextbook": true,
+"lesson": "book-10-l15",
+"seg": [
+1,
+1
+]
+},
+"q-liji-liyun-datong": {
+"inTextbook": true,
+"lesson": "book-01-l04",
+"seg": [
+3,
+3
+]
+},
+"q-zhanguoce-shangjun": {
+"inTextbook": true,
+"lesson": "book-01-l07",
+"seg": [
+1,
+1
+]
+},
+"q-baorenshaooqing-shu": {
+"inTextbook": true,
+"lesson": "book-01-l15",
+"seg": [
+1,
+1
+]
+},
+"q-haolixing-baigu": {
+"inTextbook": true,
+"lesson": "book-01-l16",
+"seg": [
+1,
+1
+]
+},
+"q-shiji-huozhiliezhuan-jiangnan": {
+"inTextbook": true,
+"lesson": "book-01-l18",
+"seg": [
+2,
+2
+]
+},
+"q-jiutangshu-cuirong-tianxiazhujin": {
+"inTextbook": true,
+"lesson": "book-02-l03",
+"seg": [
+2,
+2
+]
+},
+"q-liangzhouxing-huyue": {
+"inTextbook": true,
+"lesson": "book-02-l03",
+"seg": [
+2,
+2
+]
+},
+"q-dongjingmenghualu-yeshi": {
+"inTextbook": true,
+"lesson": "book-02-l09",
+"seg": [
+2,
+2
+]
+},
+"q-yuanshi-dilizhi-yichuan": {
+"inTextbook": true,
+"lesson": "book-02-l13",
+"seg": [
+1,
+1
+]
+},
+"q-mingtaizu-shilu-buXuchengxiang": {
+"inTextbook": true,
+"lesson": "book-02-l14",
+"seg": [
+1,
+1
+]
+},
+"q-zhizhitang-kaige": {
+"inTextbook": true,
+"lesson": "book-02-l15",
+"seg": [
+1,
+1
+]
+},
+"q-shaanxitongzhi-hanzai": {
+"inTextbook": true,
+"lesson": "book-02-l17",
+"seg": [
+3,
+3
+]
+},
+"q-chengweiyuan-hongloumeng-xu": {
+"inTextbook": true,
+"lesson": "book-02-l21",
+"seg": [
+1,
+1
+]
+},
+"q-yuguo-yuanmingyuan": {
+"inTextbook": true,
+"lesson": "book-03-l02",
+"seg": [
+5,
+5
+]
+},
+"q-tianchao-tianmu-zhidu": {
+"inTextbook": true,
+"lesson": "book-03-l03",
+"seg": [
+2,
+2
+]
+},
+"q-gengzi-xishou-congtan-zhihu": {
+"inTextbook": true,
+"lesson": "book-03-l04",
+"seg": [
+1,
+1
+]
+},
+"q-yihetuan-geyao": {
+"inTextbook": true,
+"lesson": "book-03-l07",
+"seg": [
+3,
+3
+]
+},
+"q-zhangshizhao-sunyixian-xu": {
+"inTextbook": true,
+"lesson": "book-03-l08",
+"seg": [
+2,
+2
+]
+},
+"q-huanghuagang-shilue-xu": {
+"inTextbook": true,
+"lesson": "book-03-l09",
+"seg": [
+1,
+1
+]
+},
+"q-linshi-dazongtong-xuanyanshu": {
+"inTextbook": true,
+"lesson": "book-03-l10",
+"seg": [
+1,
+1
+]
+},
+"q-taoyuan-xiwen": {
+"inTextbook": true,
+"lesson": "book-03-l11",
+"seg": [
+2,
+2
+]
+},
+"q-wuyuzhang-huiyilu-wusi": {
+"inTextbook": true,
+"lesson": "book-03-l14",
+"seg": [
+1,
+1
+]
+},
+"q-jiandang-jingshen": {
+"inTextbook": true,
+"lesson": "book-03-l14",
+"seg": [
+1,
+1
+]
+},
+"q-hongse-zhengquan-cunzai": {
+"inTextbook": true,
+"lesson": "book-03-l16",
+"seg": [
+1,
+1
+]
+},
+"q-lunfandui-riben-changzheng": {
+"inTextbook": true,
+"lesson": "book-03-l17",
+"seg": [
+4,
+4
+]
+},
+"q-zhangyang-xianyan": {
+"inTextbook": true,
+"lesson": "book-03-l18",
+"seg": [
+4,
+4
+]
+},
+"q-guogong-hezuo-xuanyan": {
+"inTextbook": true,
+"lesson": "book-03-l19",
+"seg": [
+1,
+1
+]
+},
+"q-taishibao-songhu-huiZhan": {
+"inTextbook": true,
+"lesson": "book-03-l19",
+"seg": [
+1,
+1
+]
+},
+"q-lunlianhe-zhengfu": {
+"inTextbook": true,
+"lesson": "book-03-l22",
+"seg": [
+1,
+1
+]
+},
+"q-dagongbao-maozedong-laile": {
+"inTextbook": true,
+"lesson": "book-03-l23",
+"seg": [
+1,
+1
+]
+},
+"q-tudifa-dagang-jueyi": {
+"inTextbook": true,
+"lesson": "book-03-l24",
+"seg": [
+1,
+1
+]
+},
+"q-qilv-zhanshen-nanjing": {
+"inTextbook": true,
+"lesson": "book-03-l24",
+"seg": [
+1,
+1
+]
+},
+"q-luxun-kuangren-riji": {
+"inTextbook": true,
+"lesson": "book-03-l26",
+"seg": [
+1,
+1
+]
+},
+"q-maozedong-yuanchao": {
+"inTextbook": true,
+"lesson": "book-04-l02",
+"seg": [
+2,
+2
+]
+},
+"q-tudigaifa-1950": {
+"inTextbook": true,
+"lesson": "book-04-l03",
+"seg": [
+1,
+1
+]
+},
+"q-jingjitizhigaige-jueding": {
+"inTextbook": true,
+"lesson": "book-04-l08",
+"seg": [
+2,
+2
+]
+},
+"q-jiangzemin-daoci-dengxiaoping": {
+"inTextbook": true,
+"lesson": "book-04-l10",
+"seg": [
+1,
+1
+]
+},
+"q-zhongguomeng-jianghua": {
+"inTextbook": true,
+"lesson": "book-04-l11",
+"seg": [
+1,
+1
+]
+},
+"q-xianfa-minzu-pingdeng": {
+"inTextbook": true,
+"lesson": "book-04-l12",
+"seg": [
+1,
+1
+]
+},
+"q-fanfenlieguojiafa": {
+"inTextbook": true,
+"lesson": "book-04-l14",
+"seg": [
+2,
+2
+]
+},
+"q-zhongyin-lianhe-shengming": {
+"inTextbook": true,
+"lesson": "book-04-l16",
+"seg": [
+1,
+1
+]
+},
+"q-lunshidaguanxi-yuanzidan": {
+"inTextbook": true,
+"lesson": "book-04-l18",
+"seg": [
+1,
+1
+]
+},
+"q-deng-guoji-danwei": {
+"inTextbook": true,
+"lesson": "book-04-l18",
+"seg": [
+1,
+1
+]
+},
+"q-wudange-gongchangshougongye": {
+"inTextbook": true,
+"lesson": "book-05-l13",
+"seg": [
+2,
+2
+]
+},
+"q-duli-xuanyan": {
+"inTextbook": true,
+"lesson": "book-05-l18",
+"seg": [
+1,
+1
+]
+},
+"q-manchengshi-gongren-zhuangkuang": {
+"inTextbook": true,
+"lesson": "book-05-l20",
+"seg": [
+2,
+2
+]
+},
+"q-gongchandangxuanyan-shitiao": {
+"inTextbook": true,
+"lesson": "book-05-l21",
+"seg": [
+3,
+3
+]
+},
+"q-lunrenminminzhuzhuanzheng-shiyue": {
+"inTextbook": true,
+"lesson": "book-06-l09",
+"seg": [
+1,
+1
+]
+},
+"q-lunfandui-riben-jiuguo-gongyue": {
+"inTextbook": true,
+"lesson": "book-06-l10",
+"seg": [
+1,
+1
+]
+},
+"q-hanshu-shihuozhi-jijin": {
+"inTextbook": true,
+"lesson": "book-01-l11",
+"seg": [
+3,
+3
+]
+},
+"q-houhanshu-huangfusong-huangjin": {
+"inTextbook": true,
+"lesson": "book-01-l13",
+"seg": [
+1,
+1
+]
+},
+"q-hanshu-zhangqian-zaokong": {
+"inTextbook": true,
+"lesson": "book-01-l14",
+"seg": [
+1,
+1
+]
+},
+"q-qianshenlun-weiqian": {
+"inTextbook": true,
+"lesson": "book-01-l17",
+"seg": [
+2,
+2
+]
+},
+"q-qiminyaoshu-zhonggu-shuntian": {
+"inTextbook": true,
+"lesson": "book-01-l20",
+"seg": [
+1,
+1
+]
+},
+"q-jiutangshu-limizhuan-suiwang": {
+"inTextbook": true,
+"lesson": "book-02-l01",
+"seg": [
+1,
+1
+]
+},
+"q-limizhengwen-qingnanshan": {
+"inTextbook": true,
+"lesson": "book-02-l01",
+"seg": [
+1,
+1
+]
+},
+"q-wujiabie-jimotianbao": {
+"inTextbook": true,
+"lesson": "book-02-l05",
+"seg": [
+2,
+2
+]
+},
+"q-songshi-zhiguanzhi-tongpan": {
+"inTextbook": true,
+"lesson": "book-02-l06",
+"seg": [
+1,
+1
+]
+},
+"q-tiangongkaiwu-xu-guivugu": {
+"inTextbook": true,
+"lesson": "book-02-l16",
+"seg": [
+1,
+1
+]
+},
+"q-yanbaozaji-junjichu": {
+"inTextbook": true,
+"lesson": "book-02-l20",
+"seg": [
+1,
+1
+]
+},
+"q-wangchao-huai-gu-bianhe": {
+"inTextbook": true,
+"lesson": "book-02-l01",
+"seg": [
+1,
+1
+]
+},
+"q-yangdiling-luoyin": {
+"inTextbook": true,
+"lesson": "book-02-l01",
+"seg": [
+1,
+1
+]
+},
+"q-wanghaichao-dongnanxingsheng": {
+"inTextbook": true,
+"lesson": "book-02-l12",
+"seg": [
+1,
+1
+]
+},
+"q-pozhenzi-zuilitaodeng": {
+"inTextbook": true,
+"lesson": "book-02-l08",
+"seg": [
+1,
+1
+]
+},
+"q-guoceshuohaichao-riben": {
+"inTextbook": true,
+"lesson": "book-03-l05",
+"seg": [
+1,
+1
+]
+},
+"q-bianfatongyi-gongqi": {
+"inTextbook": true,
+"lesson": "book-03-l06",
+"seg": [
+1,
+1
+]
+},
+"q-hanshu-dilizhi-woren": {
+"inTextbook": true,
+"lesson": "book-05-l11",
+"seg": [
+1,
+1
+]
+},
+"q-mosuolini-zhanshu": {
+"inTextbook": true,
+"lesson": "book-08-l17",
+"seg": [
+1,
+1
+]
+},
+"q-mosuolini-zhouzhou": {
+"inTextbook": true,
+"lesson": "book-06-l15",
+"seg": [
+1,
+1
+]
+},
+"q-guoceshuizhun-nanfanghaiyang": {
+"inTextbook": true,
+"lesson": "book-06-l14",
+"seg": [
+1,
+1
+]
+},
+"q-lianheguoxianzhang-zongzhi": {
+"inTextbook": true,
+"lesson": "book-06-l20",
+"seg": [
+1,
+1
+]
+},
+"q-zhonge-lianheshengming-2005": {
+"inTextbook": true,
+"lesson": "book-06-l21",
+"seg": [
+1,
+1
+]
+},
+"q-zhongfeiluntan-beijingxuanyan": {
+"inTextbook": true,
+"lesson": "book-08-l21",
+"seg": [
+1,
+1
+]
+},
+"q-chunqiugongyang-daiyitong": {
+"inTextbook": true,
+"lesson": "book-09-activity-01",
+"seg": [
+1,
+1
+]
+},
+"q-dongzhongshu-datong": {
+"inTextbook": true,
+"lesson": "book-09-activity-01",
+"seg": [
+1,
+1
+]
+},
+"q-mengzi-tianxiabenzhizaiguo": {
+"inTextbook": true,
+"lesson": "book-07-activity-01",
+"seg": [
+1,
+1
+]
+},
+"q-weishu-gaozu-xiaowen-b01l19": {
+"inTextbook": false,
+"lesson": "book-01-l19",
+"seg": [
+0,
+1
+]
+},
+"q-datangxiyuji-fanwen-b02l04": {
+"inTextbook": false,
+"lesson": "book-02-l04",
+"seg": [
+0,
+1
+]
+},
+"q-yuanshi-dilizhi-yichuan-b02l11": {
+"inTextbook": false,
+"lesson": "book-02-l11",
+"seg": [
+0,
+1
+]
+},
+"q-lunchijiuzhan-b03l21": {
+"inTextbook": false,
+"lesson": "book-03-l21",
+"seg": [
+0,
+1
+]
+},
+"q-lunshidaguanxi-jiji-b04l06": {
+"inTextbook": false,
+"lesson": "book-04-l06",
+"seg": [
+0,
+1
+]
+},
+"q-deng-jiefangsixiang-b04l07": {
+"inTextbook": false,
+"lesson": "book-04-l07",
+"seg": [
+0,
+1
+]
+},
+"q-gaige40nian-jianghua-b04l09": {
+"inTextbook": false,
+"lesson": "book-04-l09",
+"seg": [
+0,
+1
+]
+},
+"q-muqiandexingshi-renwu-b04l17": {
+"inTextbook": false,
+"lesson": "book-04-l17",
+"seg": [
+0,
+1
+]
+},
+"q-yuanrengэ-b05l03": {
+"inTextbook": false,
+"lesson": "book-05-l03",
+"seg": [
+0,
+1
+]
+},
+"q-entaikesaiyisi-b05l04": {
+"inTextbook": false,
+"lesson": "book-05-l04",
+"seg": [
+0,
+1
+]
+},
+"q-luomafa-engelsi-b05l05": {
+"inTextbook": false,
+"lesson": "book-05-l05",
+"seg": [
+0,
+2
+]
+},
+"q-rimanren-b05l07": {
+"inTextbook": false,
+"lesson": "book-05-l07",
+"seg": [
+0,
+2
+]
+},
+"q-zibenlun-yuanshijilei-b05l16": {
+"inTextbook": false,
+"lesson": "book-05-l16",
+"seg": [
+0,
+1
+]
+},
+"q-liaoshi-baiguanzhi-b02l07": {
+"inTextbook": false,
+"lesson": "book-02-l07",
+"seg": [
+0,
+2
+]
+},
+"q-zhaoyuzhi-jiangnan-b02l19": {
+"inTextbook": false,
+"lesson": "book-02-l19",
+"seg": [
+0,
+1
+]
+},
+"q-labei-riji-nanjing-b03l20": {
+"inTextbook": false,
+"lesson": "book-03-l20",
+"seg": [
+0,
+1
+]
+},
+"q-faxuezonglun-wanminfa-b05l10": {
+"inTextbook": false,
+"lesson": "book-05-l10",
+"seg": [
+0,
+1
+]
+},
+"q-zhengguo-dahanghaijia-b05l15": {
+"inTextbook": false,
+"lesson": "book-05-l15",
+"seg": [
+0,
+1
+]
+},
+"q-buliedian-yindu-b06l01": {
+"inTextbook": false,
+"lesson": "book-06-l01",
+"seg": [
+0,
+1
+]
+},
+"q-jiefangheinu-xuanyan-b06l03": {
+"inTextbook": false,
+"lesson": "book-06-l03",
+"seg": [
+0,
+1
+]
+},
+"q-guolianmengyue-b06l08": {
+"inTextbook": false,
+"lesson": "book-06-l08",
+"seg": [
+0,
+1
+]
+},
+"q-gandi-fating-b06l12": {
+"inTextbook": false,
+"lesson": "book-06-l12",
+"seg": [
+0,
+2
+]
+},
+"q-nikesong-kansascheng-b06l16": {
+"inTextbook": false,
+"lesson": "book-06-l16",
+"seg": [
+0,
+1
+]
+},
+"q-nikesong-fuli-b06l17": {
+"inTextbook": false,
+"lesson": "book-06-l17",
+"seg": [
+0,
+2
+]
+},
+"q-nanfangtanhua-b06l18": {
+"inTextbook": false,
+"lesson": "book-06-l18",
+"seg": [
+0,
+1
+]
+},
+"q-hepingfazhan-b06l22": {
+"inTextbook": false,
+"lesson": "book-06-l22",
+"seg": [
+0,
+1
+]
+},
+"q-deng-tici-shenzhen": {
+"inTextbook": true,
+"lesson": "book-04-l09",
+"seg": [
+1,
+1
+]
+},
+"q-deng-yiguoliangzhi-b04l13": {
+"inTextbook": true,
+"lesson": "book-04-l13",
+"seg": [
+2,
+2
+]
+},
+"q-hanmolabifadian-nuli": {
+"inTextbook": true,
+"lesson": "book-05-l02",
+"seg": [
+1,
+1
+]
+},
+"q-lincoln-liekai-fangzi": {
+"inTextbook": true,
+"lesson": "book-06-l03",
+"seg": [
+1,
+1
+]
+},
+"q-roosevelt-jiuzhiyanjiang": {
+"inTextbook": true,
+"lesson": "book-06-l13",
+"seg": [
+1,
+1
+]
+},
+"q-hanfeizi-shanggu": {
+"inTextbook": false,
+"lesson": "book-01-l01",
+"seg": [
+0,
+1
+]
+},
+"q-zuozhuan-siyuyurong": {
+"inTextbook": false,
+"lesson": "book-01-l05",
+"seg": [
+0,
+1
+]
+},
+"q-yuanshi-chengjisihan-jiwei": {
+"inTextbook": false,
+"lesson": "book-02-l10",
+"seg": [
+0,
+1
+]
+},
+"q-qingshigao-jinbenbaping": {
+"inTextbook": false,
+"lesson": "book-02-l18",
+"seg": [
+0,
+1
+]
+},
+"q-jingxingji-yajuluo": {
+"inTextbook": false,
+"lesson": "book-05-l12",
+"seg": [
+0,
+1
+]
+},
+"q-baihutong-shennong-b01l02": {
+"inTextbook": false,
+"lesson": "book-01-l02",
+"seg": [
+0,
+1
+]
+},
+"q-shuangchengji-gongye-b06l06": {
+"inTextbook": false,
+"lesson": "book-06-l06",
+"seg": [
+0,
+1
+]
+},
+"q-junshitan-dingbao-b05l10": {
+"inTextbook": false,
+"lesson": "book-05-l10",
+"seg": [
+0,
+1
+]
+},
+"q-shirifan-wenyi-b05l14": {
+"inTextbook": false,
+"lesson": "book-05-l14",
+"seg": [
+0,
+1
+]
+},
+"q-sandai-gaizao-jieri": {
+"inTextbook": false,
+"lesson": "book-04-l05",
+"seg": [
+0,
+1
+]
+},
+"q-yuanshuai-mingling-1955": {
+"inTextbook": false,
+"lesson": "book-04-l15",
+"seg": [
+0,
+1
+]
+},
+"q-liangpiao-tuiyi-1993": {
+"inTextbook": false,
+"lesson": "book-04-l19",
+"seg": [
+0,
+1
+]
+},
+"q-yafei-gongbao-zhiminzhuyi": {
+"inTextbook": false,
+"lesson": "book-06-l19",
+"seg": [
+0,
+1
+]
+}
+}

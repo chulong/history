@@ -145,6 +145,7 @@
         <text wx:if="{{item.a}}" class="quote-card__author">{{item.a}}{{item.e ? ' · ' + item.e : ''}}</text>
         <text wx:if="{{!item.v}}" class="quote-card__flag">待校勘</text>
       </view>
+      <text class="quote-card__origin {{item.tb ? 'is-textbook' : 'is-supplement'}}">{{item.tb ? '教材本课引文' : '课外补充 · 教材本课没引这段'}}</text>
       <text wx:if="{{item.g}}" class="quote-card__gloss">白话：{{item.g}}</text>
       <view class="quote-card__note"><text class="quote-card__note-label">对应教材</text><text class="quote-card__note-body">{{item.n}}</text></view>
     </view>

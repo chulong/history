@@ -35,6 +35,12 @@ for (const q of quotes) {
   if (!q.gloss) problems.push(`${where}: 缺白话`);
   if (!q.note) problems.push(`${where}: 缺「为什么这条能说明教材那句话」`);
   if (q.verified !== true && !q.checkNote) problems.push(`${where}: 未校勘却没写 checkNote`);
+  // R3 的另一半：必须说清这条「是教材本课引的」还是「我们配的」。
+  // 页面会把两者渲染成不同标注，所以这个字段不许缺、不许猜。
+  // textbook = 引文在本课教材页面里能逐字找到（check-quote-origin.py 判）；
+  // supplement = 教材没引这段，是我们从公版底本/报纸补的。
+  if (q.origin !== 'textbook' && q.origin !== 'supplement')
+    problems.push(`${where}: origin 必须是 textbook 或 supplement（现在：${q.origin}）`);
 }
 
 // 规则 R2：每课至少一条史料；没有就标「待补」，不许用转述冒充。
@@ -74,14 +80,15 @@ for (const q of quotes) {
     e: q.source.era || '',
     g: q.gloss,
     n: q.note,
-    v: q.verified === true ? 1 : 0
+    v: q.verified === true ? 1 : 0,
+    tb: q.origin === 'textbook' ? 1 : 0
   });
 }
 
 function emit(data) {
   return `/* 自动生成，请勿手改。生成脚本：content-model/build-quotes.js
  * 史料原文层（按分册切分，随分包下发，不进主包）。
- * 每条含：原文 o / 出处 s / 作者 a / 年代 e / 白话 g / 与教材的对应 n / 是否已校勘 v
+ * 每条含：原文 o / 出处 s / 作者 a / 年代 e / 白话 g / 与教材的对应 n / 是否已校勘 v / 是否教材本课所引 tb
  */
 const QUOTES = ${JSON.stringify(data.QUOTES)};
 
