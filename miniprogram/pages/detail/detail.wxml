@@ -12,7 +12,7 @@
     <view class="detail-cover__summary">{{item.summary}}</view>
   </view>
 
-  <view class="detail-share-card" bindtap="openShareCard"><view class="detail-share-card__copy"><text class="detail-share-card__eyebrow">HISTORY SNAPSHOT</text><text class="detail-share-card__title">做成一张历史分享卡</text></view><text class="detail-share-card__arrow">›</text></view>
+  <view class="detail-share-card" bindtap="openShareCard"><view class="detail-share-card__copy"><text class="detail-share-card__eyebrow">分享卡</text><text class="detail-share-card__title">做成一张历史分享卡</text></view><text class="detail-share-card__arrow">›</text></view>
 
     <view wx:if="{{itemType === 'events' && readingChain.length}}" class="detail-block causal-chain card">
     <view class="causal-chain__heading"><view class="detail-block-title">{{item.contentKind === '教材知识点' ? '知识脉络' : '事件因果链'}}</view><text class="causal-chain__legend">背景 · 变化 · 影响</text></view>

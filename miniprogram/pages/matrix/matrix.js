@@ -82,31 +82,76 @@ function bubbleAlign(percent) {
   return 'mid';
 }
 
-// 时间条总宽（rpx）。屏宽是 750rpx，这里给 2600rpx ≈ 3.5 屏，
-// 才有「左右移动还有得移」的余地。
-// 不做更宽是因为再宽就要滑很多次才能从头到尾。
-const STRIP_WIDTH = 2600;
+// 时间条总宽（rpx）。屏宽 750rpx，这里给 7500rpx = 10 屏。
+// 刻意不把整部历史塞进一屏：塞进一屏就意味着刻度挤在一起（实测
+// 1692px 时有 3 处年代文字重叠），而且 1px 跨几十年根本选不准。
+// 现在屏上只显示一段，其余靠拖——尺子变长，字就不挤了。
+const STRIP_WIDTH = 7500;
 
 // 时间条刻度：按「历史读物真正会提到的年代」选，不是机械等分。
+// 尺子拉长到 10 屏后有地方放字了，所以补到 20 条，让每段都有参照物。
+// rank：文字挤不下时谁先让位。1 = 教材里绕不开的年代，数字越大越先被隐。
 const STRIP_TICKS = [
-  { year: -500000, label: '数十万年前', major: true },
-  { year: -10000, label: '前1万', major: false },
-  { year: -3500, label: '前3500', major: true },
-  { year: -2000, label: '前2000', major: false },
-  { year: -1046, label: '前1046', major: false },
-  { year: -221, label: '前221', major: true },
-  { year: 0, label: '公元元年', major: true },
-  { year: 618, label: '618', major: false },
-  { year: 960, label: '960', major: false },
-  { year: 1368, label: '1368', major: true },
-  { year: 1840, label: '1840', major: true },
-  { year: 1949, label: '1949', major: true },
-  { year: 2025, label: '今', major: true }
+  { year: -500000, label: '数十万年前', major: true, rank: 1 },
+  { year: -100000, label: '前10万', major: false, rank: 4 },
+  { year: -10000, label: '前1万', major: true, rank: 3 },
+  { year: -5000, label: '前5000', major: false, rank: 4 },
+  { year: -3500, label: '前3500', major: true, rank: 1 },
+  { year: -2070, label: '前2070', major: false, rank: 3 },
+  { year: -1046, label: '前1046', major: true, rank: 2 },
+  { year: -770, label: '前770', major: false, rank: 3 },
+  { year: -221, label: '前221', major: true, rank: 1 },
+  { year: 0, label: '公元元年', major: true, rank: 1 },
+  { year: 220, label: '220', major: false, rank: 4 },
+  { year: 618, label: '618', major: true, rank: 2 },
+  { year: 960, label: '960', major: true, rank: 3 },
+  { year: 1271, label: '1271', major: false, rank: 4 },
+  { year: 1368, label: '1368', major: true, rank: 2 },
+  { year: 1644, label: '1644', major: true, rank: 3 },
+  { year: 1840, label: '1840', major: true, rank: 1 },
+  { year: 1912, label: '1912', major: false, rank: 3 },
+  { year: 1949, label: '1949', major: true, rank: 1 },
+  // 「今」只是个收尾，和 1949 中心只差 41px 必然冲突；
+  // 1949 是教材里绕不开的年代，让它赢。
+  { year: 2025, label: '今', major: true, rank: 5 }
 ];
 
-function buildStripTicks() {
-  return STRIP_TICKS.map((t) => ({
-    label: t.label,
+// 尺子是非线性的，光把尺子拉长消不掉重叠：
+// 「前1万/前5000/前3500」挤在史前段的尾巴，「1912/1949/今」挤在最右。
+// 做法：刻度线全部保留（密集本身就是信息），只按优先级帮文字让位：
+// 证明装不下的标签隐掉，避免字叠字。
+function buildStripTicks(axisWidthPx) {
+  const axis = axisWidthPx || 3400;
+  const GAP = 14;        // 标签间最小安全间距
+  // 20rpx 字号实测：汉字约 10px，数字约 6.7px。
+  // 统一按 10px/字会把「1949」这种纯数字标签高估 13px，白白挤掉位置。
+  const widthOf = (s) => {
+    let w = 0;
+    for (const ch of s) w += /[0-9]/.test(ch) ? 6.7 : 10;
+    return w;
+  };
+
+  const withPos = STRIP_TICKS.map((t, i) => ({
+    ...t,
+    i,
+    x: (sliderValueForYear(t.year) / SLIDER_MAX) * axis
+  }));
+
+  // 按 rank 占位：1840/1949/前221 这些教材里绕不开的年代优先保留
+  const order = withPos.slice().sort((a, b) => (a.rank - b.rank) || (a.i - b.i));
+  const boxes = [];
+  const shown = new Set();
+  for (const t of order) {
+    const w = widthOf(t.label);
+    const L = t.x - w / 2;
+    const R = t.x + w / 2;
+    if (boxes.some((q) => L < q.R + GAP && R > q.L - GAP)) continue;
+    boxes.push({ L, R });
+    shown.add(t.i);
+  }
+
+  return withPos.map((t) => ({
+    label: shown.has(t.i) ? t.label : '',
     major: t.major,
     pos: (sliderValueForYear(t.year) / SLIDER_MAX) * 100
   }));
@@ -394,8 +439,11 @@ Page({
         this.stripViewWidth = res[0].width;
         this.stripAxisWidth = res[1].width;
         this.stripPad = res[0].width / 2;
-        // padding 用 px 写进 style，避免 rpx 换算误差
-        this.setData({ stripPad: this.stripPad }, () => this.syncStripToFocus());
+        // 拿到真实轴宽后重算一次刻度，按实测宽度决定哪些标签装得下
+        this.setData({
+          stripPad: this.stripPad,
+          stripTicks: buildStripTicks(res[1].width)
+        }, () => this.syncStripToFocus());
       });
   },
 

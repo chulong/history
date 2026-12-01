@@ -47,7 +47,7 @@
             <view class="strip__axis"></view>
             <view wx:for="{{stripTicks}}" wx:key="label" class="strip__tick {{item.major ? 'is-major' : ''}}" style="left:{{item.pos}}%">
               <view class="strip__tick-line"></view>
-              <text class="strip__tick-label">{{item.label}}</text>
+              <text wx:if="{{item.label}}" class="strip__tick-label">{{item.label}}</text>
             </view>
           </view>
         </scroll-view>

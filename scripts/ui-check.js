@@ -197,6 +197,57 @@ async function checkInteractions(mp) {
       aw >= vw * 3,
       `轴 ${aw.toFixed(0)}px / 屏 ${vw.toFixed(0)}px = ${(aw / vw).toFixed(1)} 屏`
     ]);
+
+    // 年代文字不得重叠（图 1 里用户看到的就是这个）
+    const tickLabels = await page.$$('.strip__tick-label');
+    const tickBoxes = [];
+    for (const l of tickLabels) {
+      const o = await l.offset();
+      const z = await l.size();
+      tickBoxes.push({ t: ((await l.text()) || '').trim(), L: o.left, R: o.left + z.width });
+    }
+    tickBoxes.sort((a, b) => a.L - b.L);
+    const clashes = [];
+    for (let i = 1; i < tickBoxes.length; i += 1) {
+      if (tickBoxes[i].L < tickBoxes[i - 1].R) {
+        clashes.push(`${tickBoxes[i - 1].t}/${tickBoxes[i].t}`);
+      }
+    }
+    results.push([
+      '年代文字无重叠',
+      clashes.length === 0,
+      clashes.length ? clashes.join(' ') : `${tickBoxes.length} 条全部错开`
+    ]);
+  }
+
+  // 详情页收藏/分享：view 和 button 并排，button 自带 UA 宽度会把格式撞乱
+  await mp.reLaunch('/pages/matrix/matrix');
+  await sleep(2600);
+  page = await mp.currentPage();
+  const firstEvent = await page.$('.chronology-event');
+  if (firstEvent) {
+    await firstEvent.tap();
+    await sleep(2600);
+    page = await mp.currentPage();
+    const actionRow = await page.$('.detail-cover__actions');
+    if (actionRow) {
+      const kids = await page.$$('.detail-cover__actions > view, .detail-cover__actions > button');
+      const sizes = [];
+      for (const k of kids) {
+        const z = await k.size();
+        const o = await k.offset();
+        sizes.push({ t: ((await k.text()) || '').trim(), w: z.width, h: z.height, top: o.top });
+      }
+      const ws = sizes.map((s) => s.w);
+      const hs = sizes.map((s) => s.top);
+      const wGap = Math.max(...ws) - Math.min(...ws);
+      const hGap = Math.max(...hs) - Math.min(...hs);
+      results.push([
+        '详情页收藏/分享对齐',
+        wGap <= 8 && hGap <= 2,
+        sizes.map((s) => `${s.t}=${s.w.toFixed(0)}px`).join(' ') + `（宽差 ${wGap.toFixed(0)} 高差 ${hGap.toFixed(0)}）`
+      ]);
+    }
   }
 
   // 学段选择必须持久化
