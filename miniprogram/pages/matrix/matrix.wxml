@@ -30,27 +30,21 @@
       <view class="focus-era">{{focusPeriod}}</view>
       <view class="focus-title">{{focusEventTitle}}</view>
       <view class="focus-summary">{{focusEventSummary}}</view>
-      <!-- 拖到哪里都能直接进详情，不用再到下面长列表里找这一条 -->
-      <view wx:if="{{focusEventId}}" class="focus-goto" data-id="{{focusEventId}}" bindtap="openItem">
-        <text>进入这条线索</text><text class="focus-goto__arrow">›</text>
-      </view>
       <view class="focus-divider"></view>
-      <view class="scrubber-caption"><text>拖动时间尺，快速定位年代</text><text class="scrubber-hint">{{scrollHint}}</text></view>
+      <view class="scrubber-caption"><text>左右拖动游标，快速定位年代</text><text class="scrubber-hint">{{scrollHint}}</text></view>
 
-      <!-- 时间尺：刻度 + 时代分段，让「尺」真的像把尺子 -->
-      <view class="ruler">
-        <view class="ruler__bands">
-          <view wx:for="{{rulerBands}}" wx:key="id" class="ruler__band ruler__band--{{item.id}}" style="left:{{item.left}}%;width:{{item.width}}%"></view>
-        </view>
-        <view class="ruler__ticks">
-          <view wx:for="{{rulerTicks}}" wx:key="pos" class="ruler__tick {{item.major ? 'is-major' : ''}}" style="left:{{item.pos}}%"></view>
-        </view>
-        <view class="ruler__labels">
-          <text wx:for="{{rulerTicks}}" wx:key="pos" wx:if="{{item.label}}" class="ruler__label is-{{item.align}}" style="left:{{item.pos}}%">{{item.label}}</text>
-        </view>
-        <view class="ruler__progress" style="width:{{focusPercent}}%"></view>
-        <view class="ruler__cursor" style="left:{{focusPercent}}%"></view>
-        <slider class="chronology-slider" min="0" max="1000" step="1" value="{{focusPosition}}" activeColor="transparent" backgroundColor="transparent" block-color="#9e3b2e" block-size="20" bindchanging="previewFocus" bindchange="commitFocus" aria-label="拖动浏览历史年代" />
+      <!-- 时间条：一条细轨 + 一个可拖的游标。
+           不再画刻度和分段带——尺子是非线性的，刻度密度不均反而显脏。
+           年代跟着游标走，要什么时候知道就看游标。-->
+      <view class="scrubber">
+        <view class="scrubber__track"></view>
+        <view class="scrubber__fill" style="width:{{focusPercent}}%"></view>
+        <view class="scrubber__thumb" style="left:{{focusPercent}}%"></view>
+        <!-- 气泡放在轨上而不是挂在 thumb 里：挂在 thumb 里时，
+             thumb 贴到边界气泡就会跟着出界。-->
+        <view class="scrubber__bubble is-{{focusBubbleAlign}}" style="left:{{focusPercent}}%">{{focusYearLabel}}</view>
+        <slider class="chronology-slider" min="0" max="1000" step="1" value="{{focusPosition}}" activeColor="transparent" backgroundColor="transparent" block-color="#9e3b2e" block-size="28" bindchanging="previewFocus" bindchange="commitFocus" aria-label="拖动浏览历史年代" />
+        <view class="scrubber__ends"><text>数十万年前</text><text>今</text></view>
       </view>
 
       <view class="time-shortcuts">

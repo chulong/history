@@ -79,7 +79,7 @@ const PAGES = [
   ]],
   ['/pages/matrix/matrix', [
     '.page-title', '.page-subtitle', '.line-option-meta', '.era-title',
-    '.focus-goto', '.focus-goto__arrow',
+    '.scrubber__bubble', '.scrubber__ends',
     '.event-title', '.event-summary', '.category-chip',
     '.civilization-node__title', '.civilization-node__date'
   ]],

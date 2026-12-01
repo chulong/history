@@ -105,64 +105,76 @@
 /* ---- 时间尺 ----
    原来只是一条素 slider，看不出是「尺」。
    现在：时代分段带 + 刻度线 + 进度 + 游标，slider 透明覆在上层只管交互。 */
-.ruler { position: relative; height: 104rpx; margin-top: 10rpx; }
+/* 时间条：一条细轨 + 一个可拖的游标。
+   之前画刻度和时代分段带，但尺子是非线性的（1840-2025 只占 2.3%），
+   刻度疏密不均反而显脏，文字也放不下。现在只保留「能拖、看得见位置」。*/
+.scrubber { position: relative; height: 108rpx; margin-top: 6rpx; }
 
-/* 时代分段：只用深浅交替的底色分区，不写字。
-   尺子是非线性的，最短的「近现代」只占 2.3%，放不下任何标签。*/
-.ruler__bands { position: absolute; top: 0; right: 0; left: 0; height: 12rpx; border-radius: 999rpx; overflow: hidden; background: var(--paper-sunken); }
-.ruler__band { position: absolute; top: 0; height: 12rpx; }
-.ruler__band--prehistory { background: var(--line); }
-.ruler__band--ancient { background: var(--line-strong); }
-.ruler__band--imperial { background: var(--source-wash); }
-.ruler__band--modern { background: var(--accent-wash); }
-
-/* 刻度线：主刻度高且深，次刻度短且浅 */
-.ruler__ticks { position: absolute; top: 20rpx; right: 0; left: 0; height: 18rpx; }
-.ruler__tick { position: absolute; bottom: 0; width: 2rpx; height: 8rpx; background: var(--line-strong); }
-.ruler__tick.is-major { height: 18rpx; background: var(--ink-faint); }
-
-/* 年代文字：挂在主刻度下方，首尾贴边者改对齐方式避免被切 */
-.ruler__labels { position: absolute; top: 40rpx; right: 0; left: 0; height: 26rpx; }
-.ruler__label { position: absolute; top: 0; color: var(--ink-faint); font-size: 18rpx; line-height: 26rpx; white-space: nowrap; font-variant-numeric: tabular-nums; }
-.ruler__label.is-mid { transform: translateX(-50%); }
-.ruler__label.is-start { left: 0 !important; }
-.ruler__label.is-end { left: auto !important; right: 0; }
-
-/* 轨道与已走过的进度 */
-.ruler__progress {
+.scrubber__track {
   position: absolute;
-  top: 74rpx;
-  left: 0;
-  height: 6rpx;
-  border-radius: 999rpx;
-  background: var(--accent);
-}
-.ruler::before {
-  position: absolute;
-  top: 74rpx;
+  top: 52rpx;
   right: 0;
   left: 0;
   height: 6rpx;
   border-radius: 999rpx;
   background: var(--paper-sunken);
-  content: "";
+}
+.scrubber__fill {
+  position: absolute;
+  top: 52rpx;
+  left: 0;
+  height: 6rpx;
+  border-radius: 999rpx;
+  background: var(--accent);
 }
 
-/* 游标：一条竖线插在尺上，比圆点更像「定位」 */
-.ruler__cursor {
+/* 游标：圆点 + 顶上跟随的年份，拖到哪年份显示到哪 */
+.scrubber__thumb {
   position: absolute;
-  top: 18rpx;
-  width: 3rpx;
-  height: 68rpx;
-  margin-left: -1rpx;
+  top: 42rpx;
+  width: 26rpx;
+  height: 26rpx;
+  margin-left: -13rpx;
+  border: 4rpx solid var(--paper-raised);
+  border-radius: 50%;
   background: var(--accent);
+  box-shadow: 0 4rpx 12rpx rgba(60, 50, 38, .22);
   pointer-events: none;
 }
+.scrubber__bubble {
+  position: absolute;
+  top: 8rpx;
+  padding: 5rpx 14rpx;
+  border-radius: 999rpx;
+  color: var(--ink-invert);
+  background: var(--accent);
+  font-family: var(--serif);
+  font-size: 22rpx;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+/* 贴到两端时改为左/右对齐，否则气泡会被轨的边界切掉 */
+.scrubber__bubble.is-start { left: 0 !important; transform: none; }
+.scrubber__bubble.is-end { left: auto !important; right: 0; transform: none; }
 
-/* slider 透明覆层：只保留点击/拖动，视觉全由下层负责 */
+.scrubber__ends {
+  position: absolute;
+  top: 74rpx;
+  right: 0;
+  left: 0;
+  display: flex;
+  justify-content: space-between;
+  color: var(--ink-faint);
+  font-size: 20rpx;
+}
+
+/* 透明覆层：只负责接手势，视觉全由下层的 track/fill/thumb 负责。
+   top 对齐轨的中线，让手指按在游标上就能拖。*/
 .chronology-slider {
   position: absolute;
-  top: 62rpx;
+  top: 41rpx;
   right: 0;
   left: 0;
   z-index: 2;
@@ -211,12 +223,6 @@
 .guided-route__steps { display:flex; align-items:center; gap:10rpx; margin-top:9rpx; color:var(--ink); font-family:Georgia,"Songti SC",serif; font-size:25rpx; font-weight:700; }
 .guided-route__arrow { color:var(--source); font-size:26rpx; }
 .guided-route__action { margin-top:8rpx; color:var(--accent); font-size:22rpx; text-align:right; }
-/* 进入详情：跟在摘要后面的文字链接，不做成大色块。
-   纸感主题里一条通栏朱砂按钮太重，会把整张卡片压死。
-   点击区用 padding 擑到 88rpx，视觉上仍然是轻的。*/
-.focus-goto { position: relative; z-index: 1; display: inline-flex; align-items: center; gap: 6rpx; padding: 18rpx 0; margin-top: 2rpx; color: var(--accent); font-size: 26rpx; font-weight: 600; }
-.focus-goto:active { opacity: .7; }
-.focus-goto__arrow { font-size: 28rpx; }
 
 .focus-share-row { position: relative; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 12rpx; padding-top: 10rpx; color: var(--ink-soft); font-size: 22rpx; }
 .focus-share-row__action { flex: none; color: var(--source); font-size: 24rpx; }

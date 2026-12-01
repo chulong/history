@@ -74,60 +74,19 @@ function formatYear(year) {
   return `公元${roundedYear}年`;
 }
 
+// 年份气泡跟着游标走，贴到两端时要改对齐方式，否则会被轨的边界切掉。
+// 阈值 14%/86% 是按最长的「公元前500000年」量出来的。
+function bubbleAlign(percent) {
+  if (percent <= 14) return 'start';
+  if (percent >= 86) return 'end';
+  return 'mid';
+}
+
 function sliderValueForYear(year) {
   if (year <= HUMAN_HISTORY_START) {
     return Math.round(((year - MIN_YEAR) / (HUMAN_HISTORY_START - MIN_YEAR)) * PREHISTORY_SLIDER_MAX);
   }
   return Math.round(PREHISTORY_SLIDER_MAX + ((year - HUMAN_HISTORY_START) / (MAX_YEAR - HUMAN_HISTORY_START)) * (SLIDER_MAX - PREHISTORY_SLIDER_MAX));
-}
-
-// 时间尺刻度：用和滑块完全相同的换算，保证刻度与滑块对得上。
-// 注意尺度是分段的：史前 50 万年只占 0~300，其余 300~1000。
-// 刻度：主刻度带年代文字，次刻度只是短线。
-// 文字挂在刻度上（而不是挂在「时代分段带」里），是因为尺子是非线性的：
-// 1840–2025 真实只占全尺 2.3%，任何文字放进去都会被截半截。
-const RULER_TICK_YEARS = [
-  { year: -450000, major: true, label: '数十万年前' },
-  { year: -100000, major: false },
-  { year: -10000, major: false },
-  { year: -3500, major: true, label: '前3500' },
-  { year: -2000, major: false },
-  { year: -1000, major: false },
-  { year: 0, major: true, label: '公元元年' },
-  { year: 500, major: false },
-  { year: 1000, major: true, label: '1000' },
-  { year: 1500, major: false },
-  { year: 1800, major: false },
-  { year: 2025, major: true, label: '今' }
-];
-
-// 时代分段带：只用深浅交替的底色区分时代，不写字。
-const RULER_BAND_DEFS = [
-  { id: 'prehistory', label: '史前', from: -500000, to: -3500 },
-  { id: 'ancient', label: '上古', from: -3500, to: -221 },
-  { id: 'imperial', label: '帝制', from: -221, to: 1840 },
-  { id: 'modern', label: '近现代', from: 1840, to: 2025 }
-];
-
-function buildRulerTicks() {
-  return RULER_TICK_YEARS.map((t) => {
-    const pos = (sliderValueForYear(t.year) / SLIDER_MAX) * 100;
-    return {
-      pos,
-      major: t.major,
-      label: t.label || '',
-      // 首尾两个标签贴边，改用左对齐/右对齐，否则会被尺子边界切掉
-      align: pos <= 6 ? 'start' : (pos >= 94 ? 'end' : 'mid')
-    };
-  });
-}
-
-function buildRulerBands() {
-  return RULER_BAND_DEFS.map((b) => {
-    const left = (sliderValueForYear(b.from) / SLIDER_MAX) * 100;
-    const right = (sliderValueForYear(b.to) / SLIDER_MAX) * 100;
-    return { id: b.id, label: b.label, left, width: Math.max(0, right - left) };
-  });
 }
 
 function yearForSliderValue(value) {
@@ -311,8 +270,7 @@ Page({
     items: [],
     focusPosition: sliderValueForYear(-3300),
     focusPercent: (sliderValueForYear(-3300) / SLIDER_MAX) * 100,
-    rulerTicks: buildRulerTicks(),
-    rulerBands: buildRulerBands(),
+    focusBubbleAlign: bubbleAlign((sliderValueForYear(-3300) / SLIDER_MAX) * 100),
     focusYearLabel: '公元前2800年',
     focusPeriod: '良渚文化',
     focusEventTitle: '良渚古城与大型水利系统兴起',
@@ -381,9 +339,11 @@ Page({
     const event = point.event;
     this.currentFocusEventId = event.id;
     const value = sliderValueForYear(eventYearNumber(event));
+    const percent = (value / SLIDER_MAX) * 100;
     this.setData({
       focusPosition: value,
-      focusPercent: (value / SLIDER_MAX) * 100,
+      focusPercent: percent,
+      focusBubbleAlign: bubbleAlign(percent),
       focusYearLabel: event.year
     });
   },
@@ -425,6 +385,7 @@ Page({
       hasMoreEvents: displayedEventCount < timeline.events.length,
       focusPosition: first ? sliderValueForYear(eventYearNumber(first)) : 0,
       focusPercent: first ? (sliderValueForYear(eventYearNumber(first)) / SLIDER_MAX) * 100 : 0,
+      focusBubbleAlign: bubbleAlign(first ? (sliderValueForYear(eventYearNumber(first)) / SLIDER_MAX) * 100 : 0),
       ...(first ? focusData(first, line) : {
         focusYearLabel: '', focusPeriod: '', focusEventTitle: '', focusEventSummary: '',
         focusEventId: '', civilizationMatrix: [], matrixWindowLabel: ''
@@ -466,7 +427,7 @@ Page({
     // 游标和年份每一帧都跟手：只改两个数值，开销极小。
     // （旧实现把游标也关进了 70ms 节流，拖动看着一顿一顿）
     const year = yearForSliderValue(value);
-    this.setData({ focusPercent: percent, focusYearLabel: formatYear(year) });
+    this.setData({ focusPercent: percent, focusBubbleAlign: bubbleAlign(percent), focusYearLabel: formatYear(year) });
 
     // 查最近事件要扫全部事件 + 重渲染卡片，贵，继续节流。
     const now = Date.now();
@@ -495,6 +456,7 @@ Page({
     const focusUpdate = {
       focusPosition: sliderValueForYear(eventYearNumber(event)),
       focusPercent: (sliderValueForYear(eventYearNumber(event)) / SLIDER_MAX) * 100,
+      focusBubbleAlign: bubbleAlign((sliderValueForYear(eventYearNumber(event)) / SLIDER_MAX) * 100),
       ...focusData(event, this.data.line)
     };
     const eventIndex = this.data.timelineEvents.findIndex((item) => item.id === event.id);
