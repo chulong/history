@@ -297,6 +297,29 @@ async function checkInteractions(mp) {
     `标签「${resumeText}」，重温 ${reviewRows.length} 条`
   ]);
 
+  // 卡片内边距：.card 基类没有 padding，新卡片忘了补就会贴边。
+  // 这个肘子肘过一次（每日一问/接着读只有 4px），靠眼看容易漏。
+  const padPairs = [
+    ['每日一问', '.daily-card', '.daily-card__question'],
+    ['接着读', '.resume-card', '.resume-card__title'],
+    ['重温行', '.review-row', '.review-row__title']
+  ];
+  const tooTight = [];
+  for (const [name, cardSel, textSel] of padPairs) {
+    const card = await page.$(cardSel);
+    const text = await page.$(textSel);
+    if (!card || !text) continue;
+    const co = await card.offset();
+    const to = await text.offset();
+    const left = to.left - co.left;
+    if (left < 13) tooTight.push(`${name} ${left.toFixed(0)}px`);
+  }
+  results.push([
+    '卡片文字不贴边',
+    tooTight.length === 0,
+    tooTight.length ? tooTight.join('，') : '左内边距均 ≥ 13px'
+  ]);
+
   // 每日一问：卡要有，而且点进去必须落在当天那一条上
   // （深链接写错也能打开页面，只是停在默认第一条，光看「能打开」会漏）
   const dailyCard = await page.$('.daily-card');

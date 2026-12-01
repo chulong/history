@@ -4,7 +4,7 @@
 .history-search-entry__icon { color:var(--accent); font-size:38rpx; line-height:1; }
 .history-search-entry__label { flex:1; font-size:24rpx; }
 .history-search-entry__arrow { color:var(--source); font-size:36rpx; }
-.topic-home-card { display:flex; align-items:center; justify-content:space-between; gap:16rpx; padding:18rpx 20rpx; margin-top:12rpx; border:1rpx solid var(--paper-sunken); border-radius:17rpx; background: var(--paper-raised); }
+.topic-home-card { display:flex; align-items:center; justify-content:space-between; gap:16rpx; padding:20rpx 28rpx; margin-top:12rpx; border:1rpx solid var(--paper-sunken); border-radius:17rpx; background: var(--paper-raised); }
 .topic-home-card:active { opacity:.8; }
 .topic-home-card__copy { min-width:0; flex:1; }
 .topic-home-card__eyebrow { color:var(--accent); font-size:21rpx; }
@@ -49,7 +49,9 @@
 /* ---------- 接着读 ---------- */
 /* 回头用户第一眼要看到的东西，所以给朱砂左边框加重视觉权重，
    和下面的普通卡片区分开。*/
-.resume-card { border-left: 8rpx solid var(--accent); }
+/* .card 基类只给了边框/圆角/投影，没有 padding，
+   原有卡片都是各自补的。这里不补就会贴边。*/
+.resume-card { padding: 26rpx 28rpx; border-left: 8rpx solid var(--accent); }
 .resume-card__label { color: var(--accent); font-size: 22rpx; font-weight: 700; letter-spacing: 2rpx; }
 .resume-card__title { margin-top: 10rpx; color: var(--ink); font-family: var(--serif); font-size: 34rpx; font-weight: 700; line-height: 1.45; }
 .resume-card__meta { margin-top: 8rpx; color: var(--ink-soft); font-size: 24rpx; }
@@ -57,7 +59,7 @@
 .resume-card:active { opacity: .85; }
 
 /* ---------- 隔段重温 ---------- */
-.review-row { display: flex; align-items: center; gap: 16rpx; }
+.review-row { display: flex; align-items: center; gap: 16rpx; padding: 22rpx 28rpx; margin-top: 12rpx; }
 .review-row__copy { flex: 1; min-width: 0; }
 .review-row__title { color: var(--ink); font-size: 28rpx; font-weight: 600; line-height: 1.45; }
 .review-row__meta { margin-top: 6rpx; color: var(--ink-faint); font-size: 22rpx; }
@@ -67,7 +69,7 @@
 /* ---------- 每日一问 ---------- */
 /* 问句是主角，所以用衬线大字；赭石底色和下面的「探索」卡拉开层次，
    又不跟「接着读」的朱砂抢视觉重心。*/
-.daily-card { border-left: 8rpx solid var(--source); background: var(--source-wash); }
+.daily-card { padding: 26rpx 28rpx; border-left: 8rpx solid var(--source); background: var(--source-wash); }
 .daily-card__head { display: flex; align-items: center; justify-content: space-between; gap: 12rpx; }
 .daily-card__label { color: var(--source); font-size: 22rpx; font-weight: 700; letter-spacing: 2rpx; }
 .daily-card__kind { flex: none; padding: 4rpx 14rpx; border-radius: 999rpx; color: var(--source); background: var(--paper-raised); font-size: 20rpx; }
