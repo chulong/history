@@ -3,7 +3,7 @@
   <view class="page-subtitle">保存一张年代卡，或把它分享给朋友一起读。</view>
 
   <view class="poster-card">
-    <view class="poster-card__topline"><text>历史刻度 · HISTORY, MEASURED</text><text class="poster-card__label">历史快照</text></view>
+    <view class="poster-card__topline"><text>历史刻度 · 用一把刻度读历史</text><text class="poster-card__label">历史快照</text></view>
     <view class="poster-card__period">{{item.period || '历史线索'}}</view>
     <view class="poster-card__year">{{item.year || item.period}}</view>
     <view class="poster-card__axis"><view class="poster-card__axis-line"></view><view class="poster-card__axis-dot"></view><text>{{item.dates || item.year || item.period}}</text></view>
