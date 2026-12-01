@@ -16,6 +16,21 @@
     <text class="history-search-entry__arrow">›</text>
   </view>
 
+  <!-- 每日一问：30 条考古/专题/古人一天按日期轮换。
+       这些内容早写好了，之前全挤在下面一张卡后面，几乎点不到。-->
+  <view wx:if="{{dailyPick}}" class="card daily-card" bindtap="openDailyPick">
+    <view class="daily-card__head">
+      <text class="daily-card__label">今天读一条</text>
+      <text class="daily-card__kind">{{dailyPick.kind}}</text>
+    </view>
+    <view class="daily-card__question">{{dailyPick.question}}</view>
+    <view class="daily-card__summary">{{dailyPick.summary}}</view>
+    <view class="daily-card__foot">
+      <text class="daily-card__region">{{dailyPick.region}}</text>
+      <text class="daily-card__arrow">看证据　›</text>
+    </view>
+  </view>
+
   <view class="topic-home-card" bindtap="openTopics">
     <view class="topic-home-card__copy">
       <view class="topic-home-card__eyebrow">问题 · 考古 · 专题路线 · 日常生活</view>

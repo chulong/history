@@ -1,5 +1,6 @@
 const history = require('../../data/history');
 const { buildProgress, buildReview } = require('../../utils/study-progress');
+const { pickForDate } = require('../../utils/daily-pick');
 
 Page({
   data: {
@@ -10,7 +11,8 @@ Page({
     textbookPointCount: 0,
     events: [],
     progress: { totalFinished: 0, percent: 0, nextUp: null },
-    reviewItems: []
+    reviewItems: [],
+    dailyPick: null
   },
 
   // 进度和重温要用 onShow：从课文页标完返回时要立刻刷新，
@@ -26,6 +28,7 @@ Page({
   onLoad() {
     const timeline = history.eventsForLine('china').concat(history.eventsForLine('world'));
     this.setData({
+      dailyPick: pickForDate(),
       timelineCount: timeline.length,
       independentEventCount: timeline.filter((event) => event.contentKind !== '教材知识点').length,
       textbookPointCount: timeline.filter((event) => event.contentKind === '教材知识点').length
@@ -43,6 +46,11 @@ Page({
 
   openProfile() {
     wx.switchTab({ url: '/pages/profile/profile' });
+  },
+
+  openDailyPick() {
+    const path = this.data.dailyPick && this.data.dailyPick.path;
+    if (path) wx.navigateTo({ url: path });
   },
 
   openExploreCollection(e) {

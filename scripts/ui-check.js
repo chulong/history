@@ -297,6 +297,25 @@ async function checkInteractions(mp) {
     `标签「${resumeText}」，重温 ${reviewRows.length} 条`
   ]);
 
+  // 每日一问：卡要有，而且点进去必须落在当天那一条上
+  // （深链接写错也能打开页面，只是停在默认第一条，光看「能打开」会漏）
+  const dailyCard = await page.$('.daily-card');
+  const dailyData = (await page.data()).dailyPick;
+  if (!dailyCard || !dailyData) {
+    results.push(['每日一问', false, '卡片或数据缺失']);
+  } else {
+    await dailyCard.tap();
+    await sleep(2800);
+    page = await mp.currentPage();
+    const opened = (await page.data()).selectedTopic;
+    const openedId = opened && opened.id;
+    results.push([
+      '每日一问能定位',
+      page.path === 'pages/topics/topics' && openedId === dailyData.id,
+      `${dailyData.kind} · ${openedId === dailyData.id ? '定位正确' : `期望 ${dailyData.id} 实际 ${openedId}`}`
+    ]);
+  }
+
   // 详情页收藏/分享：view 和 button 并排，button 自带 UA 宽度会把格式撞乱
   await mp.reLaunch('/pages/matrix/matrix');
   await sleep(2600);
