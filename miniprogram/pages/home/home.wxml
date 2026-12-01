@@ -31,19 +31,17 @@
     </view>
   </view>
 
-  <view class="topic-home-card" bindtap="openTopics">
-    <view class="topic-home-card__copy">
-      <view class="topic-home-card__eyebrow">问题 · 考古 · 专题路线 · 日常生活</view>
-      <view class="topic-home-card__title">换个角度，继续探索历史</view>
-      <view class="topic-home-card__summary">从一个疑问走到考古现场，再把历史放回日常生活</view>
-      <view class="topic-home-card__shortcuts">
-        <text class="topic-home-card__shortcut" data-collection="questions" catchtap="openExploreCollection">问题专题</text>
-        <text class="topic-home-card__shortcut" data-collection="archaeology" catchtap="openExploreCollection">考古发现</text>
-        <text class="topic-home-card__shortcut" data-collection="routes" catchtap="openExploreCollection">专题路线</text>
-        <text class="topic-home-card__shortcut" data-collection="days" catchtap="openExploreCollection">古人一天</text>
-      </view>
+  <!-- 原来这里是一张「换个角度，继续探索历史」大卡，和上面的每日一问
+       指向同一个页面，两张卡挿着显得重复。收成一行分类链接，
+       四个入口一个不少，只是不再占一整张卡的分量。-->
+  <view class="explore-links">
+    <text class="explore-links__label" bindtap="openTopics">换个角度读　›</text>
+    <view class="explore-links__items">
+      <text class="explore-links__item" data-collection="questions" catchtap="openExploreCollection">问题专题</text>
+      <text class="explore-links__item" data-collection="archaeology" catchtap="openExploreCollection">考古发现</text>
+      <text class="explore-links__item" data-collection="routes" catchtap="openExploreCollection">专题路线</text>
+      <text class="explore-links__item" data-collection="days" catchtap="openExploreCollection">古人一天</text>
     </view>
-    <view class="topic-home-card__arrow">›</view>
   </view>
 
   <view class="segmented">

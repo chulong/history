@@ -4,15 +4,17 @@
 .history-search-entry__icon { color:var(--accent); font-size:38rpx; line-height:1; }
 .history-search-entry__label { flex:1; font-size:24rpx; }
 .history-search-entry__arrow { color:var(--source); font-size:36rpx; }
-.topic-home-card { display:flex; align-items:center; justify-content:space-between; gap:16rpx; padding:20rpx 28rpx; margin-top:12rpx; border:1rpx solid var(--paper-sunken); border-radius:17rpx; background: var(--paper-raised); }
-.topic-home-card:active { opacity:.8; }
-.topic-home-card__copy { min-width:0; flex:1; }
-.topic-home-card__eyebrow { color:var(--accent); font-size:21rpx; }
-.topic-home-card__title { margin-top:5rpx; color:var(--ink); font-family:Georgia,"Songti SC",serif; font-size:28rpx; font-weight:700; }
-.topic-home-card__summary { margin-top:4rpx; color:var(--ink-soft); font-size:22rpx; }
-.topic-home-card__arrow { color:var(--source); font-size:38rpx; }
-.topic-home-card__shortcuts { display:flex; flex-wrap:wrap; gap:8rpx; margin-top:12rpx; }
-.topic-home-card__shortcut { padding:6rpx 11rpx; border:1rpx solid var(--ink-faint); border-radius:999rpx; color:var(--accent); background:rgba(111, 101, 87, .10); font-size:21rpx; }
+/* 探索入口：原来是一整张卡，和上面的每日一问指向同一个页面，
+   挨在一起显得重复。收成一行：左边是去总入口的文字链接，
+   右边四个分类标签直达，入口数量没少。*/
+.explore-links { display:flex; align-items:center; flex-wrap:wrap; gap:10rpx 14rpx; margin-top:16rpx; padding:0 4rpx; }
+.explore-links__label { flex:none; padding:10rpx 0; color:var(--accent); font-size:24rpx; font-weight:600; }
+.explore-links__label:active { opacity:.6; }
+.explore-links__items { display:flex; flex:1; flex-wrap:wrap; gap:10rpx; min-width:0; }
+/* 14rpx 纵向内边距把点击区从 27px 抬到 36px，
+   视觉上仍是一行小标签，但手指够得着。*/
+.explore-links__item { padding:14rpx 16rpx; border:1rpx solid var(--line-strong); border-radius:999rpx; color:var(--ink-soft); background:var(--paper-raised); font-size:22rpx; }
+.explore-links__item:active { opacity:.6; }
 
 .matrix-preview-card {
   display: block;

@@ -334,6 +334,20 @@ async function checkInteractions(mp) {
     hasBasePad ? (cardRule[0].match(/padding\s*:\s*([^;]+)/)[1].trim()) : 'app.wxss 的 .card 没有 padding'
   ]);
 
+  // 探索行：大卡收成一行后，四个分类入口一个都不能少，
+  // 而且标签得点得着（收行时被压到 27px，调到 35px）。
+  const exploreItems = await page.$$('.explore-links__item');
+  let minTap = 99;
+  for (const it of exploreItems) {
+    const s = await it.size();
+    if (s.height < minTap) minTap = s.height;
+  }
+  results.push([
+    '探索入口没丢且点得着',
+    exploreItems.length === 4 && minTap >= 34,
+    `${exploreItems.length} 个分类，最小点击高 ${minTap.toFixed(0)}px`
+  ]);
+
   // 每日一问：卡要有，而且点进去必须落在当天那一条上
   // （深链接写错也能打开页面，只是停在默认第一条，光看「能打开」会漏）
   const dailyCard = await page.$('.daily-card');
