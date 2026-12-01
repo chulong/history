@@ -31,20 +31,29 @@
       <view class="focus-title">{{focusEventTitle}}</view>
       <view class="focus-summary">{{focusEventSummary}}</view>
       <view class="focus-divider"></view>
-      <view class="scrubber-caption"><text>左右拖动游标，快速定位年代</text><text class="scrubber-hint">{{scrollHint}}</text></view>
+      <view class="scrubber-caption"><text>左右拖动时间条</text><text class="scrubber-hint">{{scrollHint}}</text></view>
 
       <!-- 时间条：一条细轨 + 一个可拖的游标。
            不再画刻度和分段带——尺子是非线性的，刻度密度不均反而显脏。
            年代跟着游标走，要什么时候知道就看游标。-->
-      <view class="scrubber">
-        <view class="scrubber__track"></view>
-        <view class="scrubber__fill" style="width:{{focusPercent}}%"></view>
-        <view class="scrubber__thumb" style="left:{{focusPercent}}%"></view>
-        <!-- 气泡放在轨上而不是挂在 thumb 里：挂在 thumb 里时，
-             thumb 贴到边界气泡就会跟着出界。-->
-        <view class="scrubber__bubble is-{{focusBubbleAlign}}" style="left:{{focusPercent}}%">{{focusYearLabel}}</view>
-        <slider class="chronology-slider" min="0" max="1000" step="1" value="{{focusPosition}}" activeColor="transparent" backgroundColor="transparent" block-color="#9e3b2e" block-size="28" bindchanging="previewFocus" bindchange="commitFocus" aria-label="拖动浏览历史年代" />
-        <view class="scrubber__ends"><text>数十万年前</text><text>今</text></view>
+      <!-- 时间条：整条比屏宽 3.5 倍，左右拖动。
+           游标固定在中线，动的是时间条——这样 1px 只跨几年，
+           而不是原来挤在一屏里 1px 跨 23 年，手指根本对不准。-->
+      <view class="strip">
+        <scroll-view class="strip__view" scroll-x enable-flex scroll-with-animation="{{false}}" scroll-left="{{stripScrollLeft}}" bindscroll="onStripScroll" bindtouchend="onStripSettle">
+          <!-- 左右各留半个屏宽的空白：游标在中线，没这段空白的话
+               头尾各有半屏永远转不到中线（实测 1033 年以后全选不中）-->
+          <view class="strip__inner" style="width:{{stripWidth}}rpx;padding:0 {{stripPad}}px">
+            <view class="strip__axis"></view>
+            <view wx:for="{{stripTicks}}" wx:key="label" class="strip__tick {{item.major ? 'is-major' : ''}}" style="left:{{item.pos}}%">
+              <view class="strip__tick-line"></view>
+              <text class="strip__tick-label">{{item.label}}</text>
+            </view>
+          </view>
+        </scroll-view>
+        <!-- 固定在中线的游标 -->
+        <view class="strip__cursor"><view class="strip__cursor-line"></view></view>
+        <view class="strip__year">{{focusYearLabel}}</view>
       </view>
 
       <view class="time-shortcuts">

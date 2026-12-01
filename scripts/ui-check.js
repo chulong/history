@@ -79,7 +79,7 @@ const PAGES = [
   ]],
   ['/pages/matrix/matrix', [
     '.page-title', '.page-subtitle', '.line-option-meta', '.era-title',
-    '.scrubber__bubble', '.scrubber__ends',
+    '.strip__year', '.strip__tick-label',
     '.event-title', '.event-summary', '.category-chip',
     '.civilization-node__title', '.civilization-node__date'
   ]],
@@ -159,28 +159,44 @@ async function checkContrast(mp) {
 async function checkInteractions(mp) {
   const results = [];
 
-  // 时间尺：游标必须跟手，且与滑块换算一致
+  // 时间条：滑动要改年份，且两端要能到底
+  // （两端可达性是真出过 bug 的：游标在中线时首尾各有半屏转不到，
+  //   当时 1033 年以后全选不中，所以这条断言必须留着）
   await mp.reLaunch('/pages/matrix/matrix');
-  await sleep(2500);
+  await sleep(2800);
   let page = await mp.currentPage();
-  const slider = await page.$('.chronology-slider');
-  if (!slider) {
-    results.push(['时间尺', false, '未找到滑块']);
+  const stripView = await page.$('.strip__view');
+  const stripAxis = await page.$('.strip__axis');
+  if (!stripView || !stripAxis) {
+    results.push(['时间条', false, '未找到时间条']);
   } else {
-    let ok = true;
-    let detail = '';
-    for (const v of [100, 450, 800, 980]) {
-      await slider.trigger('changing', { value: v });
-      await sleep(400);
-      const d = await page.data();
-      const expect = (v / 1000) * 100;
-      if (Math.abs(d.focusPercent - expect) > 0.6) {
-        ok = false;
-        detail = `slider=${v} focusPercent=${d.focusPercent} 期望 ${expect}`;
-        break;
-      }
-    }
-    results.push(['时间尺游标跟手', ok, detail]);
+    const vw = (await stripView.size()).width;
+    const aw = (await stripAxis.size()).width;
+    const pad = (await page.data()).stripPad || 0;
+    const maxScroll = aw + 2 * pad - vw;
+
+    await stripView.trigger('scroll', { scrollLeft: 0, scrollTop: 0 });
+    await sleep(350);
+    const head = (await page.data()).focusYearLabel;
+
+    await stripView.trigger('scroll', { scrollLeft: maxScroll, scrollTop: 0 });
+    await sleep(350);
+    const tail = (await page.data()).focusYearLabel;
+
+    const headOk = /500000/.test(head);
+    const tailOk = /2025/.test(tail);
+    results.push([
+      '时间条两端可达',
+      headOk && tailOk,
+      headOk && tailOk ? `${head} ~ ${tail}` : `头=${head} 尾=${tail}`
+    ]);
+
+    // 分辨率：轴要明显宽于屏，否则又退回「挤在一屏里」的手感
+    results.push([
+      '时间条有滑动余地',
+      aw >= vw * 3,
+      `轴 ${aw.toFixed(0)}px / 屏 ${vw.toFixed(0)}px = ${(aw / vw).toFixed(1)} 屏`
+    ]);
   }
 
   // 学段选择必须持久化

@@ -92,7 +92,7 @@
 
 .focus-card-glow { display: none; }
 
-.focus-kicker, .focus-date, .focus-era, .focus-title, .focus-summary, .focus-divider, .scrubber-caption, .chronology-slider, .time-shortcuts { position: relative; z-index: 1; }
+.focus-kicker, .focus-date, .focus-era, .focus-title, .focus-summary, .focus-divider, .scrubber-caption, .strip, .time-shortcuts { position: relative; z-index: 1; }
 .focus-kicker { display: flex; align-items: center; gap: 10rpx; color: var(--accent); font-size: 22rpx; letter-spacing: .5rpx; }
 .focus-live-dot { width: 10rpx; height: 10rpx; border-radius: 50%; background: var(--source); box-shadow: none; }
 .focus-date { margin-top: 13rpx; color: var(--ink); font-family: var(--serif); font-size: 60rpx; font-weight: 700; line-height: 1.08; letter-spacing: -1rpx; font-variant-numeric: tabular-nums; }
@@ -105,81 +105,80 @@
 /* ---- 时间尺 ----
    原来只是一条素 slider，看不出是「尺」。
    现在：时代分段带 + 刻度线 + 进度 + 游标，slider 透明覆在上层只管交互。 */
-/* 时间条：一条细轨 + 一个可拖的游标。
-   之前画刻度和时代分段带，但尺子是非线性的（1840-2025 只占 2.3%），
-   刻度疏密不均反而显脏，文字也放不下。现在只保留「能拖、看得见位置」。*/
-.scrubber { position: relative; height: 108rpx; margin-top: 6rpx; }
+/* 时间条：整条比屏宽 3.5 倍，左右拖动；游标固定在中线。
+   之前是「一个小球在一条短线上滑」：50 万年挤进 340px，
+   1px 跨 23 年，手指根本对不准，看着也单薄。
+   现在动的是时间条本身，刻度有名有姓，手感和信息量都够。*/
+.strip { position: relative; height: 112rpx; margin-top: 4rpx; }
 
-.scrubber__track {
+.strip__view { width: 100%; height: 112rpx; white-space: nowrap; }
+/* content-box：让 style 里的 width 指「轴的长度」，
+   左右 padding 额外撑开，不会把轴压短 */
+.strip__inner { position: relative; height: 112rpx; box-sizing: content-box; }
+
+/* 主轴：横贯整条的细线 */
+.strip__axis {
   position: absolute;
-  top: 52rpx;
+  top: 46rpx;
   right: 0;
   left: 0;
-  height: 6rpx;
-  border-radius: 999rpx;
-  background: var(--paper-sunken);
+  height: 2rpx;
+  background: var(--line-strong);
 }
-.scrubber__fill {
+
+/* 刻度：主刻度深而长、带年代；次刻度短而浅 */
+.strip__tick { position: absolute; top: 30rpx; }
+.strip__tick-line { width: 2rpx; height: 16rpx; background: var(--line-strong); }
+.strip__tick.is-major .strip__tick-line { height: 28rpx; background: var(--ink-faint); }
+.strip__tick-label {
   position: absolute;
-  top: 52rpx;
-  left: 0;
-  height: 6rpx;
-  border-radius: 999rpx;
+  top: 34rpx;
+  left: 50%;
+  color: var(--ink-faint);
+  font-size: 20rpx;
+  line-height: 1.3;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  transform: translateX(-50%);
+}
+.strip__tick.is-major .strip__tick-label { color: var(--ink-soft); font-weight: 600; }
+
+/* 固定在中线的游标：一条朱砂竖线，顶部一个小圆点 */
+.strip__cursor {
+  position: absolute;
+  top: 24rpx;
+  left: 50%;
+  width: 3rpx;
+  height: 44rpx;
+  margin-left: -1rpx;
+  background: var(--accent);
+  pointer-events: none;
+}
+.strip__cursor-line {
+  position: absolute;
+  top: -7rpx;
+  left: -3rpx;
+  width: 9rpx;
+  height: 9rpx;
+  border-radius: 50%;
   background: var(--accent);
 }
 
-/* 游标：圆点 + 顶上跟随的年份，拖到哪年份显示到哪 */
-.scrubber__thumb {
+/* 当前年份：固定在游标正下方 */
+.strip__year {
   position: absolute;
-  top: 42rpx;
-  width: 26rpx;
-  height: 26rpx;
-  margin-left: -13rpx;
-  border: 4rpx solid var(--paper-raised);
-  border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 4rpx 12rpx rgba(60, 50, 38, .22);
-  pointer-events: none;
-}
-.scrubber__bubble {
-  position: absolute;
-  top: 8rpx;
-  padding: 5rpx 14rpx;
+  top: 74rpx;
+  left: 50%;
+  padding: 4rpx 16rpx;
   border-radius: 999rpx;
   color: var(--ink-invert);
   background: var(--accent);
   font-family: var(--serif);
-  font-size: 22rpx;
+  font-size: 23rpx;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
   transform: translateX(-50%);
   pointer-events: none;
-}
-/* 贴到两端时改为左/右对齐，否则气泡会被轨的边界切掉 */
-.scrubber__bubble.is-start { left: 0 !important; transform: none; }
-.scrubber__bubble.is-end { left: auto !important; right: 0; transform: none; }
-
-.scrubber__ends {
-  position: absolute;
-  top: 74rpx;
-  right: 0;
-  left: 0;
-  display: flex;
-  justify-content: space-between;
-  color: var(--ink-faint);
-  font-size: 20rpx;
-}
-
-/* 透明覆层：只负责接手势，视觉全由下层的 track/fill/thumb 负责。
-   top 对齐轨的中线，让手指按在游标上就能拖。*/
-.chronology-slider {
-  position: absolute;
-  top: 41rpx;
-  right: 0;
-  left: 0;
-  z-index: 2;
-  margin: 0;
-  padding: 0;
 }
 
 .time-shortcuts { display: flex; align-items: center; justify-content: space-between; padding: 0 2rpx 1rpx; color: var(--ink-soft); font-size: 24rpx; }

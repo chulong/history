@@ -82,6 +82,36 @@ function bubbleAlign(percent) {
   return 'mid';
 }
 
+// 时间条总宽（rpx）。屏宽是 750rpx，这里给 2600rpx ≈ 3.5 屏，
+// 才有「左右移动还有得移」的余地。
+// 不做更宽是因为再宽就要滑很多次才能从头到尾。
+const STRIP_WIDTH = 2600;
+
+// 时间条刻度：按「历史读物真正会提到的年代」选，不是机械等分。
+const STRIP_TICKS = [
+  { year: -500000, label: '数十万年前', major: true },
+  { year: -10000, label: '前1万', major: false },
+  { year: -3500, label: '前3500', major: true },
+  { year: -2000, label: '前2000', major: false },
+  { year: -1046, label: '前1046', major: false },
+  { year: -221, label: '前221', major: true },
+  { year: 0, label: '公元元年', major: true },
+  { year: 618, label: '618', major: false },
+  { year: 960, label: '960', major: false },
+  { year: 1368, label: '1368', major: true },
+  { year: 1840, label: '1840', major: true },
+  { year: 1949, label: '1949', major: true },
+  { year: 2025, label: '今', major: true }
+];
+
+function buildStripTicks() {
+  return STRIP_TICKS.map((t) => ({
+    label: t.label,
+    major: t.major,
+    pos: (sliderValueForYear(t.year) / SLIDER_MAX) * 100
+  }));
+}
+
 function sliderValueForYear(year) {
   if (year <= HUMAN_HISTORY_START) {
     return Math.round(((year - MIN_YEAR) / (HUMAN_HISTORY_START - MIN_YEAR)) * PREHISTORY_SLIDER_MAX);
@@ -271,6 +301,10 @@ Page({
     focusPosition: sliderValueForYear(-3300),
     focusPercent: (sliderValueForYear(-3300) / SLIDER_MAX) * 100,
     focusBubbleAlign: bubbleAlign((sliderValueForYear(-3300) / SLIDER_MAX) * 100),
+    stripWidth: STRIP_WIDTH,
+    stripTicks: buildStripTicks(),
+    stripScrollLeft: 0,
+    stripPad: 0,
     focusYearLabel: '公元前2800年',
     focusPeriod: '良渚文化',
     focusEventTitle: '良渚古城与大型水利系统兴起',
@@ -293,6 +327,7 @@ Page({
   },
 
   onReady() {
+    this.measureStrip();
     this.measureTimelineEvents();
   },
 
@@ -345,6 +380,35 @@ Page({
       focusPercent: percent,
       focusBubbleAlign: bubbleAlign(percent),
       focusYearLabel: event.year
+    });
+  },
+
+  // 量出时间条的可视宽和总宽，滚动换算靠它们。
+  // 量完再把条对齐到当前焦点年份，否则初始停在最左边。
+  measureStrip() {
+    wx.createSelectorQuery().in(this)
+      .select('.strip__view').boundingClientRect()
+      .select('.strip__axis').boundingClientRect()
+      .exec((res) => {
+        if (!res || !res[0] || !res[1]) return;
+        this.stripViewWidth = res[0].width;
+        this.stripAxisWidth = res[1].width;
+        this.stripPad = res[0].width / 2;
+        // padding 用 px 写进 style，避免 rpx 换算误差
+        this.setData({ stripPad: this.stripPad }, () => this.syncStripToFocus());
+      });
+  },
+
+  // 把时间条滚到让当前焦点年份落在中线的位置。
+  // suppressStripScroll 是为了避免程序滚动反过来又触发 onStripScroll，
+  // 形成「自己推自己」的死循环。
+  syncStripToFocus() {
+    if (!this.stripAxisWidth || !this.stripViewWidth) return;
+    const ratio = this.data.focusPercent / 100;
+    const target = Math.max(0, ratio * this.stripAxisWidth + (this.stripPad || 0) - this.stripViewWidth / 2);
+    this.suppressStripScroll = true;
+    this.setData({ stripScrollLeft: target }, () => {
+      setTimeout(() => { this.suppressStripScroll = false; }, 120);
     });
   },
 
@@ -420,19 +484,30 @@ Page({
     this.setLineData(line, true);
   },
 
-  previewFocus(e) {
-    const value = Number(e.detail.value);
-    const percent = (value / SLIDER_MAX) * 100;
+  // 滑动时间条：滚动位置 -> 年份。
+  // 游标固定在中线，所以「当前年份」对应滚动量 + 半个可视宽。
+  // 注意内层左右各有 stripPad 的 padding，轴的实际起点是 pad、
+  // 长度是 innerWidth（不含 padding）。算比例时要把 pad 减掉。
+  stripYearFromScroll(scrollLeft) {
+    const viewWidth = this.stripViewWidth || 0;
+    const axisWidth = this.stripAxisWidth || 1;
+    const pad = this.stripPad || 0;
+    const centre = scrollLeft + viewWidth / 2 - pad;
+    const ratio = Math.min(1, Math.max(0, centre / axisWidth));
+    return yearForSliderValue(ratio * SLIDER_MAX);
+  },
 
-    // 游标和年份每一帧都跟手：只改两个数值，开销极小。
-    // （旧实现把游标也关进了 70ms 节流，拖动看着一顿一顿）
-    const year = yearForSliderValue(value);
-    this.setData({ focusPercent: percent, focusBubbleAlign: bubbleAlign(percent), focusYearLabel: formatYear(year) });
+  onStripScroll(e) {
+    if (this.suppressStripScroll) return;
+    const year = this.stripYearFromScroll(e.detail.scrollLeft);
+    this.lastStripYear = year;
 
-    // 查最近事件要扫全部事件 + 重渲染卡片，贵，继续节流。
+    // 年份每一帧都跟手：只改一个字符串，开销极小。
+    this.setData({ focusYearLabel: formatYear(year) });
+
+    // 换卡片要扫全部事件 + 重渲染，贵，节流。
     const now = Date.now();
-    if (now - (this.lastPreviewUpdateAt || 0) < 80) return;
-
+    if (now - (this.lastPreviewUpdateAt || 0) < 90) return;
     const event = closestEvent(this.data.timelineEvents, year);
     if (!event || event.id === this.previewEventId) return;
     this.lastPreviewUpdateAt = now;
@@ -440,19 +515,25 @@ Page({
     this.setData(focusData(event, this.data.line, formatYear(year), year));
   },
 
-  commitFocus(e) {
-    this.focusYear(yearForSliderValue(e.detail.value), true);
+  // 松手后吸附到最近的事件，并跳到列表对应位置
+  onStripSettle() {
+    const year = this.lastStripYear;
+    if (year === undefined) return;
+    // 条已经在手指放开的位置上，不要再把它推回去，否则会「弹一下」
+    setTimeout(() => this.focusYear(year, true, true), 60);
   },
 
   jumpToYear(e) {
     this.focusYear(Number(e.currentTarget.dataset.year), true);
   },
 
-  focusYear(year, shouldJump) {
+  focusYear(year, shouldJump, keepStrip) {
     const event = closestEvent(this.data.timelineEvents, year);
     if (!event) return;
     this.previewEventId = event.id;
     this.currentFocusEventId = event.id;
+    // 点年代快捷键、切换中国/世界线时，要把时间条一起带过去
+    if (!keepStrip) setTimeout(() => this.syncStripToFocus(), 0);
     const focusUpdate = {
       focusPosition: sliderValueForYear(eventYearNumber(event)),
       focusPercent: (sliderValueForYear(eventYearNumber(event)) / SLIDER_MAX) * 100,
