@@ -564,11 +564,23 @@ Page({
   },
 
   // 松手后吸附到最近的事件，并跳到列表对应位置
+  // 松手后：只更新卡片，不再把页面滚走。
+  //
+  // 原来这里会 focusYear(year, true) —— shouldJump=true 会 wx.pageScrollTo
+  // 到最近的事件。但事件在时间上是稀疏且不均匀的：实测中国线
+  // 最大空档 -4700 -> -3300 足足 1400 年，落在空档中间时会被甚至
+  // 甚至甲出 700 年——这就是「本来想到某个时间点，一松手就跳到
+  // 别处」的来源。
+  //
+  // 现在定位权全交给用户：停在哪年就是哪年，想进详情自己点卡片。
   onStripSettle() {
     const year = this.lastStripYear;
     if (year === undefined) return;
-    // 条已经在手指放开的位置上，不要再把它推回去，否则会「弹一下」
-    setTimeout(() => this.focusYear(year, true, true), 60);
+    const event = closestEvent(this.data.timelineEvents, year);
+    if (!event) return;
+    this.previewEventId = event.id;
+    this.currentFocusEventId = event.id;
+    this.setData(focusData(event, this.data.line, formatYear(year), year));
   },
 
   jumpToYear(e) {

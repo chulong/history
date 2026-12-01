@@ -1,5 +1,5 @@
 <view class="page home-page">
-  <view class="page-subtitle">从一件历史事出发，看清它的背景、前因后果，以及它与中国和世界的联系。</view>
+  <view class="page-subtitle">按教材读，按时间读，或直接搜一个你想知道的问题。</view>
 
   <view class="history-search-entry" bindtap="openSearch">
     <text class="history-search-entry__icon">⌕</text>
@@ -25,7 +25,6 @@
   <view class="segmented">
     <view class="segment {{line === 'china' ? 'active' : ''}}" data-line="china" bindtap="switchLine">中国历史线</view>
     <view class="segment {{line === 'world' ? 'active' : ''}}" data-line="world" bindtap="switchLine">世界历史线</view>
-    <view class="segment" bindtap="openMatrix">历史时间线</view>
   </view>
 
   <view class="hero-card">
@@ -35,27 +34,21 @@
     <view class="hero-action" bindtap="openMatrix">拖动时间轴　›</view>
   </view>
 
+  <!-- 教材入口：对学生来说这是最常用的路径，放在第一位。
+       （之前整个小程序没有任何地方能跳到教材目录，240 课是进不去的）-->
   <view class="section-head">
-    <view class="section-title">沿着时间读懂历史</view>
-    <view class="section-note" bindtap="openMatrix">进入时间线　›</view>
+    <view class="section-title">按教材读</view>
+    <view class="section-note" bindtap="openCatalog">全部目录　›</view>
   </view>
-  <view class="card matrix-card matrix-preview-card" bindtap="openMatrix">
+  <view class="card matrix-card" bindtap="openCatalog">
     <view class="matrix-preview-head">
-      <view class="matrix-mark">年</view>
+      <view class="matrix-mark">课</view>
       <view class="matrix-copy">
-        <view class="matrix-title">一条时间线，串起中国与世界</view>
-      <view class="matrix-desc">{{timelineCount}} 条时间线索 · 远古文明至近现代</view>
-      <view class="matrix-desc matrix-desc--count">{{independentEventCount}} 条历史事件 · {{textbookPointCount}} 条教材知识点</view>
+        <view class="matrix-title">统编版 11 册 · 240 课</view>
+        <view class="matrix-desc">按册次和单元查找，课文要点、史料原文都在这里</view>
       </view>
       <view class="arrow">›</view>
     </view>
-    <view class="matrix-preview-timeline">
-      <view class="preview-spine"></view>
-      <view class="preview-entry"><view class="preview-dot"></view><text class="preview-date">约前3300年</text><text class="preview-title">良渚文明</text></view>
-      <view class="preview-entry"><view class="preview-dot"></view><text class="preview-date">前221年</text><text class="preview-title">秦完成统一</text></view>
-      <view class="preview-entry"><view class="preview-dot"></view><text class="preview-date">公元2001年</text><text class="preview-title">中国加入世界贸易组织</text></view>
-    </view>
-    <view class="matrix-preview-footer"><text>拖动年代，或顺着时间往下读</text><view class="matrix-preview-actions"><text class="matrix-preview-link" catchtap="openEraOverview">时代概览　›</text><text class="matrix-preview-link" catchtap="openMatrix">进入时间线　›</text></view></view>
   </view>
 
   <view class="section-head">

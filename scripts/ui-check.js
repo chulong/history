@@ -25,6 +25,7 @@ try {
   process.exit(2);
 }
 
+const appJson = require(path.join(__dirname, '..', 'miniprogram', 'app.json'));
 const WS = process.env.WS_ENDPOINT || 'ws://127.0.0.1:9420';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -218,7 +219,43 @@ async function checkInteractions(mp) {
       clashes.length === 0,
       clashes.length ? clashes.join(' ') : `${tickBoxes.length} 条全部错开`
     ]);
+
+    // 松手不得把用户甲到别的年份（事件最大空档 1400 年，原来最多甲出 700 年）
+    await stripView.trigger('scroll', { scrollLeft: 2600, scrollTop: 0 });
+    await sleep(320);
+    const beforeRelease = (await page.data()).focusYearLabel;
+    await stripView.trigger('touchend', {});
+    await sleep(900);
+    const afterRelease = (await page.data()).focusYearLabel;
+    results.push([
+      '松手不跳年份',
+      beforeRelease === afterRelease,
+      beforeRelease === afterRelease ? `停在 ${afterRelease}` : `${beforeRelease} -> ${afterRelease}`
+    ]);
+
+    // 松手不再自动跳页后，卡片上必须有进详情的入口
+    const enterHint = await page.$('.focus-enter__hint');
+    results.push(['焦点卡有进入入口', !!enterHint, enterHint ? '读这一条' : '缺失']);
   }
+
+  // 教材目录必须有入口：曾经 240 课根本进不去（全库零处跳转）
+  const tabTexts = (appJson.tabBar && appJson.tabBar.list || []).map((t) => t.text);
+  results.push([
+    '教材目录在 tabBar',
+    tabTexts.includes('教材'),
+    tabTexts.join(' | ')
+  ]);
+
+  await mp.reLaunch('/pages/catalog/catalog');
+  await sleep(3000);
+  page = await mp.currentPage();
+  const bookTabs = await page.$$('.book-tab');
+  const bookCount = await page.$('.book-intro__count');
+  results.push([
+    '教材目录能渲染',
+    bookTabs.length > 0,
+    `${bookTabs.length} 册，${bookCount ? ((await bookCount.text()) || '').trim() : '?'}`
+  ]);
 
   // 详情页收藏/分享：view 和 button 并排，button 自带 UA 宽度会把格式撞乱
   await mp.reLaunch('/pages/matrix/matrix');

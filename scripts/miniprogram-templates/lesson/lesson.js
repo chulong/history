@@ -249,7 +249,8 @@ Page({
       wx.navigateBack({ delta: 1 });
       return;
     }
-    wx.switchTab({ url: '/pages/home/home' });
+    // 教材目录现在是 tab，栈里没有时直接切过去（原来回首页，跳脱了读教材的语境）
+    wx.switchTab({ url: '/pages/catalog/catalog' });
   },
 
   scrollToSection(e) {

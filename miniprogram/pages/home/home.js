@@ -46,6 +46,10 @@ Page({
     this.setLineData(e.currentTarget.dataset.line);
   },
 
+  openCatalog() {
+    wx.switchTab({ url: '/pages/catalog/catalog' });
+  },
+
   openMatrix() {
     wx.switchTab({ url: '/pages/matrix/matrix' });
   },

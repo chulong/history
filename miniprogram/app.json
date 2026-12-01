@@ -28,6 +28,10 @@
         "text": "首页"
       },
       {
+        "pagePath": "pages/catalog/catalog",
+        "text": "教材"
+      },
+      {
         "pagePath": "pages/matrix/matrix",
         "text": "时间轴"
       },

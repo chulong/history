@@ -92,7 +92,12 @@
 
 .focus-card-glow { display: none; }
 
-.focus-kicker, .focus-date, .focus-era, .focus-title, .focus-summary, .focus-divider, .scrubber-caption, .strip, .time-shortcuts { position: relative; z-index: 1; }
+.focus-kicker, .focus-date, .focus-era, .focus-title, .focus-summary, .focus-divider, .scrubber-caption, .strip, .time-shortcuts, .focus-enter { position: relative; z-index: 1; }
+
+/* 整块可点：松手不再自动跳页后，这是进详情的主入口 */
+.focus-enter { padding: 2rpx 0; }
+.focus-enter:active { opacity: .7; }
+.focus-enter__hint { margin-top: 10rpx; color: var(--accent); font-size: 24rpx; font-weight: 600; }
 .focus-kicker { display: flex; align-items: center; gap: 10rpx; color: var(--accent); font-size: 22rpx; letter-spacing: .5rpx; }
 .focus-live-dot { width: 10rpx; height: 10rpx; border-radius: 50%; background: var(--source); box-shadow: none; }
 .focus-date { margin-top: 13rpx; color: var(--ink); font-family: var(--serif); font-size: 60rpx; font-weight: 700; line-height: 1.08; letter-spacing: -1rpx; font-variant-numeric: tabular-nums; }
