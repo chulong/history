@@ -83,22 +83,25 @@ function sliderValueForYear(year) {
 
 // 时间尺刻度：用和滑块完全相同的换算，保证刻度与滑块对得上。
 // 注意尺度是分段的：史前 50 万年只占 0~300，其余 300~1000。
+// 刻度：主刻度带年代文字，次刻度只是短线。
+// 文字挂在刻度上（而不是挂在「时代分段带」里），是因为尺子是非线性的：
+// 1840–2025 真实只占全尺 2.3%，任何文字放进去都会被截半截。
 const RULER_TICK_YEARS = [
-  { year: -450000, major: true },
+  { year: -450000, major: true, label: '数十万年前' },
   { year: -100000, major: false },
   { year: -10000, major: false },
-  { year: -3500, major: true },
+  { year: -3500, major: true, label: '前3500' },
   { year: -2000, major: false },
   { year: -1000, major: false },
-  { year: 0, major: true },
+  { year: 0, major: true, label: '公元元年' },
   { year: 500, major: false },
-  { year: 1000, major: true },
+  { year: 1000, major: true, label: '1000' },
   { year: 1500, major: false },
   { year: 1800, major: false },
-  { year: 2025, major: true }
+  { year: 2025, major: true, label: '今' }
 ];
 
-// 时代分段带：让尺子上能看出「哪段是哪个时代」
+// 时代分段带：只用深浅交替的底色区分时代，不写字。
 const RULER_BAND_DEFS = [
   { id: 'prehistory', label: '史前', from: -500000, to: -3500 },
   { id: 'ancient', label: '上古', from: -3500, to: -221 },
@@ -107,10 +110,16 @@ const RULER_BAND_DEFS = [
 ];
 
 function buildRulerTicks() {
-  return RULER_TICK_YEARS.map((t) => ({
-    pos: (sliderValueForYear(t.year) / SLIDER_MAX) * 100,
-    major: t.major
-  }));
+  return RULER_TICK_YEARS.map((t) => {
+    const pos = (sliderValueForYear(t.year) / SLIDER_MAX) * 100;
+    return {
+      pos,
+      major: t.major,
+      label: t.label || '',
+      // 首尾两个标签贴边，改用左对齐/右对齐，否则会被尺子边界切掉
+      align: pos <= 6 ? 'start' : (pos >= 94 ? 'end' : 'mid')
+    };
+  });
 }
 
 function buildRulerBands() {
@@ -365,12 +374,17 @@ Page({
     }
     if (point.id === this.currentFocusEventId) return;
 
+    // 只移动游标，不换焦点卡片。
+    // 旧行为：滚动会把卡片整个换掉，用户正在看的内容被抽走，
+    // 停下来也像「自己跳了」。现在滚动只让尺子上的游标跟着走，
+    // 起「我现在读到哪个年代」的指示作用；换卡片只由拖动尺子触发。
     const event = point.event;
     this.currentFocusEventId = event.id;
+    const value = sliderValueForYear(eventYearNumber(event));
     this.setData({
-      focusPosition: sliderValueForYear(eventYearNumber(event)),
-      focusPercent: (sliderValueForYear(eventYearNumber(event)) / SLIDER_MAX) * 100,
-      ...focusData(event, this.data.line)
+      focusPosition: value,
+      focusPercent: (value / SLIDER_MAX) * 100,
+      focusYearLabel: event.year
     });
   },
 

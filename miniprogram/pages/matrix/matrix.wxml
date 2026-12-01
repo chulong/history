@@ -40,12 +40,13 @@
       <!-- 时间尺：刻度 + 时代分段，让「尺」真的像把尺子 -->
       <view class="ruler">
         <view class="ruler__bands">
-          <view wx:for="{{rulerBands}}" wx:key="id" class="ruler__band" style="left:{{item.left}}%;width:{{item.width}}%">
-            <text class="ruler__band-label">{{item.label}}</text>
-          </view>
+          <view wx:for="{{rulerBands}}" wx:key="id" class="ruler__band ruler__band--{{item.id}}" style="left:{{item.left}}%;width:{{item.width}}%"></view>
         </view>
         <view class="ruler__ticks">
           <view wx:for="{{rulerTicks}}" wx:key="pos" class="ruler__tick {{item.major ? 'is-major' : ''}}" style="left:{{item.pos}}%"></view>
+        </view>
+        <view class="ruler__labels">
+          <text wx:for="{{rulerTicks}}" wx:key="pos" wx:if="{{item.label}}" class="ruler__label is-{{item.align}}" style="left:{{item.pos}}%">{{item.label}}</text>
         </view>
         <view class="ruler__progress" style="width:{{focusPercent}}%"></view>
         <view class="ruler__cursor" style="left:{{focusPercent}}%"></view>

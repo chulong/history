@@ -35,8 +35,7 @@ const PAPER = { r: 247, g: 243, b: 234 };
 // 不登记的话会按纸面算，产生假告警。
 const INHERITED_BG = {
   '.line-option-meta': 'rgb(158, 59, 46)',   // 选中态压在朱砂上
-  '.line-option-title': 'rgb(158, 59, 46)',
-  '.focus-goto__arrow': 'rgb(158, 59, 46)'   // 箭头在朱砂按钮里
+  '.line-option-title': 'rgb(158, 59, 46)'
 };
 
 const parseColor = (c) => {
