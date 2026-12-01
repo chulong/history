@@ -1,5 +1,4 @@
 <view class="page profile-page">
-  <view class="page-title">我的历史足迹</view>
   <view class="page-subtitle">收藏事件、人物与典籍线索，回来接着探索它们的时代关系。</view>
 
   <view class="card profile-card">
@@ -101,11 +100,14 @@
     <view class="matrix-copy"><view class="matrix-title">用户协议</view><view class="matrix-desc">内容来源、使用边界、责任说明</view></view>
     <view class="arrow">›</view>
   </view>
-  <view class="card feedback-card">
+  <!-- 做成与上面三条完全一致的行：圆角标 + 标题/说明 + 右箭头。
+       open-type="feedback" 必须落在 button 上，所以用 button 模拟 card 外观。-->
+  <button class="card matrix-card matrix-card--feedback" open-type="feedback">
+    <view class="matrix-mark">订</view>
     <view class="matrix-copy">
-      <view class="matrix-title">发现错误？</view>
-      <view class="matrix-desc">告诉我们哪一册、哪一课、哪一句。能核实的会改，核不实的会撤下。</view>
+      <view class="matrix-title">意见反馈</view>
+      <view class="matrix-desc">发现错误告诉我们哪一册、哪一课、哪一句</view>
     </view>
-    <button class="feedback-card__btn" open-type="feedback">意见反馈</button>
-  </view>
+    <view class="arrow">›</view>
+  </button>
 </view>

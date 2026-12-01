@@ -208,6 +208,11 @@
 .guided-route__steps { display:flex; align-items:center; gap:10rpx; margin-top:9rpx; color:var(--ink); font-family:Georgia,"Songti SC",serif; font-size:25rpx; font-weight:700; }
 .guided-route__arrow { color:var(--source); font-size:26rpx; }
 .guided-route__action { margin-top:8rpx; color:var(--accent); font-size:22rpx; text-align:right; }
+/* 进入详情：主动作，给足够点击区和朱砂底 */
+.focus-goto { position: relative; z-index: 1; display: flex; min-height: var(--tap); align-items: center; justify-content: center; gap: 8rpx; margin-top: 20rpx; border-radius: var(--radius-md); background: var(--accent); color: var(--ink-invert); font-size: 27rpx; font-weight: 600; letter-spacing: .5rpx; }
+.focus-goto:active { opacity: .85; }
+.focus-goto__arrow { font-size: 30rpx; }
+
 .focus-share-row { position: relative; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 12rpx; padding-top: 10rpx; color: var(--ink-soft); font-size: 22rpx; }
 .focus-share-row__action { flex: none; color: var(--source); font-size: 24rpx; }
 .focus-share-row__action:active { opacity: .78; }

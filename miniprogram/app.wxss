@@ -91,11 +91,17 @@ page {
   letter-spacing: .5rpx;
 }
 
+/* 大标题已去（与导航栏重复），副标题多数情况下是页头第一行。
+   字号略提并加深一档，让它接得住「这页能干什么」这个职责。*/
 .page-subtitle {
-  margin-top: 12rpx;
   color: var(--ink-soft);
-  font-size: 28rpx;
-  line-height: 1.7;
+  font-size: 29rpx;
+  line-height: 1.65;
+}
+
+/* 跟在 eyebrow 后面时才需要拉开 */
+.eyebrow + .page-subtitle {
+  margin-top: 10rpx;
 }
 
 .section-head {

@@ -446,21 +446,23 @@ Page({
   },
 
   previewFocus(e) {
-    const year = yearForSliderValue(e.detail.value);
-    const event = closestEvent(this.data.timelineEvents, year);
-    if (!event) return;
+    const value = Number(e.detail.value);
+    const percent = (value / SLIDER_MAX) * 100;
 
+    // 游标和年份每一帧都跟手：只改两个数值，开销极小。
+    // （旧实现把游标也关进了 70ms 节流，拖动看着一顿一顿）
+    const year = yearForSliderValue(value);
+    this.setData({ focusPercent: percent, focusYearLabel: formatYear(year) });
+
+    // 查最近事件要扫全部事件 + 重渲染卡片，贵，继续节流。
     const now = Date.now();
-    const formattedYear = formatYear(year);
-    const changedEvent = event.id !== this.previewEventId;
-    if (now - (this.lastPreviewUpdateAt || 0) < 70 && !changedEvent) return;
+    if (now - (this.lastPreviewUpdateAt || 0) < 80) return;
+
+    const event = closestEvent(this.data.timelineEvents, year);
+    if (!event || event.id === this.previewEventId) return;
     this.lastPreviewUpdateAt = now;
     this.previewEventId = event.id;
-    this.setData({
-      // 游标跟随手指，用滑块原值而不是吸附后的事件位置，否则拖动会一顿一顿
-      focusPercent: (Number(e.detail.value) / SLIDER_MAX) * 100,
-      ...focusData(event, this.data.line, formattedYear, year)
-    });
+    this.setData(focusData(event, this.data.line, formatYear(year), year));
   },
 
   commitFocus(e) {

@@ -1,7 +1,6 @@
 <view class="page matrix-page">
   <view class="chronicle-heading">
     <view class="eyebrow">共 {{lineCounts.china + lineCounts.world}} 条时间线索</view>
-    <view class="page-title">把历史放回时间里</view>
     <view class="page-subtitle">顺着年代读中国与世界，也可以停下来深入看一个人、一部典籍。</view>
   </view>
 
@@ -31,6 +30,10 @@
       <view class="focus-era">{{focusPeriod}}</view>
       <view class="focus-title">{{focusEventTitle}}</view>
       <view class="focus-summary">{{focusEventSummary}}</view>
+      <!-- 拖到哪里都能直接进详情，不用再到下面长列表里找这一条 -->
+      <view wx:if="{{focusEventId}}" class="focus-goto" data-id="{{focusEventId}}" bindtap="openItem">
+        <text>进入这条线索</text><text class="focus-goto__arrow">›</text>
+      </view>
       <view class="focus-divider"></view>
       <view class="scrubber-caption"><text>拖动时间尺，快速定位年代</text><text class="scrubber-hint">{{scrollHint}}</text></view>
 

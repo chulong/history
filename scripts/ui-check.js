@@ -35,7 +35,8 @@ const PAPER = { r: 247, g: 243, b: 234 };
 // 不登记的话会按纸面算，产生假告警。
 const INHERITED_BG = {
   '.line-option-meta': 'rgb(158, 59, 46)',   // 选中态压在朱砂上
-  '.line-option-title': 'rgb(158, 59, 46)'
+  '.line-option-title': 'rgb(158, 59, 46)',
+  '.focus-goto__arrow': 'rgb(158, 59, 46)'   // 箭头在朱砂按钮里
 };
 
 const parseColor = (c) => {
@@ -79,6 +80,7 @@ const PAGES = [
   ]],
   ['/pages/matrix/matrix', [
     '.page-title', '.page-subtitle', '.line-option-meta', '.era-title',
+    '.focus-goto', '.focus-goto__arrow',
     '.event-title', '.event-summary', '.category-chip',
     '.civilization-node__title', '.civilization-node__date'
   ]],
@@ -86,7 +88,8 @@ const PAGES = [
     '.page-title', '.page-subtitle', '.progress-meta', '.progress-book__name',
     '.progress-book__count', '.progress-next__label', '.progress-next__title',
     '.progress-next__meta', '.review-intro', '.review-item__days',
-    '.review-item__title', '.review-item__meta'
+    '.review-item__title', '.review-item__meta',
+    '.matrix-card--feedback .matrix-title', '.matrix-card--feedback .matrix-desc'
   ]],
   ['/pages/topics/topics', ['.page-title', '.page-subtitle']],
   ['/packages/book03/pages/lesson/lesson?id=book-03-l19', [

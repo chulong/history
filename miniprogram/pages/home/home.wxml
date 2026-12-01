@@ -1,5 +1,4 @@
 <view class="page home-page">
-  <view class="page-title">读懂教材，也读懂史料</view>
   <view class="page-subtitle">从一件历史事出发，看清它的背景、前因后果，以及它与中国和世界的联系。</view>
 
   <view class="history-search-entry" bindtap="openSearch">

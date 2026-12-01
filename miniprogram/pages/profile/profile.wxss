@@ -19,11 +19,13 @@
 .favorite-item__remove:active { opacity:.75; }
 .favorite-empty { padding:24rpx 4rpx; color:var(--ink-soft); font-size:24rpx; line-height:1.65; }
 .completed-item { padding-right: 4rpx; }
-.feedback-card { display:flex; align-items:center; gap:14rpx; padding:24rpx 20rpx; }
-.feedback-card .matrix-copy { min-width:0; flex:1; }
-.feedback-card__btn { flex:none; margin:0; padding:0 22rpx; border:1rpx solid var(--accent); border-radius:12rpx; background:var(--paper); color:var(--accent); font-size:23rpx; line-height:64rpx; }
-.feedback-card__btn::after { border:0; }
-.feedback-card__btn:active { opacity:.8; }
+/* 意见反馈必须是 button 才能用 open-type="feedback"，
+   这里把 button 的默认样式清掉，让它和上面三条 matrix-card 长得一样。*/
+.matrix-card--feedback { display: flex !important; width: 100% !important; box-sizing: border-box; text-align: left; font-size: inherit; font-weight: normal; line-height: inherit; color: inherit; }
+.matrix-card--feedback::after { position: absolute; top: 0; bottom: 0; left: 0; right: auto; width: 4rpx; border: 0; border-radius: 0; background: var(--supplement); content: ""; transform: none; }
+.matrix-card--feedback .matrix-mark { border-color: var(--supplement); color: var(--supplement); background: var(--supplement-wash); }
+.matrix-card--feedback .matrix-copy { min-width: 0; flex: 1; }
+.matrix-card--feedback:active { opacity: .85; }
 
 /* ---- 学习进度 ---- */
 .progress-card { padding: 22rpx 20rpx; }
