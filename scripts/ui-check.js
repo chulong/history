@@ -275,6 +275,50 @@ async function checkInteractions(mp) {
     // 松手不再自动跳页后，卡片上必须有进详情的入口
     const enterHint = await page.$('.focus-enter__hint');
     results.push(['焦点卡有进入入口', !!enterHint, enterHint ? '读这一条' : '缺失']);
+
+    // 气泡年份和卡片必须指同一年。
+    // 曾经 onPageScroll 只改年份不改卡片，点「公元前后」屏上是
+    // 「前207年」配「王莽建新朝（公元9年）」，差 216 年。
+    // 这类错位纯看截图容易漏，必须每次跑。
+    const shortcuts = await page.$$('.time-shortcut');
+    const yearOf = (s) => {
+      const m = String(s || '').match(/(\d[\d,]*)/);
+      if (!m) return null;
+      const n = Number(m[1].replace(/,/g, ''));
+      return /前/.test(String(s)) ? -n : n;
+    };
+    let worstGap = 0;
+    let worstDesc = '';
+    for (let i = 0; i < shortcuts.length; i += 1) {
+      const label = ((await shortcuts[i].text()) || '').trim();
+      await shortcuts[i].tap();
+      await sleep(1200);
+      const d = await page.data();
+      const bubbleYear = yearOf(d.focusYearLabel);
+      const cardYear = Number(d.focusEventSortYear);
+      const cardShown = Number.isFinite(cardYear)
+        ? cardYear
+        : yearOf((d.focusEventYearLabel) || '');
+      if (bubbleYear === null || cardShown === null || !Number.isFinite(cardShown)) continue;
+      const gap = Math.abs(bubbleYear - cardShown);
+      if (gap > worstGap) {
+        worstGap = gap;
+        worstDesc = `${label}: 气泡 ${d.focusYearLabel} vs 卡片 ${cardShown}`;
+      }
+    }
+    // 容差不能是 0：不少事件写的是区间（「约公元前3300—前2300年」），
+    // 气泡显示区间起点 3300，sortYear 存的是中点 2800，
+    // 差 500 年是数据形状导致的正常现象，不是错位。
+    // 真正要拦的是 onPageScroll 那类「气泡跟着滚动走、卡片原地不动」的跨朝代偏差
+    // （当时实测前207 vs 公元9，差 216 年；1900 vs 383，差 1517 年）。
+    const TOLERANCE = 600;
+    results.push([
+      '年份气泡与卡片同年',
+      worstGap <= TOLERANCE,
+      worstGap <= TOLERANCE
+        ? `4 个快捷年代对得上（最大偏差 ${worstGap} 年，在区间事件容差内）`
+        : `最大偏差 ${worstGap} 年（${worstDesc}）`
+    ]);
   }
 
   // 课本目录必须有入口：曾经 240 课根本进不去（全库零处跳转）

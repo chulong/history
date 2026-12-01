@@ -219,6 +219,9 @@ function focusData(event, line, yearLabel, selectedYear) {
   return {
     focusEventId: event.id,
     focusYearLabel: yearLabel || event.year,
+    // 卡片自己的年份，用来校对气泡年份有没有跑偏：
+    // 两者指不同年份时屏上就是两个数字打架，而这种错位纯看截图容易漏。
+    focusEventSortYear: eventYearNumber(event),
     focusPeriod: event.period,
     focusEventTitle: event.title,
     focusEventSummary: event.summary,
@@ -435,6 +438,10 @@ Page({
     // 旧行为：滚动会把卡片整个换掉，用户正在看的内容被抽走，
     // 停下来也像「自己跳了」。现在滚动只让尺子上的游标跟着走，
     // 起「我现在读到哪个年代」的指示作用；换卡片只由拖动尺子触发。
+    //
+    // 但年份气泡不能跟着滚动改：气泡就压在卡片下面，
+    // 改了它而不改卡片，屏上就是「前207年」配「王莽建新朝(公元9年)」，
+    // 两个数字当场打架。所以滚动只动游标位置，年份文字留给卡片。
     const event = point.event;
     this.currentFocusEventId = event.id;
     const value = sliderValueForYear(eventYearNumber(event));
@@ -442,8 +449,7 @@ Page({
     this.setData({
       focusPosition: value,
       focusPercent: percent,
-      focusBubbleAlign: bubbleAlign(percent),
-      focusYearLabel: event.year
+      focusBubbleAlign: bubbleAlign(percent)
     });
   },
 
@@ -569,8 +575,19 @@ Page({
     const year = this.stripYearFromScroll(e.detail.scrollLeft);
     this.lastStripYear = year;
 
-    // 年份每一帧都跟手：只改一个字符串，开销极小。
-    this.setData({ focusYearLabel: formatYear(year) });
+    // 年份每一帧都跟手：只改两个数，开销极小。
+    // focusPercent 必须一起改——游标虽然固定在中线，
+    // 但年份气泡的左右对齐和「读到哪了」的指示都靠它；
+    // 不改的话拖了半天 focusPercent 还停在初始值，
+    // 下次点快捷年代或切线时会从个错位置弹回去。
+    const stripValue = sliderValueForYear(year);
+    const stripPercent = (stripValue / SLIDER_MAX) * 100;
+    this.setData({
+      focusYearLabel: formatYear(year),
+      focusPosition: stripValue,
+      focusPercent: stripPercent,
+      focusBubbleAlign: bubbleAlign(stripPercent)
+    });
 
     // 换卡片要扫全部事件 + 重渲染，贵，节流。
     const now = Date.now();
@@ -599,7 +616,15 @@ Page({
     if (!event) return;
     this.previewEventId = event.id;
     this.currentFocusEventId = event.id;
-    this.setData(focusData(event, this.data.line, formatYear(year), year));
+    // 跟 onStripScroll 保持一致：停在哪年，游标和气泡就指哪年。
+    const stripValue = sliderValueForYear(year);
+    const stripPercent = (stripValue / SLIDER_MAX) * 100;
+    this.setData({
+      ...focusData(event, this.data.line, formatYear(year), year),
+      focusPosition: stripValue,
+      focusPercent: stripPercent,
+      focusBubbleAlign: bubbleAlign(stripPercent)
+    });
   },
 
   jumpToYear(e) {

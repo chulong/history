@@ -55,7 +55,22 @@
    原有卡片都是各自补的。这里不补就会贴边。*/
 .resume-card { padding: 26rpx 28rpx; border-left: 8rpx solid var(--accent); }
 .resume-card__label { color: var(--accent); font-size: 22rpx; font-weight: 700; letter-spacing: 2rpx; }
-.resume-card__title { margin-top: 10rpx; color: var(--ink); font-family: var(--serif); font-size: 34rpx; font-weight: 700; line-height: 1.45; }
+/* 34rpx 下 19 字就占满一行，而最长的课次标题有 22 字
+   （「南京国民政府的统治和中国共产党开辟革命新道路」），必然溢出。
+   降到 32rpx 并允许折到两行：课次标题是这张卡的主体，
+   宁可占两行也不能截断——截断了学生根本认不出是哪一课。*/
+.resume-card__title {
+  display: -webkit-box;
+  overflow: hidden;
+  margin-top: 10rpx;
+  color: var(--ink);
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  font-family: var(--serif);
+  font-size: 32rpx;
+  font-weight: 700;
+  line-height: 1.4;
+}
 .resume-card__meta { margin-top: 8rpx; color: var(--ink-soft); font-size: 24rpx; }
 .resume-card__progress { margin-top: 14rpx; padding-top: 12rpx; border-top: 1rpx solid var(--line); color: var(--ink-faint); font-size: 22rpx; }
 .resume-card:active { opacity: .85; }
