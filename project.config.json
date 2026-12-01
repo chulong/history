@@ -31,40 +31,6 @@
   "condition": {},
   "simulatorPluginLibVersion": {},
   "packOptions": {
-    "ignore": [
-      {
-        "type": "file",
-        "value": "data/timeline-expansion-round2.js"
-      },
-      {
-        "type": "file",
-        "value": "data/timeline-additions.js"
-      },
-      {
-        "type": "file",
-        "value": "data/timeline-expansion.js"
-      },
-      {
-        "type": "file",
-        "value": "data/catalog-additions.js"
-      },
-      {
-        "type": "file",
-        "value": "data/timeline-expansion-round4.js"
-      },
-      {
-        "type": "file",
-        "value": "data/history-bridges.js"
-      },
-      {
-        "type": "file",
-        "value": "data/timeline-expansion-round3.js"
-      },
-      {
-        "type": "file",
-        "value": "data/timeline-source-curation.js"
-      }
-    ],
     "include": []
   },
   "editorSetting": {}

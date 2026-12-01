@@ -5,9 +5,13 @@ const root = path.resolve(__dirname, '..');
 const mini = path.join(root, 'miniprogram');
 const history = require(path.join(mini, 'data/history.js'));
 const historyRegions = require(path.join(mini, 'data/history-regions.js'));
-const catalogAdditions = require(path.join(mini, 'data/catalog-additions.js'));
-const timelineAdditions = require(path.join(mini, 'data/timeline-additions.js'));
-const timelineExpansion = require(path.join(mini, 'data/timeline-expansion.js'));
+// 这三个（及其递归依赖的 round2/3/4、source-curation、history-bridges）只在构建期用，
+// 结果已编进 data/history.js。放在 miniprogram/ 外面，否则算进主包源码体积
+// （上传校验的是源码大小，packOptions.ignore 只影响打包产物，挡不住）。
+const buildData = path.join(root, 'build-data');
+const catalogAdditions = require(path.join(buildData, 'catalog-additions.js'));
+const timelineAdditions = require(path.join(buildData, 'timeline-additions.js'));
+const timelineExpansion = require(path.join(buildData, 'timeline-expansion.js'));
 const periodOverviews = require(path.join(mini, 'data/period-overviews.js'));
 const extras = require(path.join(root, 'pc-extras.js'));
 const textbookCatalog = require(path.join(root, 'textbook-catalog.js'));
