@@ -1,5 +1,5 @@
 <view class="page doc-page">
-  <view class="eyebrow">HISTORY SCALE</view>
+  <view class="eyebrow">历史刻度</view>
   <view class="page-title">{{title}}</view>
   <view class="page-subtitle">更新于 {{updated}} · 历史刻度</view>
 

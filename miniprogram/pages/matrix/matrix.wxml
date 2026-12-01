@@ -1,6 +1,6 @@
 <view class="page matrix-page">
   <view class="chronicle-heading">
-    <view class="eyebrow">CHRONICLE · 历史刻度</view>
+    <view class="eyebrow">时间轴 · 1148 条线索</view>
     <view class="page-title">把历史放回时间里</view>
     <view class="page-subtitle">顺着年代读中国与世界，也可以停下来深入看一个人、一部典籍。</view>
   </view>
@@ -33,9 +33,24 @@
       <view class="focus-summary">{{focusEventSummary}}</view>
       <view class="focus-divider"></view>
       <view class="scrubber-caption"><text>拖动时间尺，快速定位年代</text><text class="scrubber-hint">{{scrollHint}}</text></view>
-      <slider class="chronology-slider" min="0" max="1000" step="1" value="{{focusPosition}}" activeColor="#e8c67e" backgroundColor="rgba(255,255,255,.2)" block-color="#f4d99b" block-size="24" bindchanging="previewFocus" bindchange="commitFocus" aria-label="拖动浏览历史年代" />
+
+      <!-- 时间尺：刻度 + 时代分段，让「尺」真的像把尺子 -->
+      <view class="ruler">
+        <view class="ruler__bands">
+          <view wx:for="{{rulerBands}}" wx:key="id" class="ruler__band" style="left:{{item.left}}%;width:{{item.width}}%">
+            <text class="ruler__band-label">{{item.label}}</text>
+          </view>
+        </view>
+        <view class="ruler__ticks">
+          <view wx:for="{{rulerTicks}}" wx:key="pos" class="ruler__tick {{item.major ? 'is-major' : ''}}" style="left:{{item.pos}}%"></view>
+        </view>
+        <view class="ruler__progress" style="width:{{focusPercent}}%"></view>
+        <view class="ruler__cursor" style="left:{{focusPercent}}%"></view>
+        <slider class="chronology-slider" min="0" max="1000" step="1" value="{{focusPosition}}" activeColor="transparent" backgroundColor="transparent" block-color="#9e3b2e" block-size="20" bindchanging="previewFocus" bindchange="commitFocus" aria-label="拖动浏览历史年代" />
+      </view>
+
       <view class="time-shortcuts">
-        <view wx:for="{{shortcutYears}}" wx:key="year" class="time-shortcut" data-year="{{item.year}}" bindtap="jumpToYear">{{item.label}}</view>
+        <view wx:for="{{shortcutYears}}" wx:key="year" class="time-shortcut {{item.active ? 'is-on' : ''}}" data-year="{{item.year}}" bindtap="jumpToYear">{{item.label}}</view>
       </view>
       <view class="focus-share-row"><text>把这段历史做成分享卡</text><view class="focus-share-row__action" data-id="{{focusEventId}}" bindtap="openShareCard">生成卡片　›</view></view>
     </view>

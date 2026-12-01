@@ -1,5 +1,5 @@
 <view class="page topics-page">
-  <view class="eyebrow">HISTORY EXPLORER · 历史探索</view>
+  <view class="eyebrow">专题</view>
 
   <view wx:if="{{!selectedTopic && !selectedRoute && collectionId !== 'routes'}}">
     <view class="page-title">{{collectionTitle}}</view>

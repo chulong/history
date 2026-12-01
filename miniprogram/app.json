@@ -11,17 +11,17 @@
     "pages/doc/doc"
   ],
   "window": {
-    "navigationBarBackgroundColor": "#0b121a",
-    "navigationBarTextStyle": "white",
+    "navigationBarBackgroundColor": "#f7f3ea",
+    "navigationBarTextStyle": "black",
     "navigationBarTitleText": "历史刻度",
-    "backgroundColor": "#0a1018",
-    "backgroundTextStyle": "light"
+    "backgroundColor": "#f7f3ea",
+    "backgroundTextStyle": "dark"
   },
   "tabBar": {
-    "color": "#87969c",
-    "selectedColor": "#83d8dc",
-    "backgroundColor": "#0d151d",
-    "borderStyle": "black",
+    "color": "#6f6557",
+    "selectedColor": "#9e3b2e",
+    "backgroundColor": "#f7f3ea",
+    "borderStyle": "white",
     "list": [
       {
         "pagePath": "pages/home/home",

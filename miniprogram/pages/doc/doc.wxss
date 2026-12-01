@@ -1,10 +1,10 @@
 .doc-page { padding-top: 34rpx; padding-bottom: 20rpx; }
 .doc-card { margin-bottom: 18rpx; padding: 26rpx 24rpx 22rpx; }
-.doc-card__heading { margin-bottom: 12rpx; color: #e7cf9d; font-size: 28rpx; font-weight: 600; line-height: 1.5; }
-.doc-card__para { margin-top: 10rpx; color: #c8d5d6; font-size: 25rpx; line-height: 1.85; text-align: justify; }
+.doc-card__heading { margin-bottom: 12rpx; color: var(--source); font-size: 28rpx; font-weight: 600; line-height: 1.5; }
+.doc-card__para { margin-top: 10rpx; color: var(--ink-soft); font-size: 25rpx; line-height: 1.85; text-align: justify; }
 .doc-card__para:first-of-type { margin-top: 0; }
 .doc-foot { margin-top: 8rpx; padding: 0 6rpx 30rpx; }
-.doc-foot__line { display: block; color: #8fa4a7; font-size: 22rpx; line-height: 1.7; }
-.doc-foot__feedback { margin-top: 22rpx; border: 1rpx solid #3c6667; border-radius: 14rpx; background: #172a30; color: #9edbd7; font-size: 26rpx; line-height: 84rpx; }
+.doc-foot__line { display: block; color: var(--ink-soft); font-size: 22rpx; line-height: 1.7; }
+.doc-foot__feedback { margin-top: 22rpx; border: 1rpx solid var(--accent); border-radius: 14rpx; background: var(--paper); color: var(--accent); font-size: 26rpx; line-height: 84rpx; }
 .doc-foot__feedback:active { opacity: .8; }
 .doc-foot__feedback::after { border: 0; }

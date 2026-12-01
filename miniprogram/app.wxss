@@ -1,29 +1,89 @@
+/* ===================================================================
+ * 设计令牌 · 纸感主题
+ * 产品是「读教材 + 读文言原文」，所以基色走纸张，不走深色沉浸。
+ * 新增样式一律用这里的变量，不要再写裸色号。
+ * =================================================================== */
 page {
+  /* 纸面：主纸 / 凹陷底 / 浮起卡片 */
+  --paper: #f7f3ea;
+  --paper-sunken: #efe9dc;
+  --paper-raised: #fdfbf6;
+  --paper-quote: #fbf7ee;
+
+  /* 墨色：正文三级 + 反白 */
+  --ink: #2a2520;
+  --ink-soft: #5d5447;
+  --ink-faint: #6f6557;
+  --ink-invert: #fbf8f2;
+
+  /* 描边 */
+  --line: #e2d9c7;
+  --line-strong: #cfc3ad;
+
+  /* 朱砂：主强调色，用于当前态、主按钮、重点标记 */
+  --accent: #9e3b2e;
+  --accent-soft: #c2614f;
+  --accent-wash: #f6e9e4;
+
+  /* 赭石：史料/教材出处专用，与朱砂区分开 */
+  --source: #806137;
+  --source-wash: #f4ecdd;
+
+  /* 青竹：扩充/补充内容专用 */
+  --supplement: #4f6b4a;
+  --supplement-wash: #ecf1e8;
+
+  /* 间距阶梯 */
+  --gap-xs: 8rpx;
+  --gap-sm: 16rpx;
+  --gap-md: 24rpx;
+  --gap-lg: 36rpx;
+  --gap-xl: 52rpx;
+
+  /* 圆角 */
+  --radius-sm: 10rpx;
+  --radius-md: 16rpx;
+  --radius-lg: 22rpx;
+
+  /* 字号 */
+  --fs-caption: 22rpx;
+  --fs-meta: 24rpx;
+  --fs-body: 29rpx;
+  --fs-title: 34rpx;
+  --fs-display: 44rpx;
+
+  /* 衬线：标题与史料原文用，营造书卷感 */
+  --serif: Georgia, "Songti SC", "Source Han Serif SC", serif;
+
+  /* 最小可点高度，低于 88rpx 不合规 */
+  --tap: 88rpx;
+
   min-height: 100%;
-  color: #edf3f5;
-  background: #0a1018;
+  color: var(--ink);
+  background: var(--paper);
   font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", sans-serif;
-  font-size: 28rpx;
-  line-height: 1.6;
+  font-size: var(--fs-body);
+  line-height: 1.75;
 }
 
 .page {
   box-sizing: border-box;
   min-height: 100vh;
-  padding: 34rpx 30rpx 190rpx;
-  background: linear-gradient(180deg, #0b121b 0%, #0d141d 42%, #0a1018 100%);
+  padding: var(--gap-md) var(--gap-md) 190rpx;
+  background: var(--paper);
 }
 
+/* 中文不需要英文全大写的字距，调回正常 */
 .eyebrow {
-  color: #78ccd2;
-  font-size: 22rpx;
+  color: var(--source);
+  font-size: var(--fs-caption);
   font-weight: 600;
-  letter-spacing: 2.8rpx;
+  letter-spacing: .5rpx;
 }
 
 .page-title {
   margin-top: 12rpx;
-  color: #f2f4f2;
+  color: var(--ink);
   font-family: Georgia, "Songti SC", serif;
   font-size: 48rpx;
   font-weight: 700;
@@ -33,7 +93,7 @@ page {
 
 .page-subtitle {
   margin-top: 12rpx;
-  color: #9aa9b2;
+  color: var(--ink-soft);
   font-size: 28rpx;
   line-height: 1.7;
 }
@@ -46,14 +106,14 @@ page {
 }
 
 .section-title {
-  color: #e8edef;
+  color: var(--ink);
   font-family: Georgia, "Songti SC", serif;
   font-size: 34rpx;
   font-weight: 700;
 }
 
 .section-note {
-  color: #79cbd2;
+  color: var(--accent);
   font-size: 23rpx;
 }
 
@@ -61,16 +121,16 @@ page {
   display: flex;
   padding: 7rpx;
   margin-top: 25rpx;
-  border: 1rpx solid #263543;
+  border: 1rpx solid var(--paper-sunken);
   border-radius: 999rpx;
-  background: #111a24;
+  background: var(--paper);
 }
 
 .segment {
   flex: 1;
   min-height: 84rpx;
   padding: 0 12rpx;
-  color: #92a0aa;
+  color: var(--ink-soft);
   font-size: 26rpx;
   line-height: 84rpx;
   text-align: center;
@@ -79,18 +139,18 @@ page {
 
 .segment.active {
   border-radius: 999rpx;
-  color: #0b151b;
-  background: #83d8dc;
+  color: var(--paper);
+  background: var(--accent);
   font-weight: 700;
-  box-shadow: 0 4rpx 22rpx rgba(81, 208, 218, .2);
+  box-shadow: none;
 }
 
 .card {
   box-sizing: border-box;
-  border: 1rpx solid #263442;
+  border: 1rpx solid var(--paper-sunken);
   border-radius: 20rpx;
-  background: #121b25;
-  box-shadow: 0 10rpx 28rpx rgba(0, 0, 0, .14);
+  background: var(--paper);
+  box-shadow: 0 10rpx 28rpx rgba(60, 50, 38, 0.08);
 }
 
 .hero-card {
@@ -98,10 +158,10 @@ page {
   overflow: hidden;
   padding: 30rpx;
   margin-top: 24rpx;
-  border: 1rpx solid #28424c;
+  border: 1rpx solid var(--paper-sunken);
   border-radius: 24rpx;
-  background: linear-gradient(132deg, #182b38 0%, #14232e 52%, #171d2c 100%);
-  box-shadow: 0 20rpx 48rpx rgba(0, 0, 0, .2);
+  background: var(--paper-raised);
+  box-shadow: 0 20rpx 48rpx rgba(60, 50, 38, 0.08);
 }
 
 .hero-card::after {
@@ -110,16 +170,16 @@ page {
   bottom: -188rpx;
   width: 390rpx;
   height: 390rpx;
-  border: 1rpx solid rgba(111, 217, 220, .18);
+  border: 1rpx solid rgba(140, 125, 100, .10);
   border-radius: 50%;
-  box-shadow: 0 0 0 30rpx rgba(111, 217, 220, .035), 0 0 0 70rpx rgba(111, 217, 220, .025);
+  box-shadow: none;
   content: "";
 }
 
 .hero-kicker {
   position: relative;
   z-index: 1;
-  color: #8fd9dc;
+  color: var(--accent);
   font-size: 22rpx;
   letter-spacing: .5rpx;
 }
@@ -130,7 +190,7 @@ page {
   display: block;
   max-width: 500rpx;
   margin-top: 16rpx;
-  color: #f3f3ed;
+  color: var(--ink);
   font-family: Georgia, "Songti SC", serif;
   font-size: 42rpx;
   font-weight: 700;
@@ -143,7 +203,7 @@ page {
   display: block;
   max-width: 500rpx;
   margin-top: 12rpx;
-  color: #aebbc0;
+  color: var(--ink-soft);
   font-size: 27rpx;
   line-height: 1.7;
 }
@@ -157,11 +217,11 @@ page {
   padding: 0 24rpx;
   margin-top: 22rpx;
   border-radius: 999rpx;
-  color: #0b151b;
-  background: #83d8dc;
+  color: var(--paper);
+  background: var(--accent);
   font-size: 26rpx;
   font-weight: 700;
-  box-shadow: 0 8rpx 24rpx rgba(82, 212, 222, .18);
+  box-shadow: none;
 }
 
 .listen-options {
@@ -178,16 +238,16 @@ page {
   justify-content: space-between;
   padding: 19rpx 18rpx;
   margin-top: 0;
-  border-color: #2a3846;
-  background: linear-gradient(145deg, #141e29, #111923);
+  border-color: var(--paper-sunken);
+  background: var(--paper-raised);
 }
 
 .listen-card--quick {
-  border-top: 3rpx solid #76d3d7;
+  border-top: 3rpx solid var(--accent);
 }
 
 .listen-card--deep {
-  border-top: 3rpx solid #d5ad65;
+  border-top: 3rpx solid var(--source);
 }
 
 .listen-copy {
@@ -197,14 +257,14 @@ page {
 }
 
 .listen-title {
-  color: #e9eff0;
+  color: var(--ink);
   font-size: 28rpx;
   font-weight: 700;
   line-height: 1.4;
 }
 
 .listen-meta {
-  color: #97a6af;
+  color: var(--ink-soft);
   font-size: 24rpx;
   line-height: 1.45;
 }
@@ -216,14 +276,14 @@ page {
   width: 48rpx;
   height: 48rpx;
   border-radius: 50%;
-  color: #0a151b;
-  background: #84d7dc;
+  color: var(--paper);
+  background: var(--accent);
   font-size: 18rpx;
 }
 
 .listen-card--deep .round-play {
-  color: #1b1710;
-  background: #e0bb73;
+  color: var(--paper);
+  background: var(--source);
 }
 
 .period-row {
@@ -239,17 +299,17 @@ page {
   min-height: 84rpx;
   align-items: center;
   padding: 0 22rpx;
-  border: 1rpx solid #2c3945;
+  border: 1rpx solid var(--paper-sunken);
   border-radius: 999rpx;
-  color: #a6b1b7;
-  background: #121b25;
+  color: var(--ink-soft);
+  background: var(--paper);
   font-size: 25rpx;
 }
 
 .period-chip.active {
-  border-color: #4baeb7;
-  color: #b7f0ef;
-  background: #17303a;
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--paper);
 }
 
 .timeline-group {
@@ -264,7 +324,7 @@ page {
   bottom: 2rpx;
   left: 7rpx;
   width: 2rpx;
-  background: linear-gradient(180deg, #63c8d0 0%, #31535e 48%, rgba(49, 83, 94, .18) 100%);
+  background: linear-gradient(180deg, var(--accent) 0%, var(--paper-sunken) 48%, rgba(49, 83, 94, .18) 100%);
   content: "";
 }
 
@@ -274,14 +334,14 @@ page {
   left: 0;
   width: 16rpx;
   height: 16rpx;
-  border: 4rpx solid #0c141d;
+  border: 4rpx solid var(--paper);
   border-radius: 50%;
-  background: #82dce0;
+  background: var(--accent);
   box-shadow: 0 0 0 3rpx rgba(109, 215, 222, .2), 0 0 16rpx rgba(109, 215, 222, .35);
 }
 
 .era-title {
-  color: #e5eded;
+  color: var(--ink);
   font-family: Georgia, "Songti SC", serif;
   font-size: 32rpx;
   font-weight: 700;
@@ -290,7 +350,7 @@ page {
 .era-dates {
   display: block;
   margin-top: 5rpx;
-  color: #8b9ba5;
+  color: var(--ink-soft);
   font-size: 24rpx;
 }
 
@@ -299,8 +359,8 @@ page {
   overflow: hidden;
   padding: 19rpx 20rpx 18rpx;
   margin-top: 14rpx;
-  border-color: #293844;
-  background: linear-gradient(120deg, #151f29 0%, #111923 70%);
+  border-color: var(--paper-sunken);
+  background: var(--paper-raised);
 }
 
 .event-card::before {
@@ -309,28 +369,28 @@ page {
   bottom: 0;
   left: 0;
   width: 4rpx;
-  background: #78ced3;
+  background: var(--accent);
   content: "";
 }
 
 .event-card--world::before {
-  background: #c88ce0;
+  background: var(--ink-soft);
 }
 
 .event-date {
-  color: #81d3d8;
+  color: var(--accent);
   font-size: 24rpx;
   letter-spacing: .3rpx;
 }
 
 .event-card--world .event-date {
-  color: #d1a1df;
+  color: var(--ink-soft);
 }
 
 .event-title {
   display: block;
   margin-top: 8rpx;
-  color: #edf1ef;
+  color: var(--ink);
   font-family: Georgia, "Songti SC", serif;
   font-size: 32rpx;
   font-weight: 700;
@@ -340,7 +400,7 @@ page {
 .event-summary {
   display: block;
   margin-top: 8rpx;
-  color: #a6b2b6;
+  color: var(--ink-soft);
   font-size: 27rpx;
   line-height: 1.65;
 }
@@ -350,12 +410,12 @@ page {
   align-items: center;
   justify-content: space-between;
   margin-top: 16rpx;
-  color: #8d9da5;
+  color: var(--ink-soft);
   font-size: 23rpx;
 }
 
 .event-listen {
-  color: #8bdbe0;
+  color: var(--accent);
   font-weight: 600;
 }
 
@@ -366,8 +426,8 @@ page {
   overflow: hidden;
   padding: 21rpx;
   margin-top: 14rpx;
-  border-color: #2b3946;
-  background: linear-gradient(105deg, #14222c, #121a25 72%);
+  border-color: var(--paper-sunken);
+  background: var(--paper-raised);
 }
 
 .matrix-card::after {
@@ -376,16 +436,16 @@ page {
   bottom: 0;
   left: 0;
   width: 4rpx;
-  background: #7ed3d8;
+  background: var(--accent);
   content: "";
 }
 
 .matrix-card--people::after {
-  background: #d8b36a;
+  background: var(--source);
 }
 
 .matrix-card--books::after {
-  background: #ac8fe1;
+  background: var(--ink-soft);
 }
 
 .matrix-mark {
@@ -395,25 +455,25 @@ page {
   width: 68rpx;
   height: 68rpx;
   margin-right: 18rpx;
-  border: 1rpx solid #35505a;
+  border: 1rpx solid var(--paper-sunken);
   border-radius: 18rpx;
-  color: #94e2e3;
-  background: #18303a;
+  color: var(--accent);
+  background: var(--paper-sunken);
   font-family: Georgia, "Songti SC", serif;
   font-size: 25rpx;
   font-weight: 700;
 }
 
 .matrix-card--people .matrix-mark {
-  border-color: #5c4d34;
-  color: #ecd29c;
-  background: #342a1d;
+  border-color: var(--source);
+  color: var(--source);
+  background: var(--paper);
 }
 
 .matrix-card--books .matrix-mark {
-  border-color: #514466;
-  color: #d2c1f0;
-  background: #29233a;
+  border-color: var(--ink-soft);
+  color: var(--ink-soft);
+  background: var(--paper-sunken);
 }
 
 .matrix-copy {
@@ -422,7 +482,7 @@ page {
 }
 
 .matrix-title {
-  color: #e7eef0;
+  color: var(--ink);
   font-size: 32rpx;
   font-weight: 700;
   line-height: 1.45;
@@ -431,25 +491,25 @@ page {
 .matrix-desc {
   display: block;
   margin-top: 7rpx;
-  color: #9aaab1;
+  color: var(--ink-soft);
   font-size: 24rpx;
 }
 
 .matrix-desc--count {
   margin-top: 3rpx;
-  color: #789095;
+  color: var(--ink-soft);
   font-size: 20rpx;
 }
 
 .matrix-count {
   margin-top: 7rpx;
-  color: #84cdd2;
+  color: var(--accent);
   font-size: 24rpx;
 }
 
 .arrow {
   margin-left: 12rpx;
-  color: #84bfc4;
+  color: var(--accent);
   font-size: 32rpx;
 }
 
@@ -458,18 +518,18 @@ page {
   gap: 28rpx;
   padding: 16rpx 4rpx;
   margin-top: 16rpx;
-  border-bottom: 1rpx solid #273440;
+  border-bottom: 1rpx solid var(--paper-sunken);
 }
 
 .catalog-tab {
   padding-bottom: 10rpx;
-  color: #8999a2;
+  color: var(--ink-soft);
   font-size: 25rpx;
 }
 
 .catalog-tab.active {
-  border-bottom: 4rpx solid #78d5da;
-  color: #a4e9e8;
+  border-bottom: 4rpx solid var(--accent);
+  color: var(--accent);
   font-weight: 700;
 }
 
@@ -483,10 +543,10 @@ page {
   display: flex;
   align-items: center;
   padding: 16rpx 18rpx;
-  border: 1rpx solid #39515d;
+  border: 1rpx solid var(--paper-sunken);
   border-radius: 18rpx;
   background: rgba(17, 27, 37, .97);
-  box-shadow: 0 12rpx 34rpx rgba(0, 0, 0, .4);
+  box-shadow: 0 12rpx 34rpx rgba(60, 50, 38, 0.08);
 }
 
 .player-icon {
@@ -497,8 +557,8 @@ page {
   height: 52rpx;
   margin-right: 14rpx;
   border-radius: 50%;
-  color: #0c171c;
-  background: #7cd7dc;
+  color: var(--paper);
+  background: var(--accent);
   font-size: 20rpx;
 }
 
@@ -510,7 +570,7 @@ page {
 .player-title {
   display: block;
   overflow: hidden;
-  color: #e7eff0;
+  color: var(--ink);
   font-size: 24rpx;
   font-weight: 700;
   text-overflow: ellipsis;
@@ -520,13 +580,13 @@ page {
 .player-note {
   display: block;
   margin-top: 5rpx;
-  color: #95a5ad;
+  color: var(--ink-soft);
   font-size: 21rpx;
 }
 
 .player-toggle {
   padding: 10rpx 14rpx;
-  color: #90e0e1;
+  color: var(--accent);
   font-size: 24rpx;
   font-weight: 700;
 }
@@ -534,12 +594,12 @@ page {
 .detail-block {
   padding: 23rpx;
   margin-top: 17rpx;
-  border-color: #293843;
-  background: #121b25;
+  border-color: var(--paper-sunken);
+  background: var(--paper);
 }
 
 .detail-block-title {
-  color: #e4eeee;
+  color: var(--ink);
   font-family: Georgia, "Songti SC", serif;
   font-size: 31rpx;
   font-weight: 700;
@@ -548,7 +608,7 @@ page {
 .detail-text {
   display: block;
   margin-top: 12rpx;
-  color: #b0bdc1;
+  color: var(--ink-soft);
   font-size: 27rpx;
   line-height: 1.85;
 }
@@ -556,19 +616,19 @@ page {
 .key-row {
   display: flex;
   padding: 16rpx 0;
-  border-bottom: 1rpx solid #273440;
+  border-bottom: 1rpx solid var(--paper-sunken);
 }
 
 .key-year {
   width: 150rpx;
   flex: none;
-  color: #86d2d6;
+  color: var(--accent);
   font-size: 23rpx;
 }
 
 .key-copy {
   flex: 1;
-  color: #aab7bc;
+  color: var(--ink-soft);
   font-size: 24rpx;
   line-height: 1.7;
 }
@@ -576,7 +636,7 @@ page {
 .source-note {
   display: block;
   margin-top: 14rpx;
-  color: #8898a1;
+  color: var(--ink-soft);
   font-size: 22rpx;
   line-height: 1.65;
 }
@@ -590,31 +650,31 @@ page {
 .action-button {
   flex: 1;
   min-height: 84rpx;
-  border: 1rpx solid #3b5360;
+  border: 1rpx solid var(--accent);
   border-radius: 14rpx;
-  color: #a9dfe0;
-  background: #172a34;
+  color: var(--accent);
+  background: var(--paper);
   font-size: 24rpx;
   line-height: 84rpx;
   text-align: center;
 }
 
 .action-button.primary {
-  border-color: #75d2d8;
-  color: #0b171b;
-  background: #82d7db;
+  border-color: var(--accent);
+  color: var(--paper);
+  background: var(--accent);
   font-weight: 700;
 }
 
 .profile-card {
   padding: 28rpx;
   margin-top: 24rpx;
-  border-color: #2b3945;
-  background: #121b25;
+  border-color: var(--paper-sunken);
+  background: var(--paper);
 }
 
 .profile-name {
-  color: #edf1ee;
+  color: var(--ink);
   font-family: Georgia, "Songti SC", serif;
   font-size: 34rpx;
   font-weight: 700;
@@ -629,14 +689,14 @@ page {
 .stat {
   flex: 1;
   padding: 18rpx;
-  border: 1rpx solid #2a3946;
+  border: 1rpx solid var(--paper-sunken);
   border-radius: 14rpx;
-  background: #17222d;
+  background: var(--paper);
 }
 
 .stat-value {
   display: block;
-  color: #8ad9dc;
+  color: var(--accent);
   font-family: Georgia, "Songti SC", serif;
   font-size: 32rpx;
   font-weight: 700;
@@ -645,7 +705,7 @@ page {
 .stat-label {
   display: block;
   margin-top: 8rpx;
-  color: #95a4ab;
+  color: var(--ink-soft);
   font-size: 22rpx;
 }
 
@@ -667,12 +727,12 @@ page {
 .page .lesson-cover,
 .page .detail-cover {
   padding: 30rpx;
-  border-color: #31464b;
+  border-color: var(--paper-sunken);
   border-radius: 24rpx;
   background:
     radial-gradient(circle at 90% 8%, rgba(131, 216, 220, .13), transparent 36%),
-    linear-gradient(138deg, #182b38 0%, #172932 62%, #18251f 100%);
-  box-shadow: 0 18rpx 40rpx rgba(0, 0, 0, .22), inset 0 1rpx rgba(255, 255, 255, .08);
+    linear-gradient(138deg, var(--paper) 0%, var(--paper) 62%, var(--paper) 100%);
+  box-shadow: 0 18rpx 40rpx rgba(60, 50, 38, 0.08);
 }
 
 .page .lesson-cover::before,
@@ -707,7 +767,7 @@ page {
 
 .page .lesson-nav { height: 88rpx; }
 .page .lesson-nav__item { height: 88rpx; padding: 0 20rpx; font-size: 23rpx; }
-.page .lesson-section--focus { border-radius: 20rpx; background: linear-gradient(145deg, #172630, #121d26); }
+.page .lesson-section--focus { border-radius: 20rpx; background: var(--paper-raised); }
 .page .lesson-section__eyebrow { font-size: 18rpx; }
 .page .lesson-section__title { font-size: 34rpx; }
 .page .lesson-section__count { font-size: 22rpx; }

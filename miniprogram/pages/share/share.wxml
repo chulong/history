@@ -1,5 +1,5 @@
 <view class="page share-page" wx:if="{{item}}">
-  <view class="eyebrow">HISTORY SNAPSHOT</view>
+  <view class="eyebrow">分享卡片</view>
   <view class="page-title">让一段历史，值得转发</view>
   <view class="page-subtitle">保存一张年代卡，或把它分享给朋友一起读。</view>
 

@@ -81,6 +81,46 @@ function sliderValueForYear(year) {
   return Math.round(PREHISTORY_SLIDER_MAX + ((year - HUMAN_HISTORY_START) / (MAX_YEAR - HUMAN_HISTORY_START)) * (SLIDER_MAX - PREHISTORY_SLIDER_MAX));
 }
 
+// 时间尺刻度：用和滑块完全相同的换算，保证刻度与滑块对得上。
+// 注意尺度是分段的：史前 50 万年只占 0~300，其余 300~1000。
+const RULER_TICK_YEARS = [
+  { year: -450000, major: true },
+  { year: -100000, major: false },
+  { year: -10000, major: false },
+  { year: -3500, major: true },
+  { year: -2000, major: false },
+  { year: -1000, major: false },
+  { year: 0, major: true },
+  { year: 500, major: false },
+  { year: 1000, major: true },
+  { year: 1500, major: false },
+  { year: 1800, major: false },
+  { year: 2025, major: true }
+];
+
+// 时代分段带：让尺子上能看出「哪段是哪个时代」
+const RULER_BAND_DEFS = [
+  { id: 'prehistory', label: '史前', from: -500000, to: -3500 },
+  { id: 'ancient', label: '上古', from: -3500, to: -221 },
+  { id: 'imperial', label: '帝制', from: -221, to: 1840 },
+  { id: 'modern', label: '近现代', from: 1840, to: 2025 }
+];
+
+function buildRulerTicks() {
+  return RULER_TICK_YEARS.map((t) => ({
+    pos: (sliderValueForYear(t.year) / SLIDER_MAX) * 100,
+    major: t.major
+  }));
+}
+
+function buildRulerBands() {
+  return RULER_BAND_DEFS.map((b) => {
+    const left = (sliderValueForYear(b.from) / SLIDER_MAX) * 100;
+    const right = (sliderValueForYear(b.to) / SLIDER_MAX) * 100;
+    return { id: b.id, label: b.label, left, width: Math.max(0, right - left) };
+  });
+}
+
 function yearForSliderValue(value) {
   const sliderValue = Number(value);
   if (sliderValue <= PREHISTORY_SLIDER_MAX) {
@@ -261,6 +301,9 @@ Page({
     hasMoreEvents: false,
     items: [],
     focusPosition: sliderValueForYear(-3300),
+    focusPercent: (sliderValueForYear(-3300) / SLIDER_MAX) * 100,
+    rulerTicks: buildRulerTicks(),
+    rulerBands: buildRulerBands(),
     focusYearLabel: '公元前2800年',
     focusPeriod: '良渚文化',
     focusEventTitle: '良渚古城与大型水利系统兴起',
@@ -326,6 +369,7 @@ Page({
     this.currentFocusEventId = event.id;
     this.setData({
       focusPosition: sliderValueForYear(eventYearNumber(event)),
+      focusPercent: (sliderValueForYear(eventYearNumber(event)) / SLIDER_MAX) * 100,
       ...focusData(event, this.data.line)
     });
   },
@@ -366,6 +410,7 @@ Page({
       displayedEventCount,
       hasMoreEvents: displayedEventCount < timeline.events.length,
       focusPosition: first ? sliderValueForYear(eventYearNumber(first)) : 0,
+      focusPercent: first ? (sliderValueForYear(eventYearNumber(first)) / SLIDER_MAX) * 100 : 0,
       ...(first ? focusData(first, line) : {
         focusYearLabel: '', focusPeriod: '', focusEventTitle: '', focusEventSummary: '',
         focusEventId: '', civilizationMatrix: [], matrixWindowLabel: ''
@@ -412,6 +457,8 @@ Page({
     this.lastPreviewUpdateAt = now;
     this.previewEventId = event.id;
     this.setData({
+      // 游标跟随手指，用滑块原值而不是吸附后的事件位置，否则拖动会一顿一顿
+      focusPercent: (Number(e.detail.value) / SLIDER_MAX) * 100,
       ...focusData(event, this.data.line, formattedYear, year)
     });
   },
@@ -431,6 +478,7 @@ Page({
     this.currentFocusEventId = event.id;
     const focusUpdate = {
       focusPosition: sliderValueForYear(eventYearNumber(event)),
+      focusPercent: (sliderValueForYear(eventYearNumber(event)) / SLIDER_MAX) * 100,
       ...focusData(event, this.data.line)
     };
     const eventIndex = this.data.timelineEvents.findIndex((item) => item.id === event.id);
