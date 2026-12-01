@@ -272,6 +272,30 @@ async function checkInteractions(mp) {
       beforeRelease === afterRelease ? `停在 ${afterRelease}` : `${beforeRelease} -> ${afterRelease}`
     ]);
 
+    // 游标必须明显粗于刻度线，否则混在刻度里认不出是「当前位置」；
+    // 且竖线要接住年份气泡，中间留空白就会被读成「两个游标」。
+    const cursorEl = await page.$('.strip__cursor');
+    const dotEl = await page.$('.strip__cursor-line');
+    const tickLines = await page.$$('.strip__tick-line');
+    const yearBubble = await page.$('.strip__year');
+    if (cursorEl && dotEl && tickLines.length > 1 && yearBubble) {
+      const cz = await cursorEl.size();
+      const co = await cursorEl.offset();
+      const dz = await dotEl.size();
+      const tz = await tickLines[1].size();
+      const yo = await yearBubble.offset();
+      const thicker = cz.width >= tz.width * 1.5;
+      const dotCap = dz.width >= cz.width * 1.8;
+      const joined = yo.top - (co.top + cz.height) <= 2;
+      results.push([
+        '游标看得出是游标',
+        thicker && dotCap && joined,
+        `刻度${tz.width.toFixed(0)}px / 竖线${cz.width.toFixed(0)}px / 圆点${dz.width.toFixed(0)}px，`
+        + `与气泡间隙${(yo.top - (co.top + cz.height)).toFixed(0)}px`
+        + `${thicker ? '' : '（竖线不够粗）'}${dotCap ? '' : '（圆点不够大）'}${joined ? '' : '（气泡脱离）'}`
+      ]);
+    }
+
     // 松手不再自动跳页后，卡片上必须有进详情的入口
     const enterHint = await page.$('.focus-enter__hint');
     results.push(['焦点卡有进入入口', !!enterHint, enterHint ? '读这一条' : '缺失']);

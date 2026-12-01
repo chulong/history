@@ -134,10 +134,24 @@
   background: var(--line-strong);
 }
 
-/* 刻度：主刻度深而长、带年代；次刻度短而浅 */
+/* 刻度：主刻度深而长、带年代；次刻度短而浅。
+   次刻度原本用 --line-strong(#cfc3ad)，对纸色背景对比度只有 1.57，
+   加上 2rpx 在 390 屏上只渲染成 1px，几乎看不见。
+   加粗到 3rpx 并换成 --ink-faint 降透明度：
+   既有足够对比，又不至于和主刻度抢权重。*/
 .strip__tick { position: absolute; top: 30rpx; }
-.strip__tick-line { width: 2rpx; height: 16rpx; background: var(--line-strong); }
-.strip__tick.is-major .strip__tick-line { height: 28rpx; background: var(--ink-faint); }
+.strip__tick-line {
+  width: 4rpx;
+  height: 16rpx;
+  border-radius: 2rpx;
+  background: var(--ink-faint);
+  opacity: 0.45;
+}
+.strip__tick.is-major .strip__tick-line {
+  height: 30rpx;
+  background: var(--ink-faint);
+  opacity: 1;
+}
 .strip__tick-label {
   position: absolute;
   top: 34rpx;
@@ -151,32 +165,43 @@
 }
 .strip__tick.is-major .strip__tick-label { color: var(--ink-soft); font-weight: 600; }
 
-/* 固定在中线的游标：一条朱砂竖线，顶部一个小圆点 */
+/* 固定在中线的游标：一条朱砂竖线，顶部一个小圆点。
+   竖线加粗到 5rpx：原来 3rpx 渲染出来只有 1px，
+   和刻度线一样粗，根本不像「当前位置」。
+   拉长到 62rpx 一直接到年份气泡，让竖线和气泡连成一体。*/
 .strip__cursor {
   position: absolute;
   top: 24rpx;
   left: 50%;
-  width: 3rpx;
-  height: 44rpx;
-  margin-left: -1rpx;
+  width: 8rpx;
+  height: 68rpx;
+  margin-left: -4rpx;
+  border-radius: 4rpx;
   background: var(--accent);
   pointer-events: none;
 }
+/* 顶部圆点：做成「图钉帽」。
+   圆点要明显宽于竖线才读得出是一个整体，
+   原来 11rpx(5px) 配 4px 竖线，几乎一般粗，反而像多了个碎片。*/
 .strip__cursor-line {
   position: absolute;
-  top: -7rpx;
-  left: -3rpx;
-  width: 9rpx;
-  height: 9rpx;
+  top: -9rpx;
+  left: 50%;
+  width: 18rpx;
+  height: 18rpx;
+  margin-left: -9rpx;
   border-radius: 50%;
   background: var(--accent);
+  box-shadow: 0 0 0 4rpx var(--paper);
 }
 
-/* 当前年份：固定在游标正下方。
-   下移到 100rpx，跟年代文字（64rpx 起）错开一整行。*/
+/* 当前年份：紧贴在游标竖线下端。
+   原来 top:100rpx，距竖线底部隔了 18px 空白，
+   一条竖线 + 一个浮在下面的红标签，看起来就是两个游标。
+   上提到 84rpx 让气泡接住竖线，合成一枚「图钉」。*/
 .strip__year {
   position: absolute;
-  top: 100rpx;
+  top: 90rpx;
   left: 50%;
   padding: 4rpx 16rpx;
   border-radius: 999rpx;
