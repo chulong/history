@@ -257,6 +257,46 @@ async function checkInteractions(mp) {
     `${bookTabs.length} 册，${bookCount ? ((await bookCount.text()) || '').trim() : '?'}`
   ]);
 
+  // 首页「接着读」：新用户和有进度用户文案要不同，
+  // 否则一上来就说「接着读」很莫名其妙。
+  await mp.evaluate(() => {
+    wx.removeStorageSync('historyLessonCompletions');
+    wx.removeStorageSync('historyLessonCompletedAt');
+  });
+  await mp.reLaunch('/pages/home/home');
+  await sleep(2600);
+  page = await mp.currentPage();
+  const freshLabel = await page.$('.resume-card__label');
+  const freshText = freshLabel ? ((await freshLabel.text()) || '').trim() : '';
+  const freshProgress = await page.$('.resume-card__progress');
+  results.push([
+    '新用户文案不说「接着读」',
+    freshText === '从这里开始' && !freshProgress,
+    `标签「${freshText}」，进度行${freshProgress ? '显示（不应该）' : '隐藏'}`
+  ]);
+
+  await mp.evaluate(() => {
+    wx.setStorageSync('historyLessonCompletions', ['book-07-l01', 'book-07-l02', 'book-07-l03']);
+    const now = Date.now();
+    const DAY = 86400000;
+    wx.setStorageSync('historyLessonCompletedAt', {
+      'book-07-l01': now - 9 * DAY,
+      'book-07-l02': now - 5 * DAY,
+      'book-07-l03': now - 4 * DAY
+    });
+  });
+  await mp.reLaunch('/pages/home/home');
+  await sleep(2600);
+  page = await mp.currentPage();
+  const resumeLabel = await page.$('.resume-card__label');
+  const resumeText = resumeLabel ? ((await resumeLabel.text()) || '').trim() : '';
+  const reviewRows = await page.$$('.review-row');
+  results.push([
+    '首页接着读与重温',
+    resumeText === '接着读' && reviewRows.length > 0,
+    `标签「${resumeText}」，重温 ${reviewRows.length} 条`
+  ]);
+
   // 详情页收藏/分享：view 和 button 并排，button 自带 UA 宽度会把格式撞乱
   await mp.reLaunch('/pages/matrix/matrix');
   await sleep(2600);

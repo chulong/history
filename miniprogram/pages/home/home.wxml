@@ -1,6 +1,15 @@
 <view class="page home-page">
   <view class="page-subtitle">按教材读，按时间读，或直接搜一个你想知道的问题。</view>
 
+  <!-- 接着读：回头用户第一需求。数据本来就有（分区页一直在写完成记录），
+       之前只埋在「我的」里，每次要点进去找。-->
+  <view wx:if="{{progress.nextUp}}" class="card resume-card" data-path="{{progress.nextUp.path}}" bindtap="openLesson">
+    <view class="resume-card__label">{{progress.nextUp.fresh ? '从这里开始' : '接着读'}}</view>
+    <view class="resume-card__title">{{progress.nextUp.title}}</view>
+    <view class="resume-card__meta">{{progress.nextUp.meta}}</view>
+    <view wx:if="{{progress.totalFinished}}" class="resume-card__progress">已读完 {{progress.totalFinished}} 课 · 占全部 {{progress.percent}}%</view>
+  </view>
+
   <view class="history-search-entry" bindtap="openSearch">
     <text class="history-search-entry__icon">⌕</text>
     <text class="history-search-entry__label">搜索事件、人物、典籍，或输入一个历史问题</text>
@@ -50,6 +59,21 @@
       <view class="arrow">›</view>
     </view>
   </view>
+
+  <!-- 隔段重温：对应「学完就忘」，只在真有超过 3 天没回顾的课时才出现 -->
+  <block wx:if="{{reviewItems.length}}">
+    <view class="section-head">
+      <view class="section-title">该回头看一眼了</view>
+      <view class="section-note" bindtap="openProfile">全部记录　›</view>
+    </view>
+    <view wx:for="{{reviewItems}}" wx:key="id" class="card review-row" data-path="{{item.path}}" bindtap="openLesson">
+      <view class="review-row__copy">
+        <view class="review-row__title">{{item.title}}</view>
+        <view class="review-row__meta">{{item.meta}}</view>
+      </view>
+      <view class="review-row__days">{{item.dayLabel}}</view>
+    </view>
+  </block>
 
   <view class="section-head">
     <view class="section-title">顺着时间往下看</view>

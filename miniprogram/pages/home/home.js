@@ -1,4 +1,5 @@
 const history = require('../../data/history');
+const { buildProgress, buildReview } = require('../../utils/study-progress');
 
 Page({
   data: {
@@ -7,7 +8,19 @@ Page({
     timelineCount: 0,
     independentEventCount: 0,
     textbookPointCount: 0,
-    events: []
+    events: [],
+    progress: { totalFinished: 0, percent: 0, nextUp: null },
+    reviewItems: []
+  },
+
+  // 进度和重温要用 onShow：从课文页标完返回时要立刻刷新，
+  // 放在 onLoad 里会停在旧数据上。
+  onShow() {
+    const completed = wx.getStorageSync('historyLessonCompletions') || [];
+    this.setData({
+      progress: buildProgress(completed),
+      reviewItems: buildReview(completed, 3)
+    });
   },
 
   onLoad() {
@@ -26,6 +39,10 @@ Page({
 
   openTopics() {
     wx.navigateTo({ url: '/pages/topics/topics' });
+  },
+
+  openProfile() {
+    wx.switchTab({ url: '/pages/profile/profile' });
   },
 
   openExploreCollection(e) {
@@ -48,6 +65,12 @@ Page({
 
   openCatalog() {
     wx.switchTab({ url: '/pages/catalog/catalog' });
+  },
+
+  // 接着读 / 重温：课文页在分包里，只能 navigateTo
+  openLesson(e) {
+    const path = e.currentTarget.dataset.path;
+    if (path) wx.navigateTo({ url: path });
   },
 
   openMatrix() {

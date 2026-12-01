@@ -45,3 +45,21 @@
 .catalog-preview-title { color:var(--ink); font-size:32rpx; font-weight:700; line-height:1.45; }
 .catalog-preview-description { color:var(--ink-soft); font-size:24rpx; line-height:1.6; }
 .catalog-preview-arrow { color:var(--source); font-size:33rpx; }
+
+/* ---------- 接着读 ---------- */
+/* 回头用户第一眼要看到的东西，所以给朱砂左边框加重视觉权重，
+   和下面的普通卡片区分开。*/
+.resume-card { border-left: 8rpx solid var(--accent); }
+.resume-card__label { color: var(--accent); font-size: 22rpx; font-weight: 700; letter-spacing: 2rpx; }
+.resume-card__title { margin-top: 10rpx; color: var(--ink); font-family: var(--serif); font-size: 34rpx; font-weight: 700; line-height: 1.45; }
+.resume-card__meta { margin-top: 8rpx; color: var(--ink-soft); font-size: 24rpx; }
+.resume-card__progress { margin-top: 14rpx; padding-top: 12rpx; border-top: 1rpx solid var(--line); color: var(--ink-faint); font-size: 22rpx; }
+.resume-card:active { opacity: .85; }
+
+/* ---------- 隔段重温 ---------- */
+.review-row { display: flex; align-items: center; gap: 16rpx; }
+.review-row__copy { flex: 1; min-width: 0; }
+.review-row__title { color: var(--ink); font-size: 28rpx; font-weight: 600; line-height: 1.45; }
+.review-row__meta { margin-top: 6rpx; color: var(--ink-faint); font-size: 22rpx; }
+.review-row__days { flex: none; padding: 6rpx 14rpx; border-radius: 999rpx; color: var(--source); background: var(--source-wash); font-size: 21rpx; }
+.review-row:active { opacity: .85; }
