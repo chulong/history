@@ -151,8 +151,12 @@ page {
   box-shadow: none;
 }
 
+/* 默认内边距：之前 .card 只管边框/圆角/投影，不给 padding，
+   每张卡都要自己补，忘了就会贴边（首页三张新卡只有 1~4px）。
+   这里给个兜底值，各卡片自己写的 padding 依然会覆盖它。*/
 .card {
   box-sizing: border-box;
+  padding: 22rpx 24rpx;
   border: 1rpx solid var(--paper-sunken);
   border-radius: 20rpx;
   background: var(--paper);

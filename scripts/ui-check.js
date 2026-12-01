@@ -16,6 +16,7 @@
  */
 
 const path = require('path');
+const fs = require('fs');
 
 let automator;
 try {
@@ -318,6 +319,19 @@ async function checkInteractions(mp) {
     '卡片文字不贴边',
     tooTight.length === 0,
     tooTight.length ? tooTight.join('，') : '左内边距均 ≥ 13px'
+  ]);
+
+  // .card 兜底 padding 必须真的生效：
+  // 光看现有卡片证明不了，因为它们都有自己的 padding 把兜底值盖掉了。
+  // 这里直接从 app.wxss 里读，确认规则还在——否则下次有人删了它，
+  // 新加的裸 .card 会静悄悄变成 0 内边距，而现有用例全部照过。
+  const appWxss = fs.readFileSync(path.join(__dirname, '..', 'miniprogram', 'app.wxss'), 'utf8');
+  const cardRule = appWxss.match(/\.card\s*\{[^}]*\}/);
+  const hasBasePad = !!(cardRule && /padding\s*:/.test(cardRule[0]));
+  results.push([
+    '.card 有兜底内边距',
+    hasBasePad,
+    hasBasePad ? (cardRule[0].match(/padding\s*:\s*([^;]+)/)[1].trim()) : 'app.wxss 的 .card 没有 padding'
   ]);
 
   // 每日一问：卡要有，而且点进去必须落在当天那一条上
