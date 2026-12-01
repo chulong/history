@@ -200,6 +200,44 @@ async function checkInteractions(mp) {
       `轴 ${aw.toFixed(0)}px / 屏 ${vw.toFixed(0)}px = ${(aw / vw).toFixed(1)} 屏`
     ]);
 
+    // 气泡不得压住年代文字：
+    // 截图里发现整屏只看得见一个年代，原因是当前年份气泡和刻度
+    // 文字只差 10rpx，横向把旁边的年代全遮了。纯数值用例查不出来。
+    const bubble = await page.$('.strip__year');
+    const anyLabel = await page.$('.strip__tick-label');
+    if (bubble && anyLabel) {
+      const bo = await bubble.offset();
+      const bs = await bubble.size();
+      const lo = await anyLabel.offset();
+      const ls = await anyLabel.size();
+      const clear = bo.top >= lo.top + ls.height;
+      results.push([
+        '年份气泡不遮年代',
+        clear,
+        clear ? `文字底 ${(lo.top + ls.height).toFixed(0)} < 气泡顶 ${bo.top.toFixed(0)}` : '气泡和年代文字同行'
+      ]);
+    }
+
+    // 每屏至少看得见一个年代：
+    // 轴宽 4240px、一屏 340px，相邻刻度间隔超过一屏就会出现「滑半天没年份」。
+    // 旧的 20 条最大间隔 1025px，差不多三屏空白。
+    const gapLabels = [];
+    for (const l of await page.$$('.strip__tick-label')) {
+      const t = ((await l.text()) || '').trim();
+      if (!t) continue;
+      gapLabels.push((await l.offset()).left);
+    }
+    gapLabels.sort((a, b) => a - b);
+    let maxGap = 0;
+    for (let i = 1; i < gapLabels.length; i += 1) {
+      maxGap = Math.max(maxGap, gapLabels[i] - gapLabels[i - 1]);
+    }
+    results.push([
+      '每屏至少一个年代',
+      maxGap <= 340,
+      `最大间隔 ${maxGap.toFixed(0)}px（屏宽 340px）`
+    ]);
+
     // 年代文字不得重叠（图 1 里用户看到的就是这个）
     const tickLabels = await page.$$('.strip__tick-label');
     const tickBoxes = [];

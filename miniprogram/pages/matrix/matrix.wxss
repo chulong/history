@@ -114,12 +114,15 @@
    之前是「一个小球在一条短线上滑」：50 万年挤进 340px，
    1px 跨 23 年，手指根本对不准，看着也单薄。
    现在动的是时间条本身，刻度有名有姓，手感和信息量都够。*/
-.strip { position: relative; height: 112rpx; margin-top: 4rpx; }
+/* 148rpx 要和 .strip__inner 一致，否则气泡会溢出去压住下面的快捷年代 */
+.strip { position: relative; height: 148rpx; margin-top: 4rpx; }
 
 .strip__view { width: 100%; height: 112rpx; white-space: nowrap; }
 /* content-box：让 style 里的 width 指「轴的长度」，
-   左右 padding 额外撑开，不会把轴压短 */
-.strip__inner { position: relative; height: 112rpx; box-sizing: content-box; }
+   左右 padding 额外撑开，不会把轴压短。
+   高度从 112 加到 148rpx：要给「年代文字」和「当前年份气泡」
+   各留一行，之前两者只差 10rpx，气泡把旁边的年代全遮住了。*/
+.strip__inner { position: relative; height: 148rpx; box-sizing: content-box; }
 
 /* 主轴：横贯整条的细线 */
 .strip__axis {
@@ -169,10 +172,11 @@
   background: var(--accent);
 }
 
-/* 当前年份：固定在游标正下方 */
+/* 当前年份：固定在游标正下方。
+   下移到 100rpx，跟年代文字（64rpx 起）错开一整行。*/
 .strip__year {
   position: absolute;
-  top: 74rpx;
+  top: 100rpx;
   left: 50%;
   padding: 4rpx 16rpx;
   border-radius: 999rpx;
@@ -186,7 +190,7 @@
   pointer-events: none;
 }
 
-.time-shortcuts { display: flex; align-items: center; justify-content: space-between; padding: 0 2rpx 1rpx; color: var(--ink-soft); font-size: 24rpx; }
+.time-shortcuts { display: flex; align-items: center; justify-content: space-between; margin-top: 16rpx; padding: 0 2rpx 1rpx; color: var(--ink-soft); font-size: 24rpx; }
 .time-shortcut { min-height: 84rpx; padding: 12rpx 5rpx; color: var(--source); }
 .time-shortcut.is-on { color: var(--accent); font-weight: 700; }
 .time-shortcut:active { opacity: .7; }

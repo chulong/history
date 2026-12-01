@@ -31,7 +31,12 @@
 .progress-card { padding: 22rpx 20rpx; }
 .progress-bar { overflow: hidden; height: 14rpx; border-radius: 999rpx; background: var(--paper-sunken); }
 .progress-bar--thin { height: 8rpx; margin-top: 8rpx; }
-.progress-bar__fill { height: 100%; border-radius: 999rpx; background: var(--accent); transition: width .3s ease; }
+/* min-width 是必须的：240 课里读完 3 课只有 1.25%，
+   换算到 344px 的条上就是 3.4px，几乎看不见，
+   看起来像「我明明读了却没动」。给个最小可见宽度（约 14px）。*/
+.progress-bar__fill { min-width: 28rpx; height: 100%; border-radius: 999rpx; background: var(--accent); transition: width .3s ease; }
+/* 0% 是真的没读，不该凭空显示一截红条 */
+.progress-bar__fill[style*="width:0%"] { min-width: 0; }
 .progress-meta { margin-top: 12rpx; color: var(--ink-soft); font-size: 24rpx; }
 .progress-book { margin-top: 18rpx; }
 .progress-book__top { display: flex; align-items: baseline; justify-content: space-between; gap: 12rpx; }

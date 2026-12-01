@@ -91,25 +91,44 @@ const STRIP_WIDTH = 7500;
 // 时间条刻度：按「历史读物真正会提到的年代」选，不是机械等分。
 // 尺子拉长到 10 屏后有地方放字了，所以补到 20 条，让每段都有参照物。
 // rank：文字挤不下时谁先让位。1 = 教材里绕不开的年代，数字越大越先被隐。
+// 刻度密度要求：轴宽 4240px、一屏只看得见 340px，
+// 所以任意相邻两条的间隔必须 < 340px，否则会出现「整屏没一个年代」。
+// 旧的 20 条最大间隔 1025px（数十万年前→前10万），差不多三屏空白，
+// 因为史前段占了轴的 30%（1272px）却只放了 3 条。补到 34 条后最大 298px。
+// rank：1 = 教材绕不开，数字越大越先被隐（挤不下时只隐文字，刻度线保留）。
 const STRIP_TICKS = [
   { year: -500000, label: '数十万年前', major: true, rank: 1 },
-  { year: -100000, label: '前10万', major: false, rank: 4 },
+  { year: -400000, label: '前40万', major: false, rank: 6 },
+  { year: -300000, label: '前30万', major: false, rank: 5 },
+  { year: -200000, label: '前20万', major: false, rank: 5 },
+  { year: -100000, label: '前10万', major: true, rank: 4 },
+  { year: -50000, label: '前5万', major: false, rank: 5 },
+  { year: -20000, label: '前2万', major: false, rank: 6 },
   { year: -10000, label: '前1万', major: true, rank: 3 },
   { year: -5000, label: '前5000', major: false, rank: 4 },
   { year: -3500, label: '前3500', major: true, rank: 1 },
-  { year: -2070, label: '前2070', major: false, rank: 3 },
+  { year: -3000, label: '前3000', major: false, rank: 6 },
+  { year: -2500, label: '前2500', major: false, rank: 5 },
+  { year: -2070, label: '前2070', major: true, rank: 3 },
+  { year: -1600, label: '前1600', major: false, rank: 5 },
   { year: -1046, label: '前1046', major: true, rank: 2 },
   { year: -770, label: '前770', major: false, rank: 3 },
+  { year: -500, label: '前500', major: false, rank: 6 },
   { year: -221, label: '前221', major: true, rank: 1 },
   { year: 0, label: '公元元年', major: true, rank: 1 },
   { year: 220, label: '220', major: false, rank: 4 },
+  { year: 420, label: '420', major: false, rank: 6 },
   { year: 618, label: '618', major: true, rank: 2 },
+  { year: 800, label: '800', major: false, rank: 6 },
   { year: 960, label: '960', major: true, rank: 3 },
+  { year: 1150, label: '1150', major: false, rank: 6 },
   { year: 1271, label: '1271', major: false, rank: 4 },
   { year: 1368, label: '1368', major: true, rank: 2 },
+  { year: 1500, label: '1500', major: false, rank: 6 },
   { year: 1644, label: '1644', major: true, rank: 3 },
+  { year: 1800, label: '1800', major: false, rank: 6 },
   { year: 1840, label: '1840', major: true, rank: 1 },
-  { year: 1912, label: '1912', major: false, rank: 3 },
+  { year: 1900, label: '1900', major: false, rank: 5 },
   { year: 1949, label: '1949', major: true, rank: 1 },
   // 「今」只是个收尾，和 1949 中心只差 41px 必然冲突；
   // 1949 是教材里绕不开的年代，让它赢。

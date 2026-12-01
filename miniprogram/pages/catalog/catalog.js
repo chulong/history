@@ -4,7 +4,7 @@ Page({
   data: {
     level: 'all',
     levels: [
-      { id: 'all', label: '全部教材' },
+      { id: 'all', label: '全部课本' },
       { id: '初中', label: '初中' },
       { id: '高中', label: '高中' }
     ],
