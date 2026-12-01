@@ -1,178 +1,252 @@
 <view class="page lesson-page" wx:if="{{lesson}}">
-  <view class="lesson-cover">
-    <view class="lesson-cover__meta">
-      <view class="lesson-cover__identity"><text>{{gradeTitle}}</text><text class="lesson-cover__book">{{bookTitle}}</text></view>
-      <view class="lesson-cover__actions">
-        <view class="lesson-cover__favorite" bindtap="toggleFavorite">{{isFavorite ? '已收藏' : '收藏'}}</view>
-        <button class="lesson-cover__share" open-type="share">分享</button>
-      </view>
+
+  <!-- 页眉：课名 + 页码。学生要的是「我在哪一课、对应书上第几页」 -->
+  <view class="lh">
+    <view class="lh__crumb">
+      <text>{{bookTitle}}</text>
+      <text class="lh__dot">·</text>
+      <text>{{chapterLabel}}</text>
     </view>
-    <view class="lesson-cover__main">
-      <view class="lesson-cover__copy">
-        <view class="lesson-cover__eyebrow">TEXTBOOK STUDY CARD · 教材精读</view>
-        <view class="lesson-cover__title">{{lesson.title}}</view>
-        <view class="lesson-cover__path"><text>{{lesson.label || lesson.kind}}</text><text class="lesson-cover__separator">·</text><text>{{chapterLabel}}</text></view>
-        <view class="lesson-cover__summary">{{study.summary || '沿着教材单元脉络，理解本课的历史背景、制度变化与重要影响。'}}</view>
-        <view class="lesson-cover__facts">
-          <text wx:if="{{expanded.length}}">{{expanded.length}} 个知识环节</text>
-          <text wx:if="{{keyPoints.length}}">{{keyPoints.length}} 个关键知识</text>
-          <text wx:if="{{quotes.length}}">{{quotes.length}} 条史料原文</text>
-          <text>{{sourcePageLabel}}</text>
-        </view>
-      </view>
-      <view class="lesson-cover__seal"><text>LESSON</text><text class="lesson-cover__number">{{lesson.no || '·'}}</text><view></view><text>{{lesson.label || '活动课'}}</text></view>
+    <view class="lh__title">{{lesson.title}}</view>
+    <view class="lh__page">{{sourcePageLabel}}</view>
+    <view class="lh__facts">
+      <text wx:if="{{quotes.length}}" class="lh__fact lh__fact--source">{{quotes.length}} 条史料原文</text>
+      <text wx:if="{{keyPoints.length}}" class="lh__fact">{{keyPoints.length}} 个关键知识</text>
+      <text wx:if="{{expanded.length}}" class="lh__fact">{{expanded.length}} 个知识环节</text>
     </view>
   </view>
 
-  <view class="mode-bar">
-    <view wx:for="{{modes}}" wx:key="key" class="mode-chip {{item.active ? 'is-active' : ''}}" data-mode="{{item.key}}" bindtap="setMode">{{item.name}}模式</view>
-    <text class="mode-bar__desc">{{modeDesc}}</text>
+  <!-- 读法切换：从装饰性 chip 升为主控件，两种读法差别要让人一眼看懂 -->
+  <view class="modesw">
+    <view class="modesw__track">
+      <view wx:for="{{modes}}" wx:key="key"
+            class="modesw__opt {{item.active ? 'is-on' : ''}}"
+            data-mode="{{item.key}}" bindtap="setMode">{{item.name}}模式</view>
+    </view>
+    <text class="modesw__desc">{{modeDesc}}</text>
   </view>
 
-  <scroll-view class="lesson-nav" scroll-x="true" show-scrollbar="false">
-    <view wx:if="{{mode === 'student'}}" class="lesson-nav__item" data-section="lesson-keypoints" bindtap="scrollToSection">关键知识</view>
-    <view class="lesson-nav__item" data-section="lesson-quotes" bindtap="scrollToSection">史料原文</view>
-    <view wx:if="{{groups.length}}" class="lesson-nav__item" data-section="lesson-expansions" bindtap="scrollToSection">分层阅读</view>
-    <view wx:if="{{deepReading.length}}" class="lesson-nav__item" data-section="lesson-deep-reading" bindtap="scrollToSection">深入理解</view>
-    <view wx:if="{{illustrations.length}}" class="lesson-nav__item" data-section="lesson-illustrations" bindtap="scrollToSection">教材插图</view>
-    <view class="lesson-nav__item" data-section="lesson-source" bindtap="scrollToSection">教材页码</view>
-    <view wx:if="{{historyLinks.length}}" class="lesson-nav__item" data-section="lesson-history-links" bindtap="scrollToSection">史料对照</view>
+  <scroll-view class="lnav" scroll-x="true" show-scrollbar="false">
+    <view class="lnav__item" data-section="sec-quotes" bindtap="scrollToSection">史料原文</view>
+    <view wx:if="{{mode === 'student'}}" class="lnav__item" data-section="sec-keypoints" bindtap="scrollToSection">关键知识</view>
+    <view wx:if="{{groups.length}}" class="lnav__item" data-section="sec-layers" bindtap="scrollToSection">分层阅读</view>
+    <view wx:if="{{deepReading.length}}" class="lnav__item" data-section="sec-deep" bindtap="scrollToSection">深入理解</view>
+    <view class="lnav__item" data-section="sec-check" bindtap="scrollToSection">学完自检</view>
+    <view class="lnav__item" data-section="sec-more" bindtap="scrollToSection">更多</view>
   </scroll-view>
 
-  <view class="lesson-content">
-    <view wx:if="{{mode !== 'general'}}" class="lesson-section lesson-section--focus" id="lesson-keypoints">
-      <view class="lesson-section__heading"><view><text class="lesson-section__eyebrow">KEY IDEAS</text><text class="lesson-section__title">关键知识</text></view><text class="lesson-section__count">{{keyPoints.length}} 个要点</text></view>
-      <view wx:if="{{keyPoints.length}}" class="keypoint-list">
-        <view wx:for="{{keyPoints}}" wx:key="ordinal" class="keypoint-row"><text>{{item.ordinal}}</text><view>{{item.text}}</view></view>
+  <view class="lbody">
+
+    <!-- 学生模式：先给关键知识，再给史料（结论→依据） -->
+    <view wx:if="{{mode === 'student'}}" class="sec sec--key" id="sec-keypoints">
+      <view class="sec__head">
+        <text class="sec__title">关键知识</text>
+        <text class="sec__count">{{keyPoints.length}} 个要点</text>
       </view>
-      <view wx:else class="lesson-empty">本课要点可结合教材正文与单元主题继续补充。</view>
-    </view>
-
-    <template wx:if="{{mode === 'student'}}" is="source" data="{{quotes: quotes, sourceState: sourceState, sourceWhy: sourceWhy, quoteIntro: quoteIntro, quoteOutro: quoteOutro}}"/>
-
-    <view wx:if="{{narrative.length && !groups.length}}" class="lesson-section" id="lesson-narrative">
-      <view class="lesson-section__heading"><view><text class="lesson-section__eyebrow">THE STORYLINE</text><text class="lesson-section__title">本课知识脉络</text></view></view>
-      <view wx:for="{{narrative}}" wx:key="ordinal" class="narrative-card"><text class="narrative-card__number">{{item.ordinal}}</text><view class="narrative-card__body"><text class="narrative-card__title">{{item.title}}</text><text class="narrative-card__summary" wx:if="{{item.summary}}">{{item.summary}}</text><text class="narrative-card__summary" wx:if="{{item.body}}">{{item.body}}</text></view></view>
-    </view>
-
-    <view wx:if="{{groups.length}}" class="lesson-section" id="lesson-expansions">
-      <view class="lesson-section__heading"><view><text class="lesson-section__eyebrow">FOLLOW THE THREAD</text><text class="lesson-section__title">沿着历史往下读</text></view><text class="lesson-section__count">{{groups.length}} 组</text></view>
-      <view wx:for="{{groups}}" wx:key="code" class="layer-group">
-        <view class="layer-group__head">
-          <text class="layer-group__name">{{item.name}}</text>
-          <text wx:if="{{item.anchor}}" class="layer-group__anchor">{{item.anchor}}</text>
-          <text class="layer-group__count">{{item.blocks.length}} 块</text>
+      <view wx:if="{{keyPoints.length}}" class="keys">
+        <view wx:for="{{keyPoints}}" wx:key="ordinal" class="keys__row">
+          <text class="keys__no">{{item.ordinal}}</text>
+          <view class="keys__text">{{item.text}}</view>
         </view>
-        <text class="layer-group__desc">{{item.desc}}</text>
-        <view wx:if="{{item.folded && !openFolded}}" class="layer-group__folded" bindtap="toggleFolded">扩充内容已折叠 · 点开看「我们加的」</view>
-        <view wx:else class="layer-group__blocks">
-          <view wx:for="{{item.blocks}}" wx:for-item="block" wx:key="ordinal" class="expansion-card">
-            <view class="expansion-card__meta"><text>知识环节</text><text>{{block.ordinal}}</text></view>
-            <text class="expansion-card__title">{{block.title}}</text>
-            <text wx:if="{{block.cite}}" class="expansion-card__cite">含教材原句 · 见教材 {{item.anchor}}</text>
-            <text class="expansion-card__body">{{block.body}}</text>
+      </view>
+      <view wx:else class="sec__empty">本课要点可结合教材正文与单元主题继续补充。</view>
+    </view>
+
+    <template is="source" data="{{quotes: quotes, sourceState: sourceState, sourceWhy: sourceWhy, quoteIntro: quoteIntro, quoteOutro: quoteOutro}}"/>
+
+    <view wx:if="{{narrative.length && !groups.length}}" class="sec" id="sec-narrative">
+      <view class="sec__head"><text class="sec__title">本课知识脉络</text></view>
+      <view wx:for="{{narrative}}" wx:key="ordinal" class="nar">
+        <text class="nar__no">{{item.ordinal}}</text>
+        <view class="nar__body">
+          <text class="nar__title">{{item.title}}</text>
+          <text class="nar__text" wx:if="{{item.summary}}">{{item.summary}}</text>
+          <text class="nar__text" wx:if="{{item.body}}">{{item.body}}</text>
+        </view>
+      </view>
+    </view>
+
+    <view wx:if="{{groups.length}}" class="sec" id="sec-layers">
+      <view class="sec__head">
+        <text class="sec__title">沿着历史往下读</text>
+        <text class="sec__count">{{groups.length}} 组</text>
+      </view>
+      <view wx:for="{{groups}}" wx:key="code" class="lay">
+        <view class="lay__head">
+          <text class="lay__name">{{item.name}}</text>
+          <text wx:if="{{item.anchor}}" class="lay__anchor">{{item.anchor}}</text>
+          <text class="lay__count">{{item.blocks.length}} 块</text>
+        </view>
+        <text class="lay__desc">{{item.desc}}</text>
+        <view wx:if="{{item.folded && !openFolded}}" class="lay__fold" bindtap="toggleFolded">
+          扩充内容已折叠 · 点开看「我们加的」
+        </view>
+        <view wx:else class="lay__blocks">
+          <view wx:for="{{item.blocks}}" wx:for-item="block" wx:key="ordinal" class="blk">
+            <view class="blk__top">
+              <text class="blk__no">{{block.ordinal}}</text>
+              <text wx:if="{{block.cite}}" class="blk__cite">含教材原句 · {{item.anchor}}</text>
+            </view>
+            <text class="blk__title">{{block.title}}</text>
+            <text class="blk__body">{{block.body}}</text>
           </view>
-          <view wx:if="{{item.folded && openFolded}}" class="layer-group__folded" bindtap="toggleFolded">收起扩充内容</view>
+          <view wx:if="{{item.folded && openFolded}}" class="lay__fold" bindtap="toggleFolded">收起扩充内容</view>
         </view>
       </view>
     </view>
 
-    <template wx:if="{{mode === 'general'}}" is="source" data="{{quotes: quotes, sourceState: sourceState, sourceWhy: sourceWhy, quoteIntro: quoteIntro, quoteOutro: quoteOutro}}"/>
-
-    <view wx:if="{{deepReading.length}}" class="lesson-section lesson-section--deep" id="lesson-deep-reading">
-      <view class="lesson-section__heading"><view><text class="lesson-section__eyebrow">LOOK CLOSER</text><text class="lesson-section__title">深入理解</text></view><text class="lesson-section__count">背景 · 变化 · 影响</text></view>
-      <view wx:for="{{deepReading}}" wx:key="ordinal" class="deep-card"><text class="deep-card__stage">{{item.stage || item.ordinal}}</text><text class="deep-card__title">{{item.title}}</text><text class="deep-card__body">{{item.body}}</text></view>
-    </view>
-
-    <view wx:if="{{illustrations.length}}" class="lesson-section lesson-section--illus" id="lesson-illustrations">
-      <view class="lesson-section__heading"><view><text class="lesson-section__eyebrow">TEXTBOOK FIGURES</text><text class="lesson-section__title">教材插图</text></view><text class="lesson-section__count">{{illustrations.length}} 幅</text></view>
-      <text class="illus-note">本课教材 {{sourcePageLabel}} 内有这些图。本产品不转载图片，只给图名与页码，方便你翻书对照。</text>
-      <view class="illus-list">
-        <view wx:for="{{illustrations}}" wx:key="ordinal" class="illus-row"><text class="illus-row__no">{{item.ordinal}}</text><text class="illus-row__name">{{item.name}}</text></view>
+    <view wx:if="{{deepReading.length}}" class="sec sec--deep" id="sec-deep">
+      <view class="sec__head">
+        <text class="sec__title">深入理解</text>
+        <text class="sec__count">背景 · 变化 · 影响</text>
+      </view>
+      <view wx:for="{{deepReading}}" wx:key="ordinal" class="deep">
+        <text class="deep__stage">{{item.stage || item.ordinal}}</text>
+        <text class="deep__title">{{item.title}}</text>
+        <text class="deep__body">{{item.body}}</text>
       </view>
     </view>
 
-    <view class="self-check">
-      <text class="self-check__eyebrow">学完自检</text>
-      <text wx:if="{{study.selfCheck}}" class="self-check__question">{{study.selfCheck}}</text>
-      <view wx:if="{{selfCheckHints.length}}" class="self-check__toggle" bindtap="toggleSelfCheckHints">{{selfCheckHintsExpanded ? '收起参考线索' : '查看参考线索'}}</view>
-      <view wx:if="{{selfCheckHintsExpanded && selfCheckHints.length}}" class="self-check__hints">
-        <text class="self-check__hint-label">回看本课关键知识，再用自己的话回答：</text>
-        <view wx:for="{{selfCheckHints}}" wx:key="ordinal" class="self-check__hint"><text>{{item.ordinal}}</text><text>{{item.text}}</text></view>
+    <view class="sec sec--check" id="sec-check">
+      <view class="sec__head"><text class="sec__title">学完自检</text></view>
+      <text wx:if="{{study.selfCheck}}" class="check__q">{{study.selfCheck}}</text>
+      <view wx:if="{{selfCheckHints.length}}" class="check__toggle" bindtap="toggleSelfCheckHints">
+        {{selfCheckHintsExpanded ? '收起参考线索' : '查看参考线索'}}
       </view>
-      <view class="self-check__complete {{isCompleted ? 'is-completed' : ''}}" bindtap="toggleLessonCompletion">{{isCompleted ? '已完成 ✓ · 取消记录' : '标记本课已完成'}}</view>
-    </view>
-
-    <view class="lesson-source" id="lesson-source">
-      <view class="lesson-source__heading"><view><text>BASED ON THE TEXTBOOK</text><text>教材来源与页码</text></view><text>逐课整理</text></view>
-      <text class="lesson-source__copy">学习卡依据教材正文、相关史事、材料研读、问题思考、课后活动和知识拓展整理。</text>
-      <view class="lesson-source__citation">{{bookSource}} · {{bookTitle}} · {{sourcePageLabel}}</view>
-      <text class="lesson-source__note">内容为学习梳理与概括；原书印刷页码用于回到教材定位。</text>
-    </view>
-
-    <view wx:if="{{historyLinks.length}}" class="lesson-history-links" id="lesson-history-links">
-      <view class="lesson-history-links__heading"><view><text>CHECK THE EVIDENCE</text><text>回到历史条目核对线索</text></view><text>{{historyLinks.length}} 条关联</text></view>
-      <text class="lesson-history-links__note">打开历史条目可查看对应史料与研究线索；再与教材原文互相对照。</text>
-      <view wx:for="{{historyLinks}}" wx:key="id" class="lesson-history-link" data-path="{{item.path}}" bindtap="openHistoryItem">
-        <view class="lesson-history-link__meta">{{item.year}} · 历史条目</view>
-        <view class="lesson-history-link__title">{{item.title}}</view>
-        <view class="lesson-history-link__summary">{{item.summary}}</view>
-        <view class="lesson-history-link__action">查看史料与研究线索　›</view>
+      <view wx:if="{{selfCheckHintsExpanded && selfCheckHints.length}}" class="check__hints">
+        <text class="check__hint-label">回看本课关键知识，再用自己的话回答：</text>
+        <view wx:for="{{selfCheckHints}}" wx:key="ordinal" class="check__hint">
+          <text class="check__hint-no">{{item.ordinal}}</text><text>{{item.text}}</text>
+        </view>
+      </view>
+      <view class="check__done {{isCompleted ? 'is-on' : ''}}" bindtap="toggleLessonCompletion">
+        {{isCompleted ? '已完成 ✓ · 取消记录' : '标记本课已完成'}}
       </view>
     </view>
 
-    <view class="lesson-route">
-      <view class="lesson-route__heading"><text>COURSE PATH</text><text>本册课程脉络</text></view>
-      <view class="lesson-route__links">
-        <view wx:if="{{previousLesson}}" class="lesson-route__link" data-id="{{previousLesson.id}}" bindtap="openNeighbor"><text>上一课</text><text>{{previousLesson.title}}</text></view>
-        <view class="lesson-route__current"><text>正在学习</text><text>{{lesson.title}}</text></view>
-        <view wx:if="{{nextLesson}}" class="lesson-route__link" data-id="{{nextLesson.id}}" bindtap="openNeighbor"><text>下一课</text><text>{{nextLesson.title}}</text></view>
+    <!-- 次要内容收进折叠：插图、来源、关联、上下课 -->
+    <view class="more" id="sec-more">
+      <view class="more__bar" bindtap="toggleMore">
+        <text class="more__label">更多参考</text>
+        <text class="more__hint">教材插图 · 来源页码 · 相关历史条目</text>
+        <text class="more__chev {{moreOpen ? 'is-open' : ''}}">›</text>
+      </view>
+
+      <view wx:if="{{moreOpen}}" class="more__panel">
+
+        <view wx:if="{{illustrations.length}}" class="sub">
+          <view class="sub__head"><text class="sub__title">教材插图</text><text class="sub__count">{{illustrations.length}} 幅</text></view>
+          <text class="sub__note">本课教材 {{sourcePageLabel}} 内有这些图。本产品不转载图片，只给图名与页码，方便你翻书对照。</text>
+          <view wx:for="{{illustrations}}" wx:key="ordinal" class="illus">
+            <text class="illus__no">{{item.ordinal}}</text><text class="illus__name">{{item.name}}</text>
+          </view>
+        </view>
+
+        <view class="sub">
+          <view class="sub__head"><text class="sub__title">教材来源与页码</text></view>
+          <text class="sub__note">学习卡依据教材正文、相关史事、材料研读、问题思考、课后活动和知识拓展整理。</text>
+          <view class="sub__cite">{{bookSource}} · {{bookTitle}} · {{sourcePageLabel}}</view>
+          <text class="sub__note">内容为学习梳理与概括；原书印刷页码用于回到教材定位。</text>
+        </view>
+
+        <view wx:if="{{historyLinks.length}}" class="sub">
+          <view class="sub__head"><text class="sub__title">回到历史条目核对</text><text class="sub__count">{{historyLinks.length}} 条</text></view>
+          <view wx:for="{{historyLinks}}" wx:key="id" class="hlink" data-path="{{item.path}}" bindtap="openHistoryItem">
+            <view class="hlink__meta">{{item.year}} · 历史条目</view>
+            <view class="hlink__title">{{item.title}}</view>
+            <view class="hlink__sum">{{item.summary}}</view>
+          </view>
+        </view>
+
       </view>
     </view>
 
-    <view class="lesson-bottom-actions"><view class="lesson-return" bindtap="backToCatalog">‹ 返回上一页</view><view class="lesson-favorite" bindtap="toggleFavorite">{{isFavorite ? '已收藏 ✓' : '收藏这节课　☆'}}</view></view>
+    <view class="pager">
+      <view wx:if="{{previousLesson}}" class="pager__item" data-id="{{previousLesson.id}}" bindtap="openNeighbor">
+        <text class="pager__dir">‹ 上一课</text>
+        <text class="pager__name">{{previousLesson.title}}</text>
+      </view>
+      <view wx:if="{{nextLesson}}" class="pager__item pager__item--next" data-id="{{nextLesson.id}}" bindtap="openNeighbor">
+        <text class="pager__dir">下一课 ›</text>
+        <text class="pager__name">{{nextLesson.title}}</text>
+      </view>
+    </view>
+
   </view>
+
+  <!-- 底部常驻操作条：收藏/分享/返回，拇指可达 -->
+  <view class="dock">
+    <view class="dock__btn" bindtap="backToCatalog"><text>目录</text></view>
+    <view class="dock__btn {{isFavorite ? 'is-on' : ''}}" bindtap="toggleFavorite">
+      <text>{{isFavorite ? '已收藏' : '收藏'}}</text>
+    </view>
+    <button class="dock__btn dock__btn--share" open-type="share"><text>分享</text></button>
+  </view>
+
 </view>
 
 <template name="source">
-  <view wx:if="{{quotes.length}}" class="lesson-section lesson-section--quote" id="lesson-quotes">
-    <view class="lesson-section__heading"><view><text class="lesson-section__eyebrow">PRIMARY SOURCE</text><text class="lesson-section__title">史料原文</text></view><text class="lesson-section__count">{{quotes.length}} 条</text></view>
-    <text class="quote-intro">{{quoteIntro}}</text>
-    <view wx:for="{{quotes}}" wx:key="i" class="quote-card quote-card--{{item.v ? 'verified' : 'unverified'}}">
-      <text class="quote-card__original">{{item.o}}</text>
-      <view class="quote-card__source">
-        <text class="quote-card__book">《{{item.s}}》</text>
-        <text wx:if="{{item.a}}" class="quote-card__author">{{item.a}}{{item.e ? ' · ' + item.e : ''}}</text>
-        <text wx:if="{{!item.v}}" class="quote-card__flag">待校勘</text>
-      </view>
-      <text class="quote-card__origin {{item.tb ? 'is-textbook' : 'is-supplement'}}">{{item.tb ? '教材本课引文' : '课外补充 · 教材本课没引这段'}}</text>
-      <text wx:if="{{item.g}}" class="quote-card__gloss">白话：{{item.g}}</text>
-      <view class="quote-card__note"><text class="quote-card__note-label">对应教材</text><text class="quote-card__note-body">{{item.n}}</text></view>
+  <view wx:if="{{quotes.length}}" class="sec sec--quote" id="sec-quotes">
+    <view class="sec__head">
+      <text class="sec__title">史料原文</text>
+      <text class="sec__count">{{quotes.length}} 条</text>
     </view>
-    <text class="quote-outro">{{quoteOutro}}</text>
+    <text class="q__intro">{{quoteIntro}}</text>
+
+    <view wx:for="{{quotes}}" wx:key="i" class="q {{item.v ? '' : 'q--unverified'}}">
+      <text class="q__text">{{item.o}}</text>
+
+      <view class="q__src">
+        <text class="q__book">《{{item.s}}》</text>
+        <text wx:if="{{item.a}}" class="q__author">{{item.a}}{{item.e ? ' · ' + item.e : ''}}</text>
+        <text wx:if="{{!item.v}}" class="q__flag">待校勘</text>
+      </view>
+
+      <text class="q__origin {{item.tb ? 'is-textbook' : 'is-supplement'}}">{{item.tb ? '教材本课引文' : '课外补充 · 教材本课没引这段'}}</text>
+
+      <view wx:if="{{item.g}}" class="q__gloss">
+        <text class="q__gloss-label">白话</text>
+        <text class="q__gloss-text">{{item.g}}</text>
+      </view>
+
+      <view class="q__note">
+        <text class="q__note-label">对应教材</text>
+        <text class="q__note-text">{{item.n}}</text>
+      </view>
+    </view>
+
+    <text class="q__outro">{{quoteOutro}}</text>
   </view>
 
-  <view wx:if="{{!quotes.length && sourceState === 'pending'}}" class="lesson-section" id="lesson-quotes">
-    <view class="lesson-section__heading"><view><text class="lesson-section__eyebrow">PRIMARY SOURCE</text><text class="lesson-section__title">史料原文</text></view><text class="lesson-section__count">待校核</text></view>
-    <text class="quote-pending">这一课教材里有引文，已抽出，正在逐条校核出处与白话，暂不上线。</text>
-    <text class="quote-pending quote-pending--hint">宁可不放，也不放一条错的。</text>
+  <view wx:if="{{!quotes.length && sourceState === 'pending'}}" class="sec sec--quote" id="sec-quotes">
+    <view class="sec__head"><text class="sec__title">史料原文</text><text class="sec__count">待校核</text></view>
+    <view class="q__none">
+      <text class="q__none-text">这一课教材里有引文，已抽出，正在逐条校核出处与白话，暂不上线。</text>
+      <text class="q__none-hint">宁可不放，也不放一条错的。</text>
+    </view>
   </view>
 
-  <view wx:if="{{!quotes.length && sourceState === 'activity'}}" class="lesson-section" id="lesson-quotes">
-    <view class="lesson-section__heading"><view><text class="lesson-section__eyebrow">PRIMARY SOURCE</text><text class="lesson-section__title">史料原文</text></view><text class="lesson-section__count">活动课</text></view>
-    <text class="quote-pending">{{sourceWhy}}</text>
-    <text class="quote-pending quote-pending--hint">这一课的材料要你自己去找——本课不给现成原文。</text>
+  <view wx:if="{{!quotes.length && sourceState === 'activity'}}" class="sec sec--quote" id="sec-quotes">
+    <view class="sec__head"><text class="sec__title">史料原文</text><text class="sec__count">活动课</text></view>
+    <view class="q__none">
+      <text class="q__none-text">{{sourceWhy}}</text>
+      <text class="q__none-hint">这一课的材料要你自己去找——本课不给现成原文。</text>
+    </view>
   </view>
 
-  <view wx:if="{{!quotes.length && sourceState === 'nosource'}}" class="lesson-section" id="lesson-quotes">
-    <view class="lesson-section__heading"><view><text class="lesson-section__eyebrow">PRIMARY SOURCE</text><text class="lesson-section__title">史料原文</text></view><text class="lesson-section__count">暂无</text></view>
-    <text class="quote-pending">{{sourceWhy}}</text>
-    <text class="quote-pending quote-pending--hint">宁可不放，不放一条错的。</text>
+  <view wx:if="{{!quotes.length && sourceState === 'nosource'}}" class="sec sec--quote" id="sec-quotes">
+    <view class="sec__head"><text class="sec__title">史料原文</text><text class="sec__count">暂无</text></view>
+    <view class="q__none">
+      <text class="q__none-text">{{sourceWhy}}</text>
+      <text class="q__none-hint">宁可不放，不放一条错的。</text>
+    </view>
   </view>
 
-  <view wx:if="{{!quotes.length && sourceState === 'empty'}}" class="lesson-section" id="lesson-quotes">
-    <view class="lesson-section__heading"><view><text class="lesson-section__eyebrow">PRIMARY SOURCE</text><text class="lesson-section__title">史料原文</text></view><text class="lesson-section__count">待补</text></view>
-    <text class="quote-pending">这一课教材本身没有引用原始材料，需要另找史料补上，目前还没补。</text>
-    <text class="quote-pending quote-pending--hint">已标注，不拿转述冒充原文。</text>
+  <view wx:if="{{!quotes.length && sourceState === 'empty'}}" class="sec sec--quote" id="sec-quotes">
+    <view class="sec__head"><text class="sec__title">史料原文</text><text class="sec__count">待补</text></view>
+    <view class="q__none">
+      <text class="q__none-text">这一课教材本身没有引用原始材料，需要另找史料补上，目前还没补。</text>
+      <text class="q__none-hint">已标注，不拿转述冒充原文。</text>
+    </view>
   </view>
 </template>

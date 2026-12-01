@@ -4,6 +4,7 @@ const historyTopics = require('../../data/history-topics');
 const archaeologicalStories = require('../../data/history-archaeology');
 const dailyLifeStories = require('../../data/history-days');
 const guidedRoutes = require('../../data/history-routes');
+const textbookIndex = require('../../data/textbook-index');
 
 const QUESTION_WORDS = /请问|为什么|为何|如何|怎样|怎么|什么|谁|何时|什么时候|哪里|何地|哪一个|哪些|有何|有没有|是什么|吗|呢|的|能|可以|历史上/g;
 const PUNCTUATION = /[\s，。！？?？、；;：:“”‘’（）()【】\[\]《》]/g;
@@ -36,6 +37,7 @@ const TERM_ALIASES = {
 };
 const SEARCH_FILTERS = [
   { id: 'all', label: '全部' },
+  { id: 'lesson', label: '教材课次' },
   { id: 'events', label: '事件' },
   { id: 'people', label: '人物' },
   { id: 'books', label: '典籍' },
@@ -107,6 +109,23 @@ function scoreResult(item, parsed) {
 
 function buildSearchIndex() {
   const items = [];
+
+  // 教材课次：原本搜不到，但这是学生最常找的东西（「鸦片战争在哪一课」）。
+  // 不按学段过滤结果，只在条目上标出学段，避免「明明有却搜不到」。
+  textbookIndex.forEach((book) => {
+    book.lessons.forEach((lesson) => {
+      items.push({
+        id: lesson.id,
+        type: 'lesson',
+        typeLabel: book.level === '高中' ? '高中教材' : '初中教材',
+        title: lesson.title,
+        meta: `${book.title} · ${lesson.label}｜${lesson.pageLabel || ''}`,
+        summary: lesson.unit ? `所属单元：${lesson.unit}` : '',
+        searchable: [lesson.title, lesson.label, lesson.unit, book.title, book.level, book.grade, ...(lesson.topics || [])].join(' '),
+        path: `/${book.packageRoot}/pages/lesson/lesson?id=${encodeURIComponent(lesson.id)}`
+      });
+    });
+  });
 
   history.eventsForLine('china').concat(history.eventsForLine('world')).forEach((item) => {
     items.push({

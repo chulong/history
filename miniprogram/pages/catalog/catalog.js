@@ -20,7 +20,11 @@ Page({
 
   onLoad() {
     this.setData({ totalLessons: books.reduce((total, book) => total + book.lessons.length, 0) });
-    this.selectBook(books[0].id);
+    // 学段是长期不变的属性：一个高二学生不应该每次进来都重选一遍。
+    // 记在本机，不上传（和收藏一致）。
+    const saved = wx.getStorageSync('historyStage');
+    const valid = this.data.levels.some((item) => item.id === saved);
+    this.setVisibleBooks(valid ? saved : 'all');
   },
 
   setVisibleBooks(level) {
@@ -43,7 +47,9 @@ Page({
   },
 
   selectLevel(e) {
-    this.setVisibleBooks(e.currentTarget.dataset.level);
+    const level = e.currentTarget.dataset.level;
+    this.setVisibleBooks(level);
+    try { wx.setStorageSync('historyStage', level); } catch (err) { /* 存储失败不影响使用 */ }
   },
 
   selectBook(id) {

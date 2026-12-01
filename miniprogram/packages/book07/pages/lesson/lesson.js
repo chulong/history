@@ -40,6 +40,7 @@ Page({
     modes: [],
     modeDesc: '',
     openFolded: false,
+    moreOpen: false,
     quotes: [],
     sourceState: 'empty',
     sourceWhy: '',
@@ -185,6 +186,10 @@ Page({
     this.setData({ openFolded: !this.data.openFolded });
   },
 
+  toggleMore() {
+    this.setData({ moreOpen: !this.data.moreOpen });
+  },
+
   toggleFavorite() {
     const favorites = wx.getStorageSync('historyFavorites') || [];
     const id = this.data.lesson.id;
@@ -201,11 +206,17 @@ Page({
   toggleLessonCompletion() {
     const id = this.data.lesson.id;
     const completed = wx.getStorageSync('historyLessonCompletions') || [];
-    const isCompleted = completed.includes(id);
-    const next = isCompleted ? completed.filter((item) => item !== id) : completed.concat(id);
+    const wasCompleted = completed.includes(id);
+    const nowCompleted = !wasCompleted;
+    const next = wasCompleted ? completed.filter((item) => item !== id) : completed.concat(id);
     wx.setStorageSync('historyLessonCompletions', next);
-    this.setData({ isCompleted });
-    wx.showToast({ title: isCompleted ? '已取消记录' : '已标记完成', icon: 'none' });
+    // 记一下完成时间，「我的」里靠它算隔了多少天该重温
+    const stamps = wx.getStorageSync('historyLessonCompletedAt') || {};
+    if (nowCompleted) { stamps[id] = Date.now(); } else { delete stamps[id]; }
+    wx.setStorageSync('historyLessonCompletedAt', stamps);
+    // 之前这里回写的是旧状态，导致按钮显示与实际相反
+    this.setData({ isCompleted: nowCompleted });
+    wx.showToast({ title: nowCompleted ? '已标记完成' : '已取消记录', icon: 'none' });
   },
 
   openNeighbor(e) {

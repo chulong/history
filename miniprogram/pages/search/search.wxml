@@ -1,5 +1,5 @@
 <view class="page search-page">
-  <view class="eyebrow">EXPLORE HISTORY</view>
+  <view class="eyebrow">搜索</view>
   <view class="page-title">你想弄清哪段历史？</view>
   <view class="page-subtitle">搜事件、人物、典籍、问题专题、考古发现与日常生活，也可以直接输入一个历史问题。</view>
 
@@ -27,11 +27,11 @@
       </view>
     </scroll-view>
     <view wx:for="{{results}}" wx:key="id" class="search-result card" data-path="{{item.path}}" bindtap="openResult">
-      <view class="search-result__type">{{item.typeLabel}}</view>
+      <view class="search-result__type {{item.type === 'lesson' ? 'is-textbook' : ''}}">{{item.typeLabel}}</view>
       <view class="search-result__title">{{item.title}}</view>
       <view class="search-result__meta">{{item.meta}}</view>
-      <view class="search-result__summary">{{item.summary}}</view>
-      <view class="search-result__action">继续看这段历史　›</view>
+      <view wx:if="{{item.summary}}" class="search-result__summary">{{item.summary}}</view>
+      <view class="search-result__action">{{item.type === 'lesson' ? '打开这一课　›' : '继续看这段历史　›'}}</view>
     </view>
     <view wx:if="{{totalResults > results.length}}" class="search-more-hint">显示前 {{results.length}} 条，可通过上方类型筛选缩小范围。</view>
     <view wx:if="{{!results.length}}" class="search-empty card">试试更短的关键词，或从人物、典籍和时间轴继续探索。</view>

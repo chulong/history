@@ -43,6 +43,21 @@
 
 顺带修掉一个真问题：17 个页面 json 里的非法键 `enableShareAppMessage` 已删。
 
+### 3.1b UI 自检（改过样式就跑一次）
+
+```bash
+# 先开自动化端口（IDE 需已打开本项目）
+/Applications/wechatwebdevtools.app/Contents/MacOS/cli auto --project "$PWD" --auto-port 9420
+node scripts/ui-check.js
+```
+
+读的是真实渲染层的**计算后样式**，不是猜代码：
+
+- 59 个文字元素的对比度（WCAG AA：正文 4.5、大字 3.0）
+- 四项关键交互回归：时间尺游标跟手、学段持久化、学完标记状态一致、搜索含教材课次
+
+退出码非 0 就是有问题。这四项都是真出过 bug 的地方（比如「学完了」按钮曾经显示与实际相反）。
+
 ### 3.2 必须真机再跑（模拟器测不出来）
 
 - [ ] 首次启动首页 3 秒内出内容（主包 1853KB，理论没问题，没实测过网络）
