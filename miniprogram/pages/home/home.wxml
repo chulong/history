@@ -1,5 +1,5 @@
 <view class="page home-page">
-  <view class="page-subtitle">按教材读，按时间读，或直接搜一个你想知道的问题。</view>
+  <view class="page-subtitle">按课本读，按时间读，或直接搜一个你想知道的问题。</view>
 
   <!-- 接着读：回头用户第一需求。数据本来就有（分区页一直在写完成记录），
        之前只埋在「我的」里，每次要点进去找。-->
@@ -43,10 +43,10 @@
     <view class="hero-action" bindtap="openMatrix">拖动时间轴　›</view>
   </view>
 
-  <!-- 教材入口：对学生来说这是最常用的路径，放在第一位。
-       （之前整个小程序没有任何地方能跳到教材目录，240 课是进不去的）-->
+  <!-- 课本入口：对学生来说这是最常用的路径，放在第一位。
+       （之前整个小程序没有任何地方能跳到课本目录，240 课是进不去的）-->
   <view class="section-head">
-    <view class="section-title">按教材读</view>
+    <view class="section-title">按课本读</view>
     <view class="section-note" bindtap="openCatalog">全部目录　›</view>
   </view>
   <view class="card matrix-card" bindtap="openCatalog">

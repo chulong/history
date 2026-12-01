@@ -238,11 +238,11 @@ async function checkInteractions(mp) {
     results.push(['焦点卡有进入入口', !!enterHint, enterHint ? '读这一条' : '缺失']);
   }
 
-  // 教材目录必须有入口：曾经 240 课根本进不去（全库零处跳转）
+  // 课本目录必须有入口：曾经 240 课根本进不去（全库零处跳转）
   const tabTexts = (appJson.tabBar && appJson.tabBar.list || []).map((t) => t.text);
   results.push([
-    '教材目录在 tabBar',
-    tabTexts.includes('教材'),
+    '课本目录在 tabBar',
+    tabTexts.includes('课本'),
     tabTexts.join(' | ')
   ]);
 
@@ -252,7 +252,7 @@ async function checkInteractions(mp) {
   const bookTabs = await page.$$('.book-tab');
   const bookCount = await page.$('.book-intro__count');
   results.push([
-    '教材目录能渲染',
+    '课本目录能渲染',
     bookTabs.length > 0,
     `${bookTabs.length} 册，${bookCount ? ((await bookCount.text()) || '').trim() : '?'}`
   ]);

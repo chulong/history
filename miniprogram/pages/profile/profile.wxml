@@ -16,7 +16,7 @@
   <view class="card progress-card">
     <view wx:if="{{progress.totalFinished}}">
       <view class="progress-bar"><view class="progress-bar__fill" style="width:{{progress.percent}}%"></view></view>
-      <view class="progress-meta">已读完 {{progress.totalFinished}} 课，占全部教材的 {{progress.percent}}%</view>
+      <view class="progress-meta">已读完 {{progress.totalFinished}} 课，占全部课本的 {{progress.percent}}%</view>
       <view wx:for="{{progress.books}}" wx:key="id" class="progress-book">
         <view class="progress-book__top">
           <text class="progress-book__name">{{item.title}}</text>
